@@ -1,9 +1,9 @@
 {
  "season": 2026,
- "week": 12,
+ "week": 13,
  "provisional": false,
  "league_name": "Chach Champions League",
- "generated_at": "2026-12-02T14:18:51+00:00",
+ "generated_at": "2026-12-09T02:17:02+00:00",
  "weights": {
   "win_pct": 0.35,
   "momentum": 0.4,
@@ -12,142 +12,556 @@
  },
  "teams": [
   {
+   "team_id": 3,
+   "name": "CeeDeez Nutz",
+   "abbrev": "SKY",
+   "owner": "skyler cortez",
+   "logo": "https://g.espncdn.com/lm-static/ffl/images/default_logos/20.svg",
+   "wins": 9,
+   "losses": 4,
+   "ties": 0,
+   "points_for": 1586.52,
+   "points_against": 1352.48,
+   "streak": "W2",
+   "all_play_pct": 0.5944,
+   "components": {
+    "win_pct": 0.6923,
+    "momentum": 0.8,
+    "scoring": 0.8182,
+    "luck": 0.451
+   },
+   "power_score": 0.7301,
+   "last_result": {
+    "result": "W",
+    "score": 112.3,
+    "opponent_score": 102.66,
+    "opponent": "Team Galakrond"
+   },
+   "rank": 1,
+   "prev_rank": 3,
+   "movement": 2,
+   "starters": [
+    {
+     "player_id": 4241389,
+     "name": "CeeDee Lamb",
+     "position": "WR",
+     "slot": "WR",
+     "points": 20.9,
+     "projected": 20.4,
+     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4241389.png",
+     "headshot_local": "assets/players/4241389.png"
+    },
+    {
+     "player_id": 4248528,
+     "name": "Christian Watson",
+     "position": "WR",
+     "slot": "WR",
+     "points": 20.3,
+     "projected": 14.68,
+     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4248528.png"
+    },
+    {
+     "player_id": 4241478,
+     "name": "DeVonta Smith",
+     "position": "WR",
+     "slot": "FLEX",
+     "points": 16.0,
+     "projected": 16.75,
+     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4241478.png"
+    },
+    {
+     "player_id": 4385690,
+     "name": "Dalton Kincaid",
+     "position": "TE",
+     "slot": "TE",
+     "points": 14.1,
+     "projected": 8.06,
+     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4385690.png"
+    },
+    {
+     "player_id": 4575131,
+     "name": "Jacory Croskey-Merritt",
+     "position": "RB",
+     "slot": "RB",
+     "points": 11.9,
+     "projected": 12.67,
+     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4575131.png"
+    },
+    {
+     "player_id": 4362238,
+     "name": "Chase Brown",
+     "position": "RB",
+     "slot": "RB",
+     "points": 10.3,
+     "projected": 13.3,
+     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4362238.png"
+    },
+    {
+     "player_id": 4360698,
+     "name": "Joe Milton III",
+     "position": "QB",
+     "slot": "QB",
+     "points": 9.8,
+     "projected": 16.06,
+     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4360698.png"
+    },
+    {
+     "player_id": -16016,
+     "name": "Vikings D/ST",
+     "position": "D/ST",
+     "slot": "D/ST",
+     "points": 6.0,
+     "projected": 5.8,
+     "headshot": ""
+    },
+    {
+     "player_id": 4686361,
+     "name": "Cam Little",
+     "position": "K",
+     "slot": "K",
+     "points": 3.0,
+     "projected": 9.92,
+     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4686361.png"
+    }
+   ],
+   "positional": {
+    "WR": 57.2,
+    "TE": 14.1,
+    "RB": 22.2,
+    "QB": 9.8,
+    "D/ST": 6.0,
+    "K": 3.0
+   },
+   "top_scorer": {
+    "player_id": 4241389,
+    "name": "CeeDee Lamb",
+    "position": "WR",
+    "slot": "WR",
+    "points": 20.9,
+    "projected": 20.4,
+    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4241389.png",
+    "headshot_local": "assets/players/4241389.png"
+   },
+   "bench_points": 38.7,
+   "projected_total": 117.64,
+   "logo_local": "assets/logos/3-ceedeez-nutz-2d8247.svg",
+   "week_points": 112.3,
+   "week_proj_diff": -5.34,
+   "all_play": "9-2"
+  },
+  {
    "team_id": 2,
    "name": "Ben's Brilliant Team",
    "abbrev": "BBT",
    "owner": "Ben Elton",
    "logo": "https://g.espncdn.com/lm-static/ffl/images/default_logos/6.svg",
    "wins": 11,
-   "losses": 1,
+   "losses": 2,
    "ties": 0,
-   "points_for": 1694.56,
-   "points_against": 1472.62,
-   "streak": "W4",
-   "all_play_pct": 0.8409,
+   "points_for": 1773.86,
+   "points_against": 1583.18,
+   "streak": "L1",
+   "all_play_pct": 0.7762,
    "components": {
-    "win_pct": 0.9167,
-    "momentum": 1.0,
+    "win_pct": 0.8462,
+    "momentum": 0.5,
     "scoring": 1.0,
-    "luck": 0.4621
+    "luck": 0.465
    },
-   "power_score": 0.917,
+   "power_score": 0.6927,
    "last_result": {
-    "result": "W",
-    "score": 155.3,
-    "opponent_score": 127.52,
-    "opponent": "Purdy Seconds to Mars"
+    "result": "L",
+    "score": 79.3,
+    "opponent_score": 110.56,
+    "opponent": "Drake Maye Sucks Ass"
    },
-   "rank": 1,
+   "rank": 2,
    "prev_rank": 1,
-   "movement": 0,
+   "movement": -1,
    "starters": [
-    {
-     "player_id": 4241416,
-     "name": "Chuba Hubbard",
-     "position": "RB",
-     "slot": "RB",
-     "points": 44.0,
-     "projected": 17.55,
-     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4241416.png",
-     "headshot_local": "assets/players/4241416.png"
-    },
-    {
-     "player_id": 4259545,
-     "name": "D'Andre Swift",
-     "position": "RB",
-     "slot": "FLEX",
-     "points": 29.2,
-     "projected": 14.15,
-     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4259545.png"
-    },
-    {
-     "player_id": 4430878,
-     "name": "Jaxon Smith-Njigba",
-     "position": "WR",
-     "slot": "WR",
-     "points": 26.8,
-     "projected": 21.1,
-     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4430878.png"
-    },
-    {
-     "player_id": 4429615,
-     "name": "Zay Flowers",
-     "position": "WR",
-     "slot": "WR",
-     "points": 22.0,
-     "projected": 14.64,
-     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4429615.png"
-    },
     {
      "player_id": 4702555,
      "name": "Jonah Coleman",
      "position": "RB",
      "slot": "RB",
-     "points": 15.2,
-     "projected": 15.95,
-     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4702555.png"
+     "points": 16.3,
+     "projected": 15.61,
+     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4702555.png",
+     "headshot_local": "assets/players/4702555.png"
     },
     {
-     "player_id": -16012,
-     "name": "Chiefs D/ST",
-     "position": "D/ST",
-     "slot": "D/ST",
-     "points": 11.0,
-     "projected": 5.1,
-     "headshot": ""
+     "player_id": 4241416,
+     "name": "Chuba Hubbard",
+     "position": "RB",
+     "slot": "RB",
+     "points": 13.2,
+     "projected": 19.23,
+     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4241416.png"
     },
     {
-     "player_id": 4426348,
-     "name": "Jayden Daniels",
-     "position": "QB",
-     "slot": "QB",
-     "points": 7.1,
-     "projected": 21.94,
-     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4426348.png"
-    },
-    {
-     "player_id": 4432665,
-     "name": "Brock Bowers",
+     "player_id": 4361411,
+     "name": "Pat Freiermuth",
      "position": "TE",
      "slot": "TE",
-     "points": 0.0,
-     "projected": 0.0,
-     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4432665.png"
+     "points": 12.8,
+     "projected": 5.74,
+     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4361411.png"
     },
     {
      "player_id": 3150744,
      "name": "Chase McLaughlin",
      "position": "K",
      "slot": "K",
-     "points": 0.0,
-     "projected": 9.32,
+     "points": 10.0,
+     "projected": 9.13,
      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3150744.png"
+    },
+    {
+     "player_id": 4047650,
+     "name": "DK Metcalf",
+     "position": "WR",
+     "slot": "WR",
+     "points": 9.9,
+     "projected": 9.79,
+     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4047650.png"
+    },
+    {
+     "player_id": -16012,
+     "name": "Chiefs D/ST",
+     "position": "D/ST",
+     "slot": "D/ST",
+     "points": 8.0,
+     "projected": 4.68,
+     "headshot": ""
+    },
+    {
+     "player_id": 4430878,
+     "name": "Jaxon Smith-Njigba",
+     "position": "WR",
+     "slot": "WR",
+     "points": 5.2,
+     "projected": 24.87,
+     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4430878.png"
+    },
+    {
+     "player_id": 4259545,
+     "name": "D'Andre Swift",
+     "position": "RB",
+     "slot": "FLEX",
+     "points": 3.5,
+     "projected": 14.02,
+     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4259545.png"
+    },
+    {
+     "player_id": 4426348,
+     "name": "Jayden Daniels",
+     "position": "QB",
+     "slot": "QB",
+     "points": 0.4,
+     "projected": 21.63,
+     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4426348.png"
     }
    ],
    "positional": {
-    "RB": 88.4,
-    "WR": 48.8,
-    "D/ST": 11.0,
-    "QB": 7.1,
-    "TE": 0.0,
-    "K": 0.0
+    "RB": 33.0,
+    "TE": 12.8,
+    "K": 10.0,
+    "WR": 15.1,
+    "D/ST": 8.0,
+    "QB": 0.4
    },
    "top_scorer": {
-    "player_id": 4241416,
-    "name": "Chuba Hubbard",
+    "player_id": 4702555,
+    "name": "Jonah Coleman",
     "position": "RB",
     "slot": "RB",
-    "points": 44.0,
-    "projected": 17.55,
-    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4241416.png",
-    "headshot_local": "assets/players/4241416.png"
+    "points": 16.3,
+    "projected": 15.61,
+    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4702555.png",
+    "headshot_local": "assets/players/4702555.png"
    },
-   "bench_points": 67.64,
-   "projected_total": 119.75,
+   "bench_points": 30.22,
+   "projected_total": 124.7,
    "logo_local": "assets/logos/2-ben-s-brilliant-team-f4dc7f.svg",
-   "week_points": 155.3,
-   "week_proj_diff": 35.55,
-   "all_play": "10-1"
+   "week_points": 79.3,
+   "week_proj_diff": -45.4,
+   "all_play": "0-11"
+  },
+  {
+   "team_id": 5,
+   "name": "Adams and Jefferson",
+   "abbrev": "JEFF",
+   "owner": "Lyudmil Zdravkov",
+   "logo": "https://g.espncdn.com/lm-static/ffl/images/default_logos/1.svg",
+   "wins": 5,
+   "losses": 8,
+   "ties": 0,
+   "points_for": 1507.5,
+   "points_against": 1578.62,
+   "streak": "W4",
+   "all_play_pct": 0.4685,
+   "components": {
+    "win_pct": 0.3846,
+    "momentum": 1.0,
+    "scoring": 0.6364,
+    "luck": 0.542
+   },
+   "power_score": 0.6843,
+   "last_result": {
+    "result": "W",
+    "score": 123.84,
+    "opponent_score": 118.98,
+    "opponent": "michael's Monstrous Team"
+   },
+   "rank": 3,
+   "prev_rank": 4,
+   "movement": 1,
+   "starters": [
+    {
+     "player_id": 4262921,
+     "name": "Justin Jefferson",
+     "position": "WR",
+     "slot": "WR",
+     "points": 40.9,
+     "projected": 18.34,
+     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4262921.png",
+     "headshot_local": "assets/players/4262921.png"
+    },
+    {
+     "player_id": 4426385,
+     "name": "Zach Charbonnet",
+     "position": "RB",
+     "slot": "RB",
+     "points": 26.5,
+     "projected": 16.09,
+     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4426385.png"
+    },
+    {
+     "player_id": 3916433,
+     "name": "Jakobi Meyers",
+     "position": "WR",
+     "slot": "WR",
+     "points": 17.3,
+     "projected": 12.45,
+     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3916433.png"
+    },
+    {
+     "player_id": 3040151,
+     "name": "George Kittle",
+     "position": "TE",
+     "slot": "TE",
+     "points": 14.8,
+     "projected": 13.95,
+     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3040151.png"
+    },
+    {
+     "player_id": 12483,
+     "name": "Matthew Stafford",
+     "position": "QB",
+     "slot": "QB",
+     "points": 10.24,
+     "projected": 12.01,
+     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/12483.png"
+    },
+    {
+     "player_id": 4711533,
+     "name": "Ollie Gordon II",
+     "position": "RB",
+     "slot": "FLEX",
+     "points": 5.6,
+     "projected": 13.54,
+     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4711533.png"
+    },
+    {
+     "player_id": 2971573,
+     "name": "Ka'imi Fairbairn",
+     "position": "K",
+     "slot": "K",
+     "points": 3.0,
+     "projected": 8.06,
+     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/2971573.png"
+    },
+    {
+     "player_id": -16004,
+     "name": "Bengals D/ST",
+     "position": "D/ST",
+     "slot": "D/ST",
+     "points": 3.0,
+     "projected": 7.02,
+     "headshot": ""
+    },
+    {
+     "player_id": 4430737,
+     "name": "Kyren Williams",
+     "position": "RB",
+     "slot": "RB",
+     "points": 2.5,
+     "projected": 16.05,
+     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4430737.png"
+    }
+   ],
+   "positional": {
+    "WR": 58.2,
+    "RB": 34.6,
+    "TE": 14.8,
+    "QB": 10.24,
+    "K": 3.0,
+    "D/ST": 3.0
+   },
+   "top_scorer": {
+    "player_id": 4262921,
+    "name": "Justin Jefferson",
+    "position": "WR",
+    "slot": "WR",
+    "points": 40.9,
+    "projected": 18.34,
+    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4262921.png",
+    "headshot_local": "assets/players/4262921.png"
+   },
+   "bench_points": 96.1,
+   "projected_total": 117.51,
+   "logo_local": "assets/logos/5-adams-and-jefferson-33999f.svg",
+   "week_points": 123.84,
+   "week_proj_diff": 6.33,
+   "all_play": "11-0"
+  },
+  {
+   "team_id": 6,
+   "name": "Bingo Night",
+   "abbrev": "TCAT",
+   "owner": "Thomas Fowler",
+   "logo": "https://g.espncdn.com/lm-static/ffl/images/default_logos/14.svg",
+   "wins": 7,
+   "losses": 6,
+   "ties": 0,
+   "points_for": 1233.7,
+   "points_against": 1444.22,
+   "streak": "W3",
+   "all_play_pct": 0.2517,
+   "components": {
+    "win_pct": 0.5385,
+    "momentum": 1.0,
+    "scoring": 0.0,
+    "luck": 0.3566
+   },
+   "power_score": 0.6241,
+   "last_result": {
+    "result": "W",
+    "score": 87.48,
+    "opponent_score": 80.26,
+    "opponent": "Dake Bates"
+   },
+   "rank": 4,
+   "prev_rank": 6,
+   "movement": 2,
+   "starters": [
+    {
+     "player_id": 3929630,
+     "name": "Saquon Barkley",
+     "position": "RB",
+     "slot": "RB",
+     "points": 23.8,
+     "projected": 12.8,
+     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3929630.png",
+     "headshot_local": "assets/players/3929630.png"
+    },
+    {
+     "player_id": 4612826,
+     "name": "Ladd McConkey",
+     "position": "WR",
+     "slot": "WR",
+     "points": 17.2,
+     "projected": 10.72,
+     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4612826.png"
+    },
+    {
+     "player_id": 4569173,
+     "name": "Rhamondre Stevenson",
+     "position": "RB",
+     "slot": "FLEX",
+     "points": 15.6,
+     "projected": 14.4,
+     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4569173.png"
+    },
+    {
+     "player_id": 4608686,
+     "name": "Kyle Monangai",
+     "position": "RB",
+     "slot": "RB",
+     "points": 7.8,
+     "projected": 8.46,
+     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4608686.png"
+    },
+    {
+     "player_id": 3917232,
+     "name": "Tyler Bass",
+     "position": "K",
+     "slot": "K",
+     "points": 7.0,
+     "projected": 11.04,
+     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3917232.png"
+    },
+    {
+     "player_id": 15847,
+     "name": "Travis Kelce",
+     "position": "TE",
+     "slot": "TE",
+     "points": 6.4,
+     "projected": 11.15,
+     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/15847.png"
+    },
+    {
+     "player_id": 3912547,
+     "name": "Sam Darnold",
+     "position": "QB",
+     "slot": "QB",
+     "points": 6.28,
+     "projected": 17.86,
+     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3912547.png"
+    },
+    {
+     "player_id": 4426388,
+     "name": "Jameson Williams",
+     "position": "WR",
+     "slot": "WR",
+     "points": 3.4,
+     "projected": 12.77,
+     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4426388.png"
+    },
+    {
+     "player_id": -16028,
+     "name": "Commanders D/ST",
+     "position": "D/ST",
+     "slot": "D/ST",
+     "points": 0.0,
+     "projected": 4.86,
+     "headshot": ""
+    }
+   ],
+   "positional": {
+    "RB": 47.2,
+    "WR": 20.6,
+    "K": 7.0,
+    "TE": 6.4,
+    "QB": 6.28,
+    "D/ST": 0.0
+   },
+   "top_scorer": {
+    "player_id": 3929630,
+    "name": "Saquon Barkley",
+    "position": "RB",
+    "slot": "RB",
+    "points": 23.8,
+    "projected": 12.8,
+    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3929630.png",
+    "headshot_local": "assets/players/3929630.png"
+   },
+   "bench_points": 45.2,
+   "projected_total": 104.06,
+   "logo_local": "assets/logos/6-bingo-night-d7613d.svg",
+   "week_points": 87.48,
+   "week_proj_diff": -16.58,
+   "all_play": "2-9"
   },
   {
    "team_id": 9,
@@ -156,412 +570,550 @@
    "owner": "michael prince",
    "logo": "https://g.espncdn.com/lm-static/ffl/images/default_logos/4.svg",
    "wins": 8,
-   "losses": 4,
+   "losses": 5,
    "ties": 0,
-   "points_for": 1587.0,
-   "points_against": 1460.14,
-   "streak": "W2",
-   "all_play_pct": 0.6818,
+   "points_for": 1705.98,
+   "points_against": 1583.98,
+   "streak": "L1",
+   "all_play_pct": 0.6993,
    "components": {
-    "win_pct": 0.6667,
-    "momentum": 0.8,
+    "win_pct": 0.6154,
+    "momentum": 0.5,
     "scoring": 0.9091,
-    "luck": 0.5076
+    "luck": 0.542
    },
-   "power_score": 0.7405,
+   "power_score": 0.6059,
    "last_result": {
-    "result": "W",
-    "score": 155.44,
-    "opponent_score": 103.34,
-    "opponent": "Team Galakrond"
+    "result": "L",
+    "score": 118.98,
+    "opponent_score": 123.84,
+    "opponent": "Adams and Jefferson"
    },
-   "rank": 2,
+   "rank": 5,
    "prev_rank": 2,
-   "movement": 0,
+   "movement": -3,
    "starters": [
     {
      "player_id": 4429795,
      "name": "Jahmyr Gibbs",
      "position": "RB",
      "slot": "RB",
-     "points": 48.2,
-     "projected": 26.18,
+     "points": 23.5,
+     "projected": 28.42,
      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4429795.png",
      "headshot_local": "assets/players/4429795.png"
-    },
-    {
-     "player_id": 4596448,
-     "name": "Bucky Irving",
-     "position": "RB",
-     "slot": "FLEX",
-     "points": 29.7,
-     "projected": 20.97,
-     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4596448.png"
-    },
-    {
-     "player_id": 4361370,
-     "name": "Chris Olave",
-     "position": "WR",
-     "slot": "WR",
-     "points": 19.9,
-     "projected": 13.82,
-     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4361370.png"
-    },
-    {
-     "player_id": 3042519,
-     "name": "Aaron Jones Sr.",
-     "position": "RB",
-     "slot": "RB",
-     "points": 14.0,
-     "projected": 10.29,
-     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3042519.png"
-    },
-    {
-     "player_id": 2991662,
-     "name": "Mack Hollins",
-     "position": "WR",
-     "slot": "WR",
-     "points": 12.2,
-     "projected": 8.29,
-     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/2991662.png"
-    },
-    {
-     "player_id": 5083076,
-     "name": "Harold Fannin Jr.",
-     "position": "TE",
-     "slot": "TE",
-     "points": 10.9,
-     "projected": 11.46,
-     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/5083076.png"
-    },
-    {
-     "player_id": 3953687,
-     "name": "Brandon Aubrey",
-     "position": "K",
-     "slot": "K",
-     "points": 9.0,
-     "projected": 10.64,
-     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3953687.png"
-    },
-    {
-     "player_id": -16007,
-     "name": "Broncos D/ST",
-     "position": "D/ST",
-     "slot": "D/ST",
-     "points": 8.0,
-     "projected": 5.77,
-     "headshot": ""
     },
     {
      "player_id": 3918298,
      "name": "Josh Allen",
      "position": "QB",
      "slot": "QB",
-     "points": 3.54,
-     "projected": 18.06,
+     "points": 21.68,
+     "projected": 20.34,
      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3918298.png"
+    },
+    {
+     "player_id": 4596448,
+     "name": "Bucky Irving",
+     "position": "RB",
+     "slot": "FLEX",
+     "points": 20.8,
+     "projected": 22.29,
+     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4596448.png"
+    },
+    {
+     "player_id": 3042519,
+     "name": "Aaron Jones Sr.",
+     "position": "RB",
+     "slot": "RB",
+     "points": 16.8,
+     "projected": 10.95,
+     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3042519.png"
+    },
+    {
+     "player_id": 5083076,
+     "name": "Harold Fannin Jr.",
+     "position": "TE",
+     "slot": "TE",
+     "points": 11.1,
+     "projected": 9.68,
+     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/5083076.png"
+    },
+    {
+     "player_id": -16007,
+     "name": "Broncos D/ST",
+     "position": "D/ST",
+     "slot": "D/ST",
+     "points": 10.0,
+     "projected": 7.62,
+     "headshot": ""
+    },
+    {
+     "player_id": 2991662,
+     "name": "Mack Hollins",
+     "position": "WR",
+     "slot": "WR",
+     "points": 9.2,
+     "projected": 7.65,
+     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/2991662.png"
+    },
+    {
+     "player_id": 3953687,
+     "name": "Brandon Aubrey",
+     "position": "K",
+     "slot": "K",
+     "points": 4.0,
+     "projected": 9.96,
+     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3953687.png"
+    },
+    {
+     "player_id": 4361370,
+     "name": "Chris Olave",
+     "position": "WR",
+     "slot": "WR",
+     "points": 1.9,
+     "projected": 14.01,
+     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4361370.png"
     }
    ],
    "positional": {
-    "RB": 91.9,
-    "WR": 32.1,
-    "TE": 10.9,
-    "K": 9.0,
-    "D/ST": 8.0,
-    "QB": 3.54
+    "RB": 61.1,
+    "QB": 21.68,
+    "TE": 11.1,
+    "D/ST": 10.0,
+    "WR": 11.1,
+    "K": 4.0
    },
    "top_scorer": {
     "player_id": 4429795,
     "name": "Jahmyr Gibbs",
     "position": "RB",
     "slot": "RB",
-    "points": 48.2,
-    "projected": 26.18,
+    "points": 23.5,
+    "projected": 28.42,
     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4429795.png",
     "headshot_local": "assets/players/4429795.png"
    },
-   "bench_points": 26.16,
-   "projected_total": 125.48,
+   "bench_points": 68.2,
+   "projected_total": 130.92,
    "logo_local": "assets/logos/9-michael-s-monstrous-team-1ae92f.svg",
-   "week_points": 155.44,
-   "week_proj_diff": 29.96,
-   "all_play": "11-0"
+   "week_points": 118.98,
+   "week_proj_diff": -11.94,
+   "all_play": "10-1"
   },
   {
-   "team_id": 3,
-   "name": "CeeDeez Nutz",
-   "abbrev": "SKY",
-   "owner": "skyler cortez",
-   "logo": "https://g.espncdn.com/lm-static/ffl/images/default_logos/20.svg",
-   "wins": 8,
-   "losses": 4,
+   "team_id": 4,
+   "name": "Cortisol Spyke Weeks",
+   "abbrev": "MAXX",
+   "owner": "Mason Morgan",
+   "logo": "https://mystique-api.fantasy.espn.com/apis/v1/domains/lm/images/97d70710-a667-11f1-8623-4f919cfbc4d9",
+   "wins": 7,
+   "losses": 6,
    "ties": 0,
-   "points_for": 1474.22,
-   "points_against": 1249.82,
+   "points_for": 1581.74,
+   "points_against": 1510.06,
    "streak": "W1",
-   "all_play_pct": 0.5758,
+   "all_play_pct": 0.5664,
    "components": {
-    "win_pct": 0.6667,
-    "momentum": 0.7,
+    "win_pct": 0.5385,
+    "momentum": 0.5,
     "scoring": 0.7273,
-    "luck": 0.4545
+    "luck": 0.514
    },
-   "power_score": 0.6679,
+   "power_score": 0.549,
    "last_result": {
     "result": "W",
-    "score": 147.52,
-    "opponent_score": 77.44,
-    "opponent": "Cortisol Spyke Weeks"
+    "score": 100.72,
+    "opponent_score": 94.86,
+    "opponent": "roadrunners"
    },
-   "rank": 3,
-   "prev_rank": 3,
-   "movement": 0,
-   "starters": [
-    {
-     "player_id": 4241478,
-     "name": "DeVonta Smith",
-     "position": "WR",
-     "slot": "WR",
-     "points": 43.0,
-     "projected": 14.28,
-     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4241478.png",
-     "headshot_local": "assets/players/4241478.png"
-    },
-    {
-     "player_id": 4241389,
-     "name": "CeeDee Lamb",
-     "position": "WR",
-     "slot": "FLEX",
-     "points": 20.4,
-     "projected": 20.35,
-     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4241389.png"
-    },
-    {
-     "player_id": -16016,
-     "name": "Vikings D/ST",
-     "position": "D/ST",
-     "slot": "D/ST",
-     "points": 17.0,
-     "projected": 6.29,
-     "headshot": ""
-    },
-    {
-     "player_id": 4248528,
-     "name": "Christian Watson",
-     "position": "WR",
-     "slot": "WR",
-     "points": 16.5,
-     "projected": 13.56,
-     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4248528.png"
-    },
-    {
-     "player_id": 4575131,
-     "name": "Jacory Croskey-Merritt",
-     "position": "RB",
-     "slot": "RB",
-     "points": 15.7,
-     "projected": 11.42,
-     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4575131.png"
-    },
-    {
-     "player_id": 4686361,
-     "name": "Cam Little",
-     "position": "K",
-     "slot": "K",
-     "points": 15.0,
-     "projected": 12.55,
-     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4686361.png"
-    },
-    {
-     "player_id": 4433970,
-     "name": "J.J. McCarthy",
-     "position": "QB",
-     "slot": "QB",
-     "points": 12.62,
-     "projected": 16.51,
-     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4433970.png"
-    },
-    {
-     "player_id": 4362238,
-     "name": "Chase Brown",
-     "position": "RB",
-     "slot": "RB",
-     "points": 4.0,
-     "projected": 16.43,
-     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4362238.png"
-    },
-    {
-     "player_id": 4385690,
-     "name": "Dalton Kincaid",
-     "position": "TE",
-     "slot": "TE",
-     "points": 3.3,
-     "projected": 8.19,
-     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4385690.png"
-    }
-   ],
-   "positional": {
-    "WR": 79.9,
-    "D/ST": 17.0,
-    "RB": 19.7,
-    "K": 15.0,
-    "QB": 12.62,
-    "TE": 3.3
-   },
-   "top_scorer": {
-    "player_id": 4241478,
-    "name": "DeVonta Smith",
-    "position": "WR",
-    "slot": "WR",
-    "points": 43.0,
-    "projected": 14.28,
-    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4241478.png",
-    "headshot_local": "assets/players/4241478.png"
-   },
-   "bench_points": 48.6,
-   "projected_total": 119.58,
-   "logo_local": "assets/logos/3-ceedeez-nutz-2d8247.svg",
-   "week_points": 147.52,
-   "week_proj_diff": 27.94,
-   "all_play": "9-2"
-  },
-  {
-   "team_id": 5,
-   "name": "Adams and Jefferson",
-   "abbrev": "JEFF",
-   "owner": "Lyudmil Zdravkov",
-   "logo": "https://g.espncdn.com/lm-static/ffl/images/default_logos/1.svg",
-   "wins": 4,
-   "losses": 8,
-   "ties": 0,
-   "points_for": 1383.66,
-   "points_against": 1459.64,
-   "streak": "W3",
-   "all_play_pct": 0.4242,
-   "components": {
-    "win_pct": 0.3333,
-    "momentum": 1.0,
-    "scoring": 0.4545,
-    "luck": 0.5455
-   },
-   "power_score": 0.6394,
-   "last_result": {
-    "result": "W",
-    "score": 122.0,
-    "opponent_score": 90.12,
-    "opponent": "Drake Maye Sucks Ass"
-   },
-   "rank": 4,
-   "prev_rank": 5,
+   "rank": 6,
+   "prev_rank": 7,
    "movement": 1,
    "starters": [
     {
-     "player_id": 4711533,
-     "name": "Ollie Gordon II",
-     "position": "RB",
-     "slot": "RB",
-     "points": 18.3,
-     "projected": 13.95,
-     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4711533.png",
-     "headshot_local": "assets/players/4711533.png"
-    },
-    {
-     "player_id": 2971573,
-     "name": "Ka'imi Fairbairn",
-     "position": "K",
-     "slot": "K",
-     "points": 17.0,
-     "projected": 9.76,
-     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/2971573.png"
-    },
-    {
-     "player_id": 4430737,
-     "name": "Kyren Williams",
-     "position": "RB",
-     "slot": "RB",
-     "points": 16.5,
-     "projected": 17.09,
-     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4430737.png"
-    },
-    {
-     "player_id": 4262921,
-     "name": "Justin Jefferson",
+     "player_id": 4362628,
+     "name": "Ja'Marr Chase",
      "position": "WR",
      "slot": "WR",
-     "points": 15.4,
-     "projected": 20.1,
-     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4262921.png"
+     "points": 29.2,
+     "projected": 20.54,
+     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4362628.png",
+     "headshot_local": "assets/players/4362628.png"
     },
     {
-     "player_id": 4685472,
-     "name": "Tetairoa McMillan",
-     "position": "WR",
-     "slot": "WR",
-     "points": 13.7,
-     "projected": 13.38,
-     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4685472.png"
-    },
-    {
-     "player_id": 3040151,
-     "name": "George Kittle",
+     "player_id": 4361050,
+     "name": "Isaiah Likely",
      "position": "TE",
      "slot": "TE",
-     "points": 13.5,
-     "projected": 12.28,
-     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3040151.png"
+     "points": 18.7,
+     "projected": 11.2,
+     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4361050.png"
     },
     {
-     "player_id": 3916433,
-     "name": "Jakobi Meyers",
+     "player_id": 3046779,
+     "name": "Jared Goff",
+     "position": "QB",
+     "slot": "QB",
+     "points": 15.32,
+     "projected": 18.69,
+     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3046779.png"
+    },
+    {
+     "player_id": 4569987,
+     "name": "Jaylen Warren",
+     "position": "RB",
+     "slot": "RB",
+     "points": 11.7,
+     "projected": 13.92,
+     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4569987.png"
+    },
+    {
+     "player_id": 4685278,
+     "name": "Luther Burden III",
      "position": "WR",
      "slot": "FLEX",
-     "points": 12.0,
-     "projected": 14.05,
-     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3916433.png"
+     "points": 8.5,
+     "projected": 11.69,
+     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4685278.png"
     },
     {
-     "player_id": -16014,
-     "name": "Rams D/ST",
+     "player_id": 17372,
+     "name": "Chris Boswell",
+     "position": "K",
+     "slot": "K",
+     "points": 7.0,
+     "projected": 8.15,
+     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/17372.png"
+    },
+    {
+     "player_id": 4426354,
+     "name": "George Pickens",
+     "position": "WR",
+     "slot": "WR",
+     "points": 5.3,
+     "projected": 14.86,
+     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4426354.png"
+    },
+    {
+     "player_id": -16002,
+     "name": "Bills D/ST",
      "position": "D/ST",
      "slot": "D/ST",
-     "points": 12.0,
-     "projected": 7.76,
+     "points": 5.0,
+     "projected": 7.39,
      "headshot": ""
     },
     {
-     "player_id": 12483,
-     "name": "Matthew Stafford",
-     "position": "QB",
-     "slot": "QB",
-     "points": 3.6,
-     "projected": 14.73,
-     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/12483.png"
+     "player_id": 4430871,
+     "name": "Sean Tucker",
+     "position": "RB",
+     "slot": "RB",
+     "points": 0.0,
+     "projected": 7.55,
+     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4430871.png"
     }
    ],
    "positional": {
-    "RB": 34.8,
-    "K": 17.0,
-    "WR": 41.1,
-    "TE": 13.5,
-    "D/ST": 12.0,
-    "QB": 3.6
+    "WR": 43.0,
+    "TE": 18.7,
+    "QB": 15.32,
+    "RB": 11.7,
+    "K": 7.0,
+    "D/ST": 5.0
    },
    "top_scorer": {
-    "player_id": 4711533,
-    "name": "Ollie Gordon II",
-    "position": "RB",
-    "slot": "RB",
-    "points": 18.3,
-    "projected": 13.95,
-    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4711533.png",
-    "headshot_local": "assets/players/4711533.png"
+    "player_id": 4362628,
+    "name": "Ja'Marr Chase",
+    "position": "WR",
+    "slot": "WR",
+    "points": 29.2,
+    "projected": 20.54,
+    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4362628.png",
+    "headshot_local": "assets/players/4362628.png"
    },
-   "bench_points": 95.16,
-   "projected_total": 123.1,
-   "logo_local": "assets/logos/5-adams-and-jefferson-33999f.svg",
-   "week_points": 122.0,
-   "week_proj_diff": -1.1,
+   "bench_points": 41.42,
+   "projected_total": 113.99,
+   "logo_local": "assets/logos/4-cortisol-spyke-weeks.png",
+   "week_points": 100.72,
+   "week_proj_diff": -13.27,
    "all_play": "5-6"
+  },
+  {
+   "team_id": 11,
+   "name": "Drake Maye Sucks Ass",
+   "abbrev": "ASS",
+   "owner": "Jackson Helling",
+   "logo": "https://mystique-api.fantasy.espn.com/apis/v1/domains/lm/images/6301ba50-bac4-11f1-be69-d364b1302012",
+   "wins": 7,
+   "losses": 6,
+   "ties": 0,
+   "points_for": 1348.12,
+   "points_against": 1408.12,
+   "streak": "W1",
+   "all_play_pct": 0.3916,
+   "components": {
+    "win_pct": 0.5385,
+    "momentum": 0.7,
+    "scoring": 0.0909,
+    "luck": 0.4266
+   },
+   "power_score": 0.5248,
+   "last_result": {
+    "result": "W",
+    "score": 110.56,
+    "opponent_score": 79.3,
+    "opponent": "Ben's Brilliant Team"
+   },
+   "rank": 7,
+   "prev_rank": 10,
+   "movement": 3,
+   "starters": [
+    {
+     "player_id": 4426502,
+     "name": "Drake London",
+     "position": "WR",
+     "slot": "WR",
+     "points": 22.8,
+     "projected": 15.5,
+     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4426502.png",
+     "headshot_local": "assets/players/4426502.png"
+    },
+    {
+     "player_id": 4432762,
+     "name": "Shedeur Sanders",
+     "position": "QB",
+     "slot": "QB",
+     "points": 21.86,
+     "projected": 12.39,
+     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4432762.png"
+    },
+    {
+     "player_id": 4870653,
+     "name": "KC Concepcion",
+     "position": "WR",
+     "slot": "FLEX",
+     "points": 17.4,
+     "projected": 9.24,
+     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4870653.png"
+    },
+    {
+     "player_id": 4374302,
+     "name": "Amon-Ra St. Brown",
+     "position": "WR",
+     "slot": "WR",
+     "points": 12.1,
+     "projected": 18.72,
+     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4374302.png"
+    },
+    {
+     "player_id": -16027,
+     "name": "Buccaneers D/ST",
+     "position": "D/ST",
+     "slot": "D/ST",
+     "points": 11.0,
+     "projected": 7.1,
+     "headshot": ""
+    },
+    {
+     "player_id": 4429059,
+     "name": "Woody Marks",
+     "position": "RB",
+     "slot": "RB",
+     "points": 7.9,
+     "projected": 7.04,
+     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4429059.png"
+    },
+    {
+     "player_id": 4689936,
+     "name": "Jake Bates",
+     "position": "K",
+     "slot": "K",
+     "points": 7.0,
+     "projected": 9.99,
+     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4689936.png"
+    },
+    {
+     "player_id": 4430027,
+     "name": "Sam LaPorta",
+     "position": "TE",
+     "slot": "TE",
+     "points": 5.3,
+     "projected": 10.81,
+     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4430027.png"
+    },
+    {
+     "player_id": 3068267,
+     "name": "Austin Ekeler",
+     "position": "RB",
+     "slot": "RB",
+     "points": 5.2,
+     "projected": 9.24,
+     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3068267.png"
+    }
+   ],
+   "positional": {
+    "WR": 52.3,
+    "QB": 21.86,
+    "D/ST": 11.0,
+    "RB": 13.1,
+    "K": 7.0,
+    "TE": 5.3
+   },
+   "top_scorer": {
+    "player_id": 4426502,
+    "name": "Drake London",
+    "position": "WR",
+    "slot": "WR",
+    "points": 22.8,
+    "projected": 15.5,
+    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4426502.png",
+    "headshot_local": "assets/players/4426502.png"
+   },
+   "bench_points": 23.9,
+   "projected_total": 100.03,
+   "logo_local": "assets/logos/11-drake-maye-clown.png",
+   "week_points": 110.56,
+   "week_proj_diff": 10.53,
+   "all_play": "8-3"
+  },
+  {
+   "team_id": 12,
+   "name": "Team evil ",
+   "abbrev": "KILL",
+   "owner": "kelly brown",
+   "logo": "https://mystique-api.fantasy.espn.com/apis/v1/domains/lm/images/9ea9a430-de25-11f1-9f2d-df5280583fad",
+   "wins": 7,
+   "losses": 6,
+   "ties": 0,
+   "points_for": 1501.9,
+   "points_against": 1513.64,
+   "streak": "W1",
+   "all_play_pct": 0.5105,
+   "components": {
+    "win_pct": 0.5385,
+    "momentum": 0.5,
+    "scoring": 0.5455,
+    "luck": 0.486
+   },
+   "power_score": 0.5189,
+   "last_result": {
+    "result": "W",
+    "score": 106.84,
+    "opponent_score": 93.82,
+    "opponent": "Purdy Seconds to Mars"
+   },
+   "rank": 8,
+   "prev_rank": 8,
+   "movement": 0,
+   "starters": [
+    {
+     "player_id": 4431299,
+     "name": "Rome Odunze",
+     "position": "WR",
+     "slot": "WR",
+     "points": 29.9,
+     "projected": 11.27,
+     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4431299.png",
+     "headshot_local": "assets/players/4431299.png"
+    },
+    {
+     "player_id": 3117251,
+     "name": "Christian McCaffrey",
+     "position": "RB",
+     "slot": "RB",
+     "points": 24.8,
+     "projected": 20.01,
+     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3117251.png"
+    },
+    {
+     "player_id": 4040761,
+     "name": "Devin Singletary",
+     "position": "RB",
+     "slot": "FLEX",
+     "points": 11.2,
+     "projected": 12.82,
+     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4040761.png"
+    },
+    {
+     "player_id": 3915511,
+     "name": "Joe Burrow",
+     "position": "QB",
+     "slot": "QB",
+     "points": 10.24,
+     "projected": 19.14,
+     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3915511.png"
+    },
+    {
+     "player_id": -16021,
+     "name": "Eagles D/ST",
+     "position": "D/ST",
+     "slot": "D/ST",
+     "points": 8.0,
+     "projected": 6.86,
+     "headshot": ""
+    },
+    {
+     "player_id": 3050478,
+     "name": "Jake Elliott",
+     "position": "K",
+     "slot": "K",
+     "points": 8.0,
+     "projected": 8.1,
+     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3050478.png"
+    },
+    {
+     "player_id": 4880281,
+     "name": "Jordyn Tyson",
+     "position": "WR",
+     "slot": "WR",
+     "points": 5.8,
+     "projected": 8.47,
+     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4880281.png"
+    },
+    {
+     "player_id": 4685382,
+     "name": "Omarion Hampton",
+     "position": "RB",
+     "slot": "RB",
+     "points": 4.9,
+     "projected": 14.15,
+     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4685382.png"
+    },
+    {
+     "player_id": 4367209,
+     "name": "Greg Dulcich",
+     "position": "TE",
+     "slot": "TE",
+     "points": 4.0,
+     "projected": 7.34,
+     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4367209.png"
+    }
+   ],
+   "positional": {
+    "WR": 35.7,
+    "RB": 40.9,
+    "QB": 10.24,
+    "D/ST": 8.0,
+    "K": 8.0,
+    "TE": 4.0
+   },
+   "top_scorer": {
+    "player_id": 4431299,
+    "name": "Rome Odunze",
+    "position": "WR",
+    "slot": "WR",
+    "points": 29.9,
+    "projected": 11.27,
+    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4431299.png",
+    "headshot_local": "assets/players/4431299.png"
+   },
+   "bench_points": 49.2,
+   "projected_total": 108.16,
+   "logo_local": "assets/logos/12-team-evil-mourinho.png",
+   "week_points": 106.84,
+   "week_proj_diff": -1.32,
+   "all_play": "7-4"
   },
   {
    "team_id": 8,
@@ -570,550 +1122,136 @@
    "owner": "Jake Danielson",
    "logo": "https://mystique-api.fantasy.espn.com/apis/v1/domains/lm/images/4ebb07c0-b5ee-11f1-b70e-3b79d16938b9",
    "wins": 7,
-   "losses": 5,
+   "losses": 6,
    "ties": 0,
-   "points_for": 1412.34,
-   "points_against": 1209.56,
-   "streak": "W1",
-   "all_play_pct": 0.5682,
+   "points_for": 1492.6,
+   "points_against": 1297.04,
+   "streak": "L1",
+   "all_play_pct": 0.5315,
    "components": {
-    "win_pct": 0.5833,
-    "momentum": 0.5,
-    "scoring": 0.6364,
-    "luck": 0.4924
+    "win_pct": 0.5385,
+    "momentum": 0.3,
+    "scoring": 0.4545,
+    "luck": 0.4965
    },
-   "power_score": 0.5489,
+   "power_score": 0.4263,
    "last_result": {
-    "result": "W",
-    "score": 147.2,
-    "opponent_score": 97.34,
-    "opponent": "Team evil "
+    "result": "L",
+    "score": 80.26,
+    "opponent_score": 87.48,
+    "opponent": "Bingo Night"
    },
-   "rank": 5,
-   "prev_rank": 10,
-   "movement": 5,
+   "rank": 9,
+   "prev_rank": 5,
+   "movement": -4,
    "starters": [
     {
-     "player_id": 4361579,
-     "name": "Javonte Williams",
-     "position": "RB",
-     "slot": "RB",
-     "points": 33.3,
-     "projected": 17.03,
-     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4361579.png",
-     "headshot_local": "assets/players/4361579.png"
-    },
-    {
-     "player_id": -16023,
-     "name": "Steelers D/ST",
-     "position": "D/ST",
-     "slot": "D/ST",
-     "points": 26.0,
-     "projected": 6.7,
-     "headshot": ""
-    },
-    {
-     "player_id": 4431611,
-     "name": "Caleb Williams",
+     "player_id": 4036378,
+     "name": "Jordan Love",
      "position": "QB",
      "slot": "QB",
-     "points": 25.3,
-     "projected": 15.9,
-     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4431611.png"
-    },
-    {
-     "player_id": 4890973,
-     "name": "Ashton Jeanty",
-     "position": "RB",
-     "slot": "FLEX",
-     "points": 13.8,
-     "projected": 15.66,
-     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4890973.png"
-    },
-    {
-     "player_id": 2976212,
-     "name": "Stefon Diggs",
-     "position": "WR",
-     "slot": "WR",
-     "points": 13.6,
-     "projected": 12.61,
-     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/2976212.png"
+     "points": 23.76,
+     "projected": 16.51,
+     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4036378.png",
+     "headshot_local": "assets/players/4036378.png"
     },
     {
      "player_id": 4239996,
      "name": "Travis Etienne Jr.",
      "position": "RB",
      "slot": "RB",
-     "points": 11.9,
-     "projected": 11.02,
+     "points": 13.4,
+     "projected": 13.0,
      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4239996.png"
     },
     {
-     "player_id": 4430539,
-     "name": "Brenton Strange",
-     "position": "TE",
-     "slot": "TE",
-     "points": 10.8,
-     "projected": 9.33,
-     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4430539.png"
+     "player_id": -16023,
+     "name": "Steelers D/ST",
+     "position": "D/ST",
+     "slot": "D/ST",
+     "points": 8.0,
+     "projected": 5.88,
+     "headshot": ""
+    },
+    {
+     "player_id": 4361579,
+     "name": "Javonte Williams",
+     "position": "RB",
+     "slot": "RB",
+     "points": 7.6,
+     "projected": 14.94,
+     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4361579.png"
+    },
+    {
+     "player_id": 3915416,
+     "name": "DJ Moore",
+     "position": "WR",
+     "slot": "FLEX",
+     "points": 7.5,
+     "projected": 13.46,
+     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3915416.png"
+    },
+    {
+     "player_id": 4710855,
+     "name": "Konata Mumpfield",
+     "position": "WR",
+     "slot": "WR",
+     "points": 6.3,
+     "projected": 8.27,
+     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4710855.png"
+    },
+    {
+     "player_id": 2976212,
+     "name": "Stefon Diggs",
+     "position": "WR",
+     "slot": "WR",
+     "points": 6.0,
+     "projected": 12.81,
+     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/2976212.png"
     },
     {
      "player_id": 4360234,
      "name": "Evan McPherson",
      "position": "K",
      "slot": "K",
-     "points": 9.0,
-     "projected": 8.43,
+     "points": 4.0,
+     "projected": 7.39,
      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4360234.png"
     },
     {
-     "player_id": 3915416,
-     "name": "DJ Moore",
-     "position": "WR",
-     "slot": "WR",
-     "points": 3.5,
-     "projected": 12.35,
-     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3915416.png"
-    }
-   ],
-   "positional": {
-    "RB": 59.0,
-    "D/ST": 26.0,
-    "QB": 25.3,
-    "WR": 17.1,
-    "TE": 10.8,
-    "K": 9.0
-   },
-   "top_scorer": {
-    "player_id": 4361579,
-    "name": "Javonte Williams",
-    "position": "RB",
-    "slot": "RB",
-    "points": 33.3,
-    "projected": 17.03,
-    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4361579.png",
-    "headshot_local": "assets/players/4361579.png"
-   },
-   "bench_points": 48.52,
-   "projected_total": 109.03,
-   "logo_local": "assets/logos/8-dake-bates.png",
-   "week_points": 147.2,
-   "week_proj_diff": 38.17,
-   "all_play": "8-3"
-  },
-  {
-   "team_id": 6,
-   "name": "Bingo Night",
-   "abbrev": "TCAT",
-   "owner": "Thomas Fowler",
-   "logo": "https://g.espncdn.com/lm-static/ffl/images/default_logos/14.svg",
-   "wins": 6,
-   "losses": 6,
-   "ties": 0,
-   "points_for": 1146.22,
-   "points_against": 1363.96,
-   "streak": "W2",
-   "all_play_pct": 0.2576,
-   "components": {
-    "win_pct": 0.5,
-    "momentum": 0.8,
-    "scoring": 0.0,
-    "luck": 0.3788
-   },
-   "power_score": 0.5329,
-   "last_result": {
-    "result": "W",
-    "score": 129.2,
-    "opponent_score": 114.12,
-    "opponent": "roadrunners"
-   },
-   "rank": 6,
-   "prev_rank": 9,
-   "movement": 3,
-   "starters": [
-    {
-     "player_id": 4569173,
-     "name": "Rhamondre Stevenson",
-     "position": "RB",
-     "slot": "RB",
-     "points": 42.0,
-     "projected": 13.1,
-     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4569173.png",
-     "headshot_local": "assets/players/4569173.png"
-    },
-    {
-     "player_id": -16028,
-     "name": "Commanders D/ST",
-     "position": "D/ST",
-     "slot": "D/ST",
-     "points": 20.0,
-     "projected": 8.01,
-     "headshot": ""
-    },
-    {
-     "player_id": 3122840,
-     "name": "Deshaun Watson",
-     "position": "QB",
-     "slot": "QB",
-     "points": 17.4,
-     "projected": 19.04,
-     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3122840.png"
-    },
-    {
-     "player_id": 4426388,
-     "name": "Jameson Williams",
-     "position": "WR",
-     "slot": "WR",
-     "points": 14.0,
-     "projected": 12.34,
-     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4426388.png"
-    },
-    {
-     "player_id": 15847,
-     "name": "Travis Kelce",
+     "player_id": 4572680,
+     "name": "Tucker Kraft",
      "position": "TE",
      "slot": "TE",
-     "points": 11.1,
-     "projected": 11.31,
-     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/15847.png"
-    },
-    {
-     "player_id": 3917232,
-     "name": "Tyler Bass",
-     "position": "K",
-     "slot": "K",
-     "points": 11.0,
-     "projected": 10.1,
-     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3917232.png"
-    },
-    {
-     "player_id": 5081432,
-     "name": "Antonio Williams",
-     "position": "WR",
-     "slot": "FLEX",
-     "points": 7.2,
-     "projected": 11.53,
-     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/5081432.png"
-    },
-    {
-     "player_id": 4612826,
-     "name": "Ladd McConkey",
-     "position": "WR",
-     "slot": "WR",
-     "points": 5.8,
-     "projected": 11.76,
-     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4612826.png"
-    },
-    {
-     "player_id": 3929630,
-     "name": "Saquon Barkley",
-     "position": "RB",
-     "slot": "RB",
-     "points": 0.7,
-     "projected": 14.19,
-     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3929630.png"
+     "points": 3.7,
+     "projected": 9.41,
+     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4572680.png"
     }
    ],
    "positional": {
-    "RB": 42.7,
-    "D/ST": 20.0,
-    "QB": 17.4,
-    "WR": 27.0,
-    "TE": 11.1,
-    "K": 11.0
+    "QB": 23.76,
+    "RB": 21.0,
+    "D/ST": 8.0,
+    "WR": 19.8,
+    "K": 4.0,
+    "TE": 3.7
    },
    "top_scorer": {
-    "player_id": 4569173,
-    "name": "Rhamondre Stevenson",
-    "position": "RB",
-    "slot": "RB",
-    "points": 42.0,
-    "projected": 13.1,
-    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4569173.png",
-    "headshot_local": "assets/players/4569173.png"
-   },
-   "bench_points": 53.7,
-   "projected_total": 111.38,
-   "logo_local": "assets/logos/6-bingo-night-d7613d.svg",
-   "week_points": 129.2,
-   "week_proj_diff": 17.82,
-   "all_play": "7-4"
-  },
-  {
-   "team_id": 4,
-   "name": "Cortisol Spyke Weeks",
-   "abbrev": "MAXX",
-   "owner": "Mason Morgan",
-   "logo": "https://mystique-api.fantasy.espn.com/apis/v1/domains/lm/images/97d70710-a667-11f1-8623-4f919cfbc4d9",
-   "wins": 6,
-   "losses": 6,
-   "ties": 0,
-   "points_for": 1481.02,
-   "points_against": 1415.2,
-   "streak": "L2",
-   "all_play_pct": 0.5758,
-   "components": {
-    "win_pct": 0.5,
-    "momentum": 0.2,
-    "scoring": 0.8182,
-    "luck": 0.5379
-   },
-   "power_score": 0.4315,
-   "last_result": {
-    "result": "L",
-    "score": 77.44,
-    "opponent_score": 147.52,
-    "opponent": "CeeDeez Nutz"
-   },
-   "rank": 7,
-   "prev_rank": 7,
-   "movement": 0,
-   "starters": [
-    {
-     "player_id": 2577417,
-     "name": "Dak Prescott",
-     "position": "QB",
-     "slot": "QB",
-     "points": 25.54,
-     "projected": 19.57,
-     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/2577417.png",
-     "headshot_local": "assets/players/2577417.png"
-    },
-    {
-     "player_id": 4426354,
-     "name": "George Pickens",
-     "position": "WR",
-     "slot": "WR",
-     "points": 11.7,
-     "projected": 14.98,
-     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4426354.png"
-    },
-    {
-     "player_id": 17372,
-     "name": "Chris Boswell",
-     "position": "K",
-     "slot": "K",
-     "points": 10.0,
-     "projected": 8.66,
-     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/17372.png"
-    },
-    {
-     "player_id": 3043078,
-     "name": "Derrick Henry",
-     "position": "RB",
-     "slot": "RB",
-     "points": 9.6,
-     "projected": 14.61,
-     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3043078.png"
-    },
-    {
-     "player_id": 4685278,
-     "name": "Luther Burden III",
-     "position": "WR",
-     "slot": "FLEX",
-     "points": 7.5,
-     "projected": 13.05,
-     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4685278.png"
-    },
-    {
-     "player_id": 4569987,
-     "name": "Jaylen Warren",
-     "position": "RB",
-     "slot": "RB",
-     "points": 5.6,
-     "projected": 14.48,
-     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4569987.png"
-    },
-    {
-     "player_id": 4361050,
-     "name": "Isaiah Likely",
-     "position": "TE",
-     "slot": "TE",
-     "points": 4.0,
-     "projected": 12.2,
-     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4361050.png"
-    },
-    {
-     "player_id": 4362628,
-     "name": "Ja'Marr Chase",
-     "position": "WR",
-     "slot": "WR",
-     "points": 2.5,
-     "projected": 23.54,
-     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4362628.png"
-    },
-    {
-     "player_id": -16024,
-     "name": "Chargers D/ST",
-     "position": "D/ST",
-     "slot": "D/ST",
-     "points": 1.0,
-     "projected": 6.94,
-     "headshot": ""
-    }
-   ],
-   "positional": {
-    "QB": 25.54,
-    "WR": 21.7,
-    "K": 10.0,
-    "RB": 15.2,
-    "TE": 4.0,
-    "D/ST": 1.0
-   },
-   "top_scorer": {
-    "player_id": 2577417,
-    "name": "Dak Prescott",
+    "player_id": 4036378,
+    "name": "Jordan Love",
     "position": "QB",
     "slot": "QB",
-    "points": 25.54,
-    "projected": 19.57,
-    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/2577417.png",
-    "headshot_local": "assets/players/2577417.png"
+    "points": 23.76,
+    "projected": 16.51,
+    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4036378.png",
+    "headshot_local": "assets/players/4036378.png"
    },
-   "bench_points": 54.32,
-   "projected_total": 128.03,
-   "logo_local": "assets/logos/4-cortisol-spyke-weeks.png",
-   "week_points": 77.44,
-   "week_proj_diff": -50.59,
-   "all_play": "0-11"
-  },
-  {
-   "team_id": 12,
-   "name": "Team evil ",
-   "abbrev": "KILL",
-   "owner": "kelly brown",
-   "logo": "https://mystique-api.fantasy.espn.com/apis/v1/domains/lm/images/9ea9a430-de25-11f1-9f2d-df5280583fad",
-   "wins": 6,
-   "losses": 6,
-   "ties": 0,
-   "points_for": 1395.06,
-   "points_against": 1419.82,
-   "streak": "L2",
-   "all_play_pct": 0.5,
-   "components": {
-    "win_pct": 0.5,
-    "momentum": 0.2,
-    "scoring": 0.5455,
-    "luck": 0.5
-   },
-   "power_score": 0.3868,
-   "last_result": {
-    "result": "L",
-    "score": 97.34,
-    "opponent_score": 147.2,
-    "opponent": "Dake Bates"
-   },
-   "rank": 8,
-   "prev_rank": 6,
-   "movement": -2,
-   "starters": [
-    {
-     "player_id": 4685382,
-     "name": "Omarion Hampton",
-     "position": "RB",
-     "slot": "RB",
-     "points": 19.9,
-     "projected": 13.97,
-     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4685382.png",
-     "headshot_local": "assets/players/4685382.png"
-    },
-    {
-     "player_id": 3915511,
-     "name": "Joe Burrow",
-     "position": "QB",
-     "slot": "QB",
-     "points": 19.14,
-     "projected": 22.38,
-     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3915511.png"
-    },
-    {
-     "player_id": 3117251,
-     "name": "Christian McCaffrey",
-     "position": "RB",
-     "slot": "RB",
-     "points": 19.1,
-     "projected": 18.1,
-     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3117251.png"
-    },
-    {
-     "player_id": 4569618,
-     "name": "Garrett Wilson",
-     "position": "WR",
-     "slot": "WR",
-     "points": 11.4,
-     "projected": 14.27,
-     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4569618.png"
-    },
-    {
-     "player_id": 3124679,
-     "name": "Jason Sanders",
-     "position": "K",
-     "slot": "K",
-     "points": 11.0,
-     "projected": 10.18,
-     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3124679.png"
-    },
-    {
-     "player_id": 4880281,
-     "name": "Jordyn Tyson",
-     "position": "WR",
-     "slot": "WR",
-     "points": 6.8,
-     "projected": 9.93,
-     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4880281.png"
-    },
-    {
-     "player_id": 5081397,
-     "name": "Dylan Sampson",
-     "position": "RB",
-     "slot": "FLEX",
-     "points": 6.1,
-     "projected": 11.5,
-     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/5081397.png"
-    },
-    {
-     "player_id": -16030,
-     "name": "Jaguars D/ST",
-     "position": "D/ST",
-     "slot": "D/ST",
-     "points": 2.0,
-     "projected": 6.7,
-     "headshot": ""
-    },
-    {
-     "player_id": 3121023,
-     "name": "Dallas Goedert",
-     "position": "TE",
-     "slot": "TE",
-     "points": 1.9,
-     "projected": 8.24,
-     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3121023.png"
-    }
-   ],
-   "positional": {
-    "RB": 45.1,
-    "QB": 19.14,
-    "WR": 18.2,
-    "K": 11.0,
-    "D/ST": 2.0,
-    "TE": 1.9
-   },
-   "top_scorer": {
-    "player_id": 4685382,
-    "name": "Omarion Hampton",
-    "position": "RB",
-    "slot": "RB",
-    "points": 19.9,
-    "projected": 13.97,
-    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4685382.png",
-    "headshot_local": "assets/players/4685382.png"
-   },
-   "bench_points": 62.96,
-   "projected_total": 115.27,
-   "logo_local": "assets/logos/12-team-evil-mourinho.png",
-   "week_points": 97.34,
-   "week_proj_diff": -17.93,
-   "all_play": "2-9"
+   "bench_points": 24.06,
+   "projected_total": 101.67,
+   "logo_local": "assets/logos/8-dake-bates.png",
+   "week_points": 80.26,
+   "week_proj_diff": -21.41,
+   "all_play": "1-10"
   },
   {
    "team_id": 10,
@@ -1122,274 +1260,136 @@
    "owner": "Ricky Verastegui",
    "logo": "https://g.espncdn.com/lm-static/logo-packs/core/TeamMascots-RobbHarskamp/Team_Mascots-03.svg",
    "wins": 5,
-   "losses": 7,
+   "losses": 8,
    "ties": 0,
-   "points_for": 1349.96,
-   "points_against": 1311.24,
-   "streak": "L1",
-   "all_play_pct": 0.4318,
+   "points_for": 1444.82,
+   "points_against": 1411.96,
+   "streak": "L2",
+   "all_play_pct": 0.4266,
    "components": {
-    "win_pct": 0.4167,
-    "momentum": 0.3,
+    "win_pct": 0.3846,
+    "momentum": 0.2,
     "scoring": 0.3636,
-    "luck": 0.5076
+    "luck": 0.521
    },
-   "power_score": 0.3711,
+   "power_score": 0.3213,
    "last_result": {
     "result": "L",
-    "score": 114.12,
-    "opponent_score": 129.2,
-    "opponent": "Bingo Night"
+    "score": 94.86,
+    "opponent_score": 100.72,
+    "opponent": "Cortisol Spyke Weeks"
    },
-   "rank": 9,
-   "prev_rank": 4,
-   "movement": -5,
+   "rank": 10,
+   "prev_rank": 9,
+   "movement": -1,
    "starters": [
     {
-     "player_id": 4429096,
-     "name": "Blake Corum",
-     "position": "RB",
-     "slot": "FLEX",
-     "points": 28.5,
-     "projected": 14.14,
-     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4429096.png",
-     "headshot_local": "assets/players/4429096.png"
-    },
-    {
-     "player_id": 4832955,
-     "name": "Emmett Johnson",
-     "position": "RB",
-     "slot": "RB",
-     "points": 19.6,
-     "projected": 17.74,
-     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4832955.png"
+     "player_id": 4701936,
+     "name": "Matthew Golden",
+     "position": "WR",
+     "slot": "WR",
+     "points": 25.6,
+     "projected": 16.05,
+     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4701936.png",
+     "headshot_local": "assets/players/4701936.png"
     },
     {
      "player_id": 4379399,
      "name": "James Cook III",
      "position": "RB",
      "slot": "RB",
-     "points": 19.5,
-     "projected": 14.17,
+     "points": 14.3,
+     "projected": 18.19,
      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4379399.png"
+    },
+    {
+     "player_id": 4429096,
+     "name": "Blake Corum",
+     "position": "RB",
+     "slot": "RB",
+     "points": 13.0,
+     "projected": 15.34,
+     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4429096.png"
     },
     {
      "player_id": 4360310,
      "name": "Trevor Lawrence",
      "position": "QB",
      "slot": "QB",
-     "points": 16.42,
-     "projected": 23.26,
+     "points": 10.56,
+     "projected": 17.18,
      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4360310.png"
     },
     {
-     "player_id": 4595348,
-     "name": "Malik Nabers",
-     "position": "WR",
-     "slot": "WR",
-     "points": 11.7,
-     "projected": 16.44,
-     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4595348.png"
+     "player_id": -16009,
+     "name": "Packers D/ST",
+     "position": "D/ST",
+     "slot": "D/ST",
+     "points": 10.0,
+     "projected": 7.12,
+     "headshot": ""
     },
     {
      "player_id": 17427,
      "name": "Cairo Santos",
      "position": "K",
      "slot": "K",
-     "points": 8.0,
-     "projected": 8.81,
+     "points": 9.0,
+     "projected": 6.84,
      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/17427.png"
     },
     {
-     "player_id": -16019,
-     "name": "Giants D/ST",
-     "position": "D/ST",
-     "slot": "D/ST",
-     "points": 6.0,
-     "projected": 6.73,
-     "headshot": ""
-    },
-    {
-     "player_id": 4701936,
-     "name": "Matthew Golden",
+     "player_id": 4595348,
+     "name": "Malik Nabers",
      "position": "WR",
      "slot": "WR",
-     "points": 4.9,
-     "projected": 16.02,
-     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4701936.png"
+     "points": 4.7,
+     "projected": 15.5,
+     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4595348.png"
     },
     {
-     "player_id": 4723086,
-     "name": "Colston Loveland",
-     "position": "TE",
-     "slot": "TE",
-     "points": -0.5,
-     "projected": 10.48,
-     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4723086.png"
-    }
-   ],
-   "positional": {
-    "RB": 67.6,
-    "QB": 16.42,
-    "WR": 16.6,
-    "K": 8.0,
-    "D/ST": 6.0,
-    "TE": -0.5
-   },
-   "top_scorer": {
-    "player_id": 4429096,
-    "name": "Blake Corum",
-    "position": "RB",
-    "slot": "FLEX",
-    "points": 28.5,
-    "projected": 14.14,
-    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4429096.png",
-    "headshot_local": "assets/players/4429096.png"
-   },
-   "bench_points": 52.8,
-   "projected_total": 127.79,
-   "logo_local": "assets/logos/10-roadrunners-913475.svg",
-   "week_points": 114.12,
-   "week_proj_diff": -13.67,
-   "all_play": "4-7"
-  },
-  {
-   "team_id": 11,
-   "name": "Drake Maye Sucks Ass",
-   "abbrev": "ASS",
-   "owner": "Jackson Helling",
-   "logo": "https://mystique-api.fantasy.espn.com/apis/v1/domains/lm/images/6301ba50-bac4-11f1-be69-d364b1302012",
-   "wins": 6,
-   "losses": 6,
-   "ties": 0,
-   "points_for": 1237.56,
-   "points_against": 1328.82,
-   "streak": "L1",
-   "all_play_pct": 0.3636,
-   "components": {
-    "win_pct": 0.5,
-    "momentum": 0.3,
-    "scoring": 0.0909,
-    "luck": 0.4318
-   },
-   "power_score": 0.3518,
-   "last_result": {
-    "result": "L",
-    "score": 90.12,
-    "opponent_score": 122.0,
-    "opponent": "Adams and Jefferson"
-   },
-   "rank": 10,
-   "prev_rank": 8,
-   "movement": -2,
-   "starters": [
-    {
-     "player_id": 4374302,
-     "name": "Amon-Ra St. Brown",
-     "position": "WR",
-     "slot": "WR",
-     "points": 21.6,
-     "projected": 17.89,
-     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4374302.png",
-     "headshot_local": "assets/players/4374302.png"
-    },
-    {
-     "player_id": 4426502,
-     "name": "Drake London",
-     "position": "WR",
-     "slot": "WR",
-     "points": 16.8,
-     "projected": 14.18,
-     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4426502.png"
-    },
-    {
-     "player_id": 4430027,
-     "name": "Sam LaPorta",
-     "position": "TE",
-     "slot": "TE",
-     "points": 14.4,
-     "projected": 10.86,
-     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4430027.png"
-    },
-    {
-     "player_id": 15864,
-     "name": "Geno Smith",
-     "position": "QB",
-     "slot": "QB",
-     "points": 13.52,
-     "projected": 15.49,
-     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/15864.png"
-    },
-    {
-     "player_id": 4870653,
-     "name": "KC Concepcion",
+     "player_id": 4258173,
+     "name": "Nico Collins",
      "position": "WR",
      "slot": "FLEX",
-     "points": 11.3,
-     "projected": 12.37,
-     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4870653.png"
+     "points": 4.5,
+     "projected": 12.65,
+     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4258173.png"
     },
     {
-     "player_id": 4689936,
-     "name": "Jake Bates",
-     "position": "K",
-     "slot": "K",
-     "points": 10.0,
-     "projected": 8.72,
-     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4689936.png"
-    },
-    {
-     "player_id": 4819231,
-     "name": "Kaleb Johnson",
-     "position": "RB",
-     "slot": "RB",
-     "points": 4.2,
-     "projected": 5.13,
-     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4819231.png"
-    },
-    {
-     "player_id": 4427366,
-     "name": "Breece Hall",
-     "position": "RB",
-     "slot": "RB",
-     "points": 2.3,
-     "projected": 13.84,
-     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4427366.png"
-    },
-    {
-     "player_id": -16027,
-     "name": "Buccaneers D/ST",
-     "position": "D/ST",
-     "slot": "D/ST",
-     "points": -4.0,
-     "projected": 6.07,
-     "headshot": ""
+     "player_id": 4360635,
+     "name": "Chig Okonkwo",
+     "position": "TE",
+     "slot": "TE",
+     "points": 3.2,
+     "projected": 8.94,
+     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4360635.png"
     }
    ],
    "positional": {
-    "WR": 49.7,
-    "TE": 14.4,
-    "QB": 13.52,
-    "K": 10.0,
-    "RB": 6.5,
-    "D/ST": -4.0
+    "WR": 34.8,
+    "RB": 27.3,
+    "QB": 10.56,
+    "D/ST": 10.0,
+    "K": 9.0,
+    "TE": 3.2
    },
    "top_scorer": {
-    "player_id": 4374302,
-    "name": "Amon-Ra St. Brown",
+    "player_id": 4701936,
+    "name": "Matthew Golden",
     "position": "WR",
     "slot": "WR",
-    "points": 21.6,
-    "projected": 17.89,
-    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4374302.png",
-    "headshot_local": "assets/players/4374302.png"
+    "points": 25.6,
+    "projected": 16.05,
+    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4701936.png",
+    "headshot_local": "assets/players/4701936.png"
    },
-   "bench_points": 45.3,
-   "projected_total": 104.55,
-   "logo_local": "assets/logos/11-drake-maye-clown.png",
-   "week_points": 90.12,
-   "week_proj_diff": -14.43,
-   "all_play": "1-10"
+   "bench_points": 63.0,
+   "projected_total": 117.81,
+   "logo_local": "assets/logos/10-roadrunners-913475.svg",
+   "week_points": 94.86,
+   "week_proj_diff": -22.95,
+   "all_play": "4-7"
   },
   {
    "team_id": 7,
@@ -1398,46 +1398,46 @@
    "owner": "Ben T",
    "logo": "https://mystique-api.fantasy.espn.com/apis/v1/domains/lm/images/54ad74c0-83ad-11f0-8306-0b32d1884cc7",
    "wins": 3,
-   "losses": 9,
+   "losses": 10,
    "ties": 0,
-   "points_for": 1323.38,
-   "points_against": 1497.4,
-   "streak": "L2",
-   "all_play_pct": 0.4015,
+   "points_for": 1417.2,
+   "points_against": 1604.24,
+   "streak": "L3",
+   "all_play_pct": 0.3916,
    "components": {
-    "win_pct": 0.25,
-    "momentum": 0.2,
+    "win_pct": 0.2308,
+    "momentum": 0.0,
     "scoring": 0.2727,
-    "luck": 0.5758
+    "luck": 0.5804
    },
-   "power_score": 0.266,
+   "power_score": 0.1797,
    "last_result": {
     "result": "L",
-    "score": 127.52,
-    "opponent_score": 155.3,
-    "opponent": "Ben's Brilliant Team"
+    "score": 93.82,
+    "opponent_score": 106.84,
+    "opponent": "Team evil "
    },
    "rank": 11,
    "prev_rank": 11,
    "movement": 0,
    "starters": [
     {
-     "player_id": 4695883,
-     "name": "Jalen Coker",
-     "position": "WR",
-     "slot": "FLEX",
-     "points": 28.2,
-     "projected": 9.02,
-     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4695883.png",
-     "headshot_local": "assets/players/4695883.png"
+     "player_id": 4361741,
+     "name": "Brock Purdy",
+     "position": "QB",
+     "slot": "QB",
+     "points": 29.32,
+     "projected": 20.43,
+     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4361741.png",
+     "headshot_local": "assets/players/4361741.png"
     },
     {
      "player_id": 4430807,
      "name": "Bijan Robinson",
      "position": "RB",
      "slot": "RB",
-     "points": 26.3,
-     "projected": 17.78,
+     "points": 15.2,
+     "projected": 20.99,
      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4430807.png"
     },
     {
@@ -1445,53 +1445,35 @@
      "name": "Trey McBride",
      "position": "TE",
      "slot": "TE",
-     "points": 18.7,
-     "projected": 14.38,
+     "points": 13.4,
+     "projected": 15.28,
      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4361307.png"
     },
     {
-     "player_id": 3126486,
-     "name": "Deebo Samuel Sr.",
-     "position": "WR",
-     "slot": "WR",
-     "points": 16.9,
-     "projected": 9.91,
-     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3126486.png"
-    },
-    {
-     "player_id": 4360689,
-     "name": "Tyler Shough",
-     "position": "QB",
-     "slot": "QB",
-     "points": 13.22,
-     "projected": 13.61,
-     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4360689.png"
+     "player_id": 4047365,
+     "name": "Josh Jacobs",
+     "position": "RB",
+     "slot": "RB",
+     "points": 10.7,
+     "projected": 13.55,
+     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4047365.png"
     },
     {
      "player_id": 5081335,
      "name": "Drew Stevens",
      "position": "K",
      "slot": "K",
-     "points": 12.0,
-     "projected": 10.21,
+     "points": 10.0,
+     "projected": 9.02,
      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/5081335.png"
-    },
-    {
-     "player_id": 4696981,
-     "name": "Cam Skattebo",
-     "position": "RB",
-     "slot": "RB",
-     "points": 7.3,
-     "projected": 17.4,
-     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4696981.png"
     },
     {
      "player_id": 4428331,
      "name": "Rashee Rice",
      "position": "WR",
      "slot": "WR",
-     "points": 3.9,
-     "projected": 10.88,
+     "points": 9.2,
+     "projected": 10.32,
      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4428331.png"
     },
     {
@@ -1499,35 +1481,53 @@
      "name": "Texans D/ST",
      "position": "D/ST",
      "slot": "D/ST",
-     "points": 1.0,
-     "projected": 6.95,
+     "points": 4.0,
+     "projected": 5.66,
      "headshot": ""
+    },
+    {
+     "player_id": 4695883,
+     "name": "Jalen Coker",
+     "position": "WR",
+     "slot": "FLEX",
+     "points": 2.0,
+     "projected": 11.59,
+     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4695883.png"
+    },
+    {
+     "player_id": 3126486,
+     "name": "Deebo Samuel Sr.",
+     "position": "WR",
+     "slot": "WR",
+     "points": 0.0,
+     "projected": 0.0,
+     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3126486.png"
     }
    ],
    "positional": {
-    "WR": 49.0,
-    "RB": 33.6,
-    "TE": 18.7,
-    "QB": 13.22,
-    "K": 12.0,
-    "D/ST": 1.0
+    "QB": 29.32,
+    "RB": 25.9,
+    "TE": 13.4,
+    "K": 10.0,
+    "WR": 11.2,
+    "D/ST": 4.0
    },
    "top_scorer": {
-    "player_id": 4695883,
-    "name": "Jalen Coker",
-    "position": "WR",
-    "slot": "FLEX",
-    "points": 28.2,
-    "projected": 9.02,
-    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4695883.png",
-    "headshot_local": "assets/players/4695883.png"
+    "player_id": 4361741,
+    "name": "Brock Purdy",
+    "position": "QB",
+    "slot": "QB",
+    "points": 29.32,
+    "projected": 20.43,
+    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4361741.png",
+    "headshot_local": "assets/players/4361741.png"
    },
-   "bench_points": 43.3,
-   "projected_total": 110.14,
+   "bench_points": 15.4,
+   "projected_total": 106.84,
    "logo_local": "assets/logos/7-purdy-seconds-to-mars.png",
-   "week_points": 127.52,
-   "week_proj_diff": 17.38,
-   "all_play": "6-5"
+   "week_points": 93.82,
+   "week_proj_diff": -13.02,
+   "all_play": "3-8"
   },
   {
    "team_id": 1,
@@ -1536,234 +1536,234 @@
    "owner": "Neil Gibeaut",
    "logo": "https://mystique-api.fantasy.espn.com/apis/v1/domains/lm/images/f0aad180-b87f-11f1-b9e1-ab24ac5353fc",
    "wins": 2,
-   "losses": 10,
+   "losses": 11,
    "ties": 0,
-   "points_for": 1287.3,
-   "points_against": 1584.06,
-   "streak": "L3",
-   "all_play_pct": 0.3788,
+   "points_for": 1389.96,
+   "points_against": 1696.36,
+   "streak": "L4",
+   "all_play_pct": 0.3916,
    "components": {
-    "win_pct": 0.1667,
+    "win_pct": 0.1538,
     "momentum": 0.0,
     "scoring": 0.1818,
-    "luck": 0.6061
+    "luck": 0.6189
    },
-   "power_score": 0.1462,
+   "power_score": 0.143,
    "last_result": {
     "result": "L",
-    "score": 103.34,
-    "opponent_score": 155.44,
-    "opponent": "michael's Monstrous Team"
+    "score": 102.66,
+    "opponent_score": 112.3,
+    "opponent": "CeeDeez Nutz"
    },
    "rank": 12,
    "prev_rank": 12,
    "movement": 0,
    "starters": [
     {
-     "player_id": 4242335,
-     "name": "Jonathan Taylor",
-     "position": "RB",
-     "slot": "RB",
-     "points": 32.9,
-     "projected": 14.03,
-     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4242335.png",
-     "headshot_local": "assets/players/4242335.png"
-    },
-    {
-     "player_id": 4567750,
-     "name": "Emeka Egbuka",
-     "position": "WR",
-     "slot": "WR",
-     "points": 20.4,
-     "projected": 10.35,
-     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4567750.png"
-    },
-    {
-     "player_id": 4036133,
-     "name": "T.J. Hockenson",
-     "position": "TE",
-     "slot": "TE",
-     "points": 18.3,
-     "projected": 10.89,
-     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4036133.png"
-    },
-    {
-     "player_id": 14880,
-     "name": "Kirk Cousins",
+     "player_id": 3052587,
+     "name": "Baker Mayfield",
      "position": "QB",
      "slot": "QB",
-     "points": 9.24,
-     "projected": 17.4,
-     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/14880.png"
+     "points": 19.36,
+     "projected": 16.52,
+     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3052587.png",
+     "headshot_local": "assets/players/3052587.png"
     },
     {
-     "player_id": 4685702,
-     "name": "Quinshon Judkins",
+     "player_id": 4567048,
+     "name": "Kenneth Walker III",
      "position": "RB",
      "slot": "RB",
-     "points": 8.6,
-     "projected": 15.68,
-     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4685702.png"
-    },
-    {
-     "player_id": 16737,
-     "name": "Mike Evans",
-     "position": "WR",
-     "slot": "WR",
-     "points": 5.9,
-     "projected": 13.26,
-     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/16737.png"
+     "points": 19.0,
+     "projected": 18.37,
+     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4567048.png"
     },
     {
      "player_id": 4567104,
      "name": "Will Reichard",
      "position": "K",
      "slot": "K",
-     "points": 4.0,
-     "projected": 10.98,
+     "points": 13.0,
+     "projected": 9.73,
      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4567104.png"
     },
     {
-     "player_id": 4427095,
-     "name": "DeMario Douglas",
+     "player_id": 4036133,
+     "name": "T.J. Hockenson",
+     "position": "TE",
+     "slot": "TE",
+     "points": 10.8,
+     "projected": 12.06,
+     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4036133.png"
+    },
+    {
+     "player_id": 4567750,
+     "name": "Emeka Egbuka",
      "position": "WR",
-     "slot": "FLEX",
-     "points": 4.0,
-     "projected": 8.83,
-     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4427095.png"
+     "slot": "WR",
+     "points": 10.7,
+     "projected": 11.75,
+     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4567750.png"
+    },
+    {
+     "player_id": 4685702,
+     "name": "Quinshon Judkins",
+     "position": "RB",
+     "slot": "RB",
+     "points": 10.4,
+     "projected": 11.49,
+     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4685702.png"
     },
     {
      "player_id": -16008,
      "name": "Lions D/ST",
      "position": "D/ST",
      "slot": "D/ST",
-     "points": 0.0,
-     "projected": 5.15,
+     "points": 10.0,
+     "projected": 4.75,
      "headshot": ""
+    },
+    {
+     "player_id": 16737,
+     "name": "Mike Evans",
+     "position": "WR",
+     "slot": "WR",
+     "points": 9.4,
+     "projected": 14.77,
+     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/16737.png"
+    },
+    {
+     "player_id": 4432773,
+     "name": "Brian Thomas Jr.",
+     "position": "WR",
+     "slot": "FLEX",
+     "points": 0.0,
+     "projected": 7.39,
+     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4432773.png"
     }
    ],
    "positional": {
-    "RB": 41.5,
-    "WR": 30.3,
-    "TE": 18.3,
-    "QB": 9.24,
-    "K": 4.0,
-    "D/ST": 0.0
+    "QB": 19.36,
+    "RB": 29.4,
+    "K": 13.0,
+    "TE": 10.8,
+    "WR": 20.1,
+    "D/ST": 10.0
    },
    "top_scorer": {
-    "player_id": 4242335,
-    "name": "Jonathan Taylor",
-    "position": "RB",
-    "slot": "RB",
-    "points": 32.9,
-    "projected": 14.03,
-    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4242335.png",
-    "headshot_local": "assets/players/4242335.png"
+    "player_id": 3052587,
+    "name": "Baker Mayfield",
+    "position": "QB",
+    "slot": "QB",
+    "points": 19.36,
+    "projected": 16.52,
+    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3052587.png",
+    "headshot_local": "assets/players/3052587.png"
    },
-   "bench_points": 13.3,
-   "projected_total": 106.57,
+   "bench_points": 48.48,
+   "projected_total": 106.83,
    "logo_local": "assets/logos/1-team-galakrond-v2.png",
-   "week_points": 103.34,
-   "week_proj_diff": -3.23,
-   "all_play": "3-8"
+   "week_points": 102.66,
+   "week_proj_diff": -4.17,
+   "all_play": "6-5"
   }
  ],
  "matchups": [
   {
+   "home_id": 9,
+   "away_id": 5,
+   "home": "michael's Monstrous Team",
+   "away": "Adams and Jefferson",
+   "home_owner": "michael prince",
+   "away_owner": "Lyudmil Zdravkov",
+   "home_score": 118.98,
+   "away_score": 123.84,
+   "margin": 4.86,
+   "total": 242.82,
+   "winner": "AWAY",
+   "final": true,
+   "home_logo": "assets/logos/9-michael-s-monstrous-team-1ae92f.svg",
+   "away_logo": "assets/logos/5-adams-and-jefferson-33999f.svg"
+  },
+  {
    "home_id": 10,
-   "away_id": 6,
+   "away_id": 4,
    "home": "roadrunners",
-   "away": "Bingo Night",
+   "away": "Cortisol Spyke Weeks",
    "home_owner": "Ricky Verastegui",
-   "away_owner": "Thomas Fowler",
-   "home_score": 114.12,
-   "away_score": 129.2,
-   "margin": 15.08,
-   "total": 243.32,
+   "away_owner": "Mason Morgan",
+   "home_score": 94.86,
+   "away_score": 100.72,
+   "margin": 5.86,
+   "total": 195.58,
    "winner": "AWAY",
    "final": true,
    "home_logo": "assets/logos/10-roadrunners-913475.svg",
-   "away_logo": "assets/logos/6-bingo-night-d7613d.svg"
+   "away_logo": "assets/logos/4-cortisol-spyke-weeks.png"
   },
   {
-   "home_id": 7,
+   "home_id": 6,
+   "away_id": 8,
+   "home": "Bingo Night",
+   "away": "Dake Bates",
+   "home_owner": "Thomas Fowler",
+   "away_owner": "Jake Danielson",
+   "home_score": 87.48,
+   "away_score": 80.26,
+   "margin": 7.22,
+   "total": 167.74,
+   "winner": "HOME",
+   "final": true,
+   "home_logo": "assets/logos/6-bingo-night-d7613d.svg",
+   "away_logo": "assets/logos/8-dake-bates.png"
+  },
+  {
+   "home_id": 3,
+   "away_id": 1,
+   "home": "CeeDeez Nutz",
+   "away": "Team Galakrond",
+   "home_owner": "skyler cortez",
+   "away_owner": "Neil Gibeaut",
+   "home_score": 112.3,
+   "away_score": 102.66,
+   "margin": 9.64,
+   "total": 214.96,
+   "winner": "HOME",
+   "final": true,
+   "home_logo": "assets/logos/3-ceedeez-nutz-2d8247.svg",
+   "away_logo": "assets/logos/1-team-galakrond-v2.png"
+  },
+  {
+   "home_id": 12,
+   "away_id": 7,
+   "home": "Team evil ",
+   "away": "Purdy Seconds to Mars",
+   "home_owner": "kelly brown",
+   "away_owner": "Ben T",
+   "home_score": 106.84,
+   "away_score": 93.82,
+   "margin": 13.02,
+   "total": 200.66,
+   "winner": "HOME",
+   "final": true,
+   "home_logo": "assets/logos/12-team-evil-mourinho.png",
+   "away_logo": "assets/logos/7-purdy-seconds-to-mars.png"
+  },
+  {
+   "home_id": 11,
    "away_id": 2,
-   "home": "Purdy Seconds to Mars",
+   "home": "Drake Maye Sucks Ass",
    "away": "Ben's Brilliant Team",
-   "home_owner": "Ben T",
+   "home_owner": "Jackson Helling",
    "away_owner": "Ben Elton",
-   "home_score": 127.52,
-   "away_score": 155.3,
-   "margin": 27.78,
-   "total": 282.82,
-   "winner": "AWAY",
+   "home_score": 110.56,
+   "away_score": 79.3,
+   "margin": 31.26,
+   "total": 189.86,
+   "winner": "HOME",
    "final": true,
-   "home_logo": "assets/logos/7-purdy-seconds-to-mars.png",
+   "home_logo": "assets/logos/11-drake-maye-clown.png",
    "away_logo": "assets/logos/2-ben-s-brilliant-team-f4dc7f.svg"
-  },
-  {
-   "home_id": 5,
-   "away_id": 11,
-   "home": "Adams and Jefferson",
-   "away": "Drake Maye Sucks Ass",
-   "home_owner": "Lyudmil Zdravkov",
-   "away_owner": "Jackson Helling",
-   "home_score": 122.0,
-   "away_score": 90.12,
-   "margin": 31.88,
-   "total": 212.12,
-   "winner": "HOME",
-   "final": true,
-   "home_logo": "assets/logos/5-adams-and-jefferson-33999f.svg",
-   "away_logo": "assets/logos/11-drake-maye-clown.png"
-  },
-  {
-   "home_id": 8,
-   "away_id": 12,
-   "home": "Dake Bates",
-   "away": "Team evil ",
-   "home_owner": "Jake Danielson",
-   "away_owner": "kelly brown",
-   "home_score": 147.2,
-   "away_score": 97.34,
-   "margin": 49.86,
-   "total": 244.54,
-   "winner": "HOME",
-   "final": true,
-   "home_logo": "assets/logos/8-dake-bates.png",
-   "away_logo": "assets/logos/12-team-evil-mourinho.png"
-  },
-  {
-   "home_id": 1,
-   "away_id": 9,
-   "home": "Team Galakrond",
-   "away": "michael's Monstrous Team",
-   "home_owner": "Neil Gibeaut",
-   "away_owner": "michael prince",
-   "home_score": 103.34,
-   "away_score": 155.44,
-   "margin": 52.1,
-   "total": 258.78,
-   "winner": "AWAY",
-   "final": true,
-   "home_logo": "assets/logos/1-team-galakrond-v2.png",
-   "away_logo": "assets/logos/9-michael-s-monstrous-team-1ae92f.svg"
-  },
-  {
-   "home_id": 4,
-   "away_id": 3,
-   "home": "Cortisol Spyke Weeks",
-   "away": "CeeDeez Nutz",
-   "home_owner": "Mason Morgan",
-   "away_owner": "skyler cortez",
-   "home_score": 77.44,
-   "away_score": 147.52,
-   "margin": 70.08,
-   "total": 224.96,
-   "winner": "AWAY",
-   "final": true,
-   "home_logo": "assets/logos/4-cortisol-spyke-weeks.png",
-   "away_logo": "assets/logos/3-ceedeez-nutz-2d8247.svg"
   }
  ]
 }
