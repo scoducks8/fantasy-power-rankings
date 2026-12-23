@@ -27,7 +27,7 @@
       } else {
         var lab=t.name.length>20?({"michael's Monstrous Team":"michael's",'Purdy Seconds to Mars':'Purdy Seconds'}[t.name]||t.name.slice(0,18)):t.name;
         s+='<g class="ln" data-id="'+id+'" tabindex="0"><path class="hit" d="'+d+'"/><path class="s" d="'+d+'" stroke="'+t.color+'"/>'+
-           '<text x="'+(fx(REG)+8)+'" y="'+(fy(t.ranks[REG-1])+4)+'" fill="'+t.color+'">'+t.ranks[REG-1]+'. '+esc(lab)+'</text></g>';
+           (opt.nolabel?'':'<text x="'+(fx(REG)+8)+'" y="'+(fy(t.ranks[REG-1])+4)+'" fill="'+t.color+'">'+t.ranks[REG-1]+'. '+esc(lab)+'</text>')+'</g>';
       }
     });
     svg.innerHTML=s;
@@ -48,7 +48,7 @@
     // 1 intro
     sl.push({bg:'#1ed760',fg:'#000',dur:6000,h:
       deco('#cdf564','#169c46')+img(t.logo,'lg pop d1')+
-      '<p class="k rise d2">'+esc(t.owner)+', your</p><h2 class="big rise d3" style="font-size:clamp(54px,16vw,80px)">2026 season is wrapped.</h2>'+
+      '<p class="k rise d2">'+esc(t.owner)+', your</p><h2 class="big rise d3" style="font-size:16cqw">2026 season is wrapped.</h2>'+
       '<p class="t rise d4">'+esc(first)+'</p>'});
     // 2 points
     var pq = t.pf_rank===1?'Most in the league.':t.pf_rank===12?'Fewest in the league. Hold that thought.':t.pf_rank<=3?'Top three in the league.':ord(t.pf_rank)+' in the league.';
@@ -109,6 +109,14 @@
     // 11 persona
     sl.push({bg:t.color==='#ffffff'?'#e8115b':t.color,fg:'#000',dur:10000,h:deco('rgba(255,255,255,.35)','rgba(0,0,0,.12)')+
       '<p class="k rise d1">Your fantasy personality</p><p class="big persona rise d2">'+esc(t.persona[0])+'</p><p class="q rise d3">'+esc(t.persona[1])+'</p>'});
+    // song
+    var sg=t.song, q=encodeURIComponent(sg[0]+' '+sg[1]);
+    sl.push({bg:'#121212',fg:'#fff',dur:9000,h:deco('#1ed760','#2d46b9').replace('120vmax;height:120vmax','90vmax;height:90vmax')+
+      '<p class="k rise d1" style="color:#1ed760">Your season\'s anthem</p>'+
+      '<div class="np pop d2"><div class="art" style="--c:'+(t.color==='#ffffff'?'#e8115b':t.color)+'"><span>'+esc(sg[0])+'</span></div>'+
+      '<div class="np-t"><b>'+esc(sg[0])+'</b><small>'+esc(sg[1])+'</small></div><div class="np-bar"><i></i></div></div>'+
+      '<p class="q rise d3">'+esc(sg[2])+'</p>'+
+      '<a class="listen rise d4" href="https://open.spotify.com/search/'+q+'" target="_blank" rel="noopener">Listen on Spotify</a>'});
     // 12 playoffs
     sl.push({bg:'#1e3264',fg:'#fff',dur:7000,h:deco('#2d46b9','#509bf5')+
       '<p class="k rise d1" style="color:#9bf0e1">And now</p><p class="mid rise d2">'+esc(t.playoff)+'</p>'});
@@ -119,9 +127,111 @@
       '<div class="cols"><div><p class="lbl">Top players</p><ol>'+tops+'</ol></div><div><p class="lbl">Record</p><p class="v">'+t.wins+'-'+t.losses+'</p>'+
       '<p class="lbl" style="margin-top:10px">Points</p><p class="v">'+f1(t.pf)+'</p><p class="lbl" style="margin-top:10px">Best week</p><p class="v">'+f2(t.best.score)+'</p></div></div>'+
       '<p class="lbl" style="margin-top:12px">Personality</p><p class="v">'+esc(t.persona[0])+'</p><p class="brand">CCL Wrapped 2026</p></div>'+
-      '<div class="acts rise d2"><button type="button" data-act="again">Watch again</button><button type="button" class="alt" data-act="pick">Pick another team</button><button type="button" class="alt" data-act="league">League wrapped</button></div>'});
+      '<div class="acts rise d2"><button type="button" data-act="again">Watch again</button><button type="button" class="alt" data-act="pick">Pick another team</button><button type="button" class="alt" data-act="league">League Wrapped</button></div>'});
     return sl;
   }
+
+  // ---------- league deck ----------
+  var LG=D.league;
+  function nm(id){return T[id].name}
+  function leagueSlides(){
+    var sl=[], top=LG.top10[0];
+    sl.push({bg:'#1ed760',fg:'#000',dur:6000,h:deco('#cdf564','#169c46')+'<p class="k rise d1">Chach Champions League</p><h2 class="big rise d2" style="font-size:17cqw">The 2026 season, wrapped.</h2><p class="t rise d3">12 teams. '+REG+' weeks. '+LG.games+' games.</p>'});
+    sl.push({bg:'#2d46b9',fg:'#cdf564',dur:7000,h:deco('#1e3264','#509bf5')+'<p class="k rise d1">Together, this league scored</p><p class="big rise d2"><span data-n="'+LG.pf+'" data-d="1">0</span></p><p class="mid rise d2" style="font-size:34px">points</p><p class="t rise d3" style="color:#fff">And left another '+f1(LG.bench)+' on benches.</p>'});
+    sl.push({bg:'#f037a5',fg:'#000',dur:7500,h:deco('#ff8ac8','#c41f7e')+'<p class="k rise d1">The player of the year</p>'+img(top.img,'face pop d2')+'<p class="mid rise d3">'+esc(top.name)+'</p><p class="t rise d4">'+f1(top.pts)+' points for '+esc(nm(top.team))+'. Next best: '+esc(LG.top10[1].name)+', '+f1(LG.top10[1].pts)+'.</p>'});
+    var li=LG.top10.slice(0,5).map(function(p,i){return '<li class="rise d'+Math.min(i+2,6)+'"><span class="n">'+(i+1)+'</span>'+img(p.img,'')+'<span><b>'+esc(p.name)+'</b><small>'+esc(nm(p.team))+'</small></span><em>'+f1(p.pts)+'</em></li>'}).join('');
+    sl.push({bg:'#121212',fg:'#fff',dur:8000,h:'<p class="k rise d1" style="color:#1ed760">The league\'s top players</p><ol class="list">'+li+'</ol>'});
+    sl.push({bg:'#ffc864',fg:'#000',dur:8000,h:deco('#ff9e4d','#fff')+'<p class="k rise d1">The best and worst nights</p><div class="split">'+
+      '<div class="box rise d2"><p class="lbl">Highest score</p><p class="v">'+f2(LG.hi.score)+'</p><p class="s">'+esc(nm(LG.hi.team))+', week '+LG.hi.week+'.</p></div>'+
+      '<div class="box rise d3"><p class="lbl">Lowest score</p><p class="v">'+f2(LG.lo.score)+'</p><p class="s">'+esc(nm(LG.lo.team))+', week '+LG.lo.week+'.</p></div></div>'});
+    sl.push({bg:'#ff4632',fg:'#000',dur:8500,h:deco('#ff8a73','#ffc864')+'<p class="k rise d1">Close calls and beatdowns</p><div class="split">'+
+      '<div class="box rise d2"><p class="lbl">Closest game</p><p class="v">'+f2(LG.close.m)+'</p><p class="s">'+esc(LG.close.win)+' over '+esc(LG.close.lose)+', week '+LG.close.w+'.</p></div>'+
+      '<div class="box rise d3"><p class="lbl">Biggest blowout</p><p class="v">'+f2(LG.blow.m)+'</p><p class="s">'+esc(LG.blow.win)+' over '+esc(LG.blow.lose)+', week '+LG.blow.w+'.</p></div>'+
+      '<div class="box rise d4"><p class="lbl">Decided by less than 1 point</p><p class="v">'+LG.under1+' games</p></div></div>'});
+    var strip=LG.no1.map(function(id,i){return '<span class="pop d'+Math.min(2+Math.floor(i/3),6)+'"><img src="'+esc(T[id].logo)+'" alt=""><small>'+(i+1)+'</small></span>'}).join('');
+    sl.push({bg:'#509bf5',fg:'#000',dur:8500,h:deco('#9bf0e1','#8fc1ff')+'<p class="k rise d1">No. 1 in the power rankings, week by week</p><div class="strip">'+strip+'</div>'+
+      '<p class="q rise d6">'+esc(nm(D.order[0]))+' held it '+T[D.order[0]].weeks_at_1+' times. Three other teams got one or two weeks each.</p>'});
+    var lk=T[LG.lucky], ul=T[LG.unlucky];
+    sl.push({bg:'#cdf564',fg:'#000',dur:9000,h:deco('#1ed760','#e9ff9a')+'<p class="k rise d1">Luck</p><div class="split">'+
+      '<div class="box rise d2"><p class="lbl">Luckiest</p><p class="v" style="font-size:32px">'+esc(lk.name)+'</p><p class="s">'+lk.wins+'-'+lk.losses+' with '+lk.exp_wins.toFixed(1)+' expected wins and the fewest points in the league.</p></div>'+
+      '<div class="box rise d3"><p class="lbl">Unluckiest</p><p class="v" style="font-size:32px">'+esc(ul.name)+'</p><p class="s">'+ul.wins+'-'+ul.losses+' with '+ul.exp_wins.toFixed(1)+' expected wins and the most points against.</p></div></div>'});
+    sl.push({bg:'#8d67ab',fg:'#fff',dur:8000,h:deco('#f037a5','#6b4c8a')+'<p class="k rise d1">A few other things</p><div class="rows">'+
+      '<div class="row rise d2"><span class="v">'+LG.qbs+'</span><p>different starting quarterbacks across the league<small>CeeDeez Nutz and Bingo Night used seven each.</small></p></div>'+
+      '<div class="row rise d3"><span class="v">'+LG.starters+'</span><p>different players started at least once</p></div>'+
+      '<div class="row rise d4"><span class="v">'+LG.under5+'</span><p>games decided by less than 5 points</p></div></div>'});
+    sl.push({bg:'#121212',fg:'#fff',dur:10000,lchart:true,h:'<p class="k rise d1">The whole season</p><p class="t rise d1" style="margin:0 0 4px;color:#b3b3b3;font-size:15px">Every team\'s power ranking, every week.</p><svg class="mini all" viewBox="0 0 360 330" aria-label="Every team\'s power ranking by week"></svg>'});
+    sl.push({bg:'#1e3264',fg:'#fff',dur:8000,h:deco('#2d46b9','#509bf5')+'<p class="k rise d1" style="color:#9bf0e1">And now, the semifinals</p>'+
+      '<div class="split"><div class="box rise d2"><p class="v" style="font-size:30px">Ben\'s Brilliant Team vs Cortisol Spyke Weeks</p><p class="s">1 seed against 4 seed.</p></div>'+
+      '<div class="box rise d3"><p class="v" style="font-size:30px">CeeDeez Nutz vs michael\'s Monstrous Team</p><p class="s">2 seed against 3 seed.</p></div></div>'});
+    var st=LG.standing.map(function(id,i){return '<li><b>'+(i+1)+'</b>'+img(T[id].logo,'')+'<span>'+esc(T[id].name)+'</span><em>'+T[id].wins+'-'+T[id].losses+'</em></li>'}).join('');
+    sl.push({bg:'#1ed760',fg:'#000',dur:0,h:'<div class="card rise d1" style="--c:#1ed760"><p class="lbl">Final regular-season standings</p><ol class="stand">'+st+'</ol><p class="brand">CCL Wrapped 2026</p></div>'+
+      '<div class="acts rise d2"><button type="button" data-act="again">Watch again</button><button type="button" class="alt" data-act="pick">Find your team</button></div>'});
+    return sl;
+  }
+
+  // ---------- league section ----------
+  (function(){
+    var n=document.getElementById('nums'); if(!n) return;
+    var tiles=[[f1(LG.pf),'points scored'],[LG.games,'games played'],[f1(LG.bench),'points left on benches'],[LG.under1,'games decided by less than 1'],[LG.qbs,'different starting QBs'],[LG.starters,'different starters']];
+    n.innerHTML=tiles.map(function(x,i){return '<div class="num" style="--c:'+['#1ed760','#509bf5','#cdf564','#ff4632','#f037a5','#ffc864'][i]+'"><b>'+x[0]+'</b><span>'+esc(x[1])+'</span></div>'}).join('');
+    document.getElementById('top10').innerHTML=LG.top10.map(function(p,i){return '<li><span class="n">'+(i+1)+'</span>'+img(p.img,'')+'<span class="w"><b>'+esc(p.name)+'</b><small>'+esc(p.pos)+' &middot; '+esc(nm(p.team))+' &middot; '+p.starts+' starts</small></span><em>'+f1(p.pts)+'</em></li>'}).join('');
+    document.getElementById('no1').innerHTML=LG.no1.map(function(id,i){return '<div><img src="'+esc(T[id].logo)+'" alt="'+esc(T[id].name)+'" title="'+esc(T[id].name)+'"><small>Wk '+(i+1)+'</small></div>'}).join('');
+    var mx=Math.max.apply(null,LG.luck.map(function(r){return Math.abs(r[1])}));
+    document.getElementById('luck').innerHTML=LG.luck.map(function(r){var t=T[r[0]],w=Math.abs(r[1])/mx*50;
+      return '<div class="lr"><span class="ln2">'+esc(t.name)+'</span><span class="lb"><i style="'+(r[1]>=0?'left:50%':'right:50%')+';width:'+w+'%;background:'+(r[1]>=0?'#1ed760':'#ff4632')+'"></i></span><span class="lv">'+(r[1]>=0?'+':'')+r[1].toFixed(1)+'</span><small>'+r[2]+' wins, '+r[3]+' expected</small></div>'}).join('');
+  })();
+
+  // ---------- music ----------
+  var AC=null, mbus=null, mTimer=null, mStep=0, mNext=0, musicOn=true, noise=null;
+  try{musicOn=localStorage.getItem('wr-music')!=='0'}catch(_){}
+  function ac(){
+    if(AC) return AC;
+    try{ try{if(navigator.audioSession)navigator.audioSession.type='playback'}catch(_){}
+      AC=new (window.AudioContext||window.webkitAudioContext)(); mbus=AC.createGain(); mbus.gain.value=0; mbus.connect(AC.destination);
+      noise=AC.createBuffer(1,AC.sampleRate*.3,AC.sampleRate); var d=noise.getChannelData(0); for(var i=0;i<d.length;i++)d[i]=Math.random()*2-1;
+    }catch(_){AC=null} return AC;
+  }
+  // 2012 indie-dance: four on the floor, offbeat hats, claps, plucked chords and a bright hook over I-V-vi-IV
+  var BPM=122, SP=60/BPM/4;
+  var CH=[[60,64,67],[55,59,62],[57,60,64],[53,57,60]];
+  var HOOK=[76,0,79,76, 0,74,72,0, 74,0,76,0, 72,0,0,0,  74,0,79,74, 0,71,67,0, 71,0,74,0, 67,0,0,0,
+            76,0,81,76, 0,79,76,0, 72,0,76,0, 79,0,0,0,  77,0,76,74, 0,72,69,0, 72,0,74,0, 72,0,0,0];
+  var duck=null;
+  function mf(m){return 440*Math.pow(2,(m-69)/12)}
+  function note(type,f,t,dur,vol,cut,dest){var o=AC.createOscillator(),g=AC.createGain();o.type=type;o.frequency.setValueAtTime(f,t);
+    g.gain.setValueAtTime(0.0001,t);g.gain.exponentialRampToValueAtTime(vol,t+.008);g.gain.exponentialRampToValueAtTime(.0001,t+dur);
+    if(cut){var fl=AC.createBiquadFilter();fl.type='lowpass';fl.frequency.setValueAtTime(cut,t);fl.frequency.exponentialRampToValueAtTime(cut*.35,t+dur);o.connect(fl);fl.connect(g)}else o.connect(g);
+    g.connect(dest||mbus);o.start(t);o.stop(t+dur+.05)}
+  function hit(t,dur,vol,freq,type){var s=AC.createBufferSource(),f=AC.createBiquadFilter(),g=AC.createGain();s.buffer=noise;f.type=type||'highpass';f.frequency.value=freq;
+    g.gain.setValueAtTime(vol,t);g.gain.exponentialRampToValueAtTime(.0001,t+dur);s.connect(f);f.connect(g);g.connect(mbus);s.start(t);s.stop(t+dur+.02)}
+  function kick(t){var o=AC.createOscillator(),g=AC.createGain();o.frequency.setValueAtTime(150,t);o.frequency.exponentialRampToValueAtTime(42,t+.12);
+    g.gain.setValueAtTime(.55,t);g.gain.exponentialRampToValueAtTime(.0001,t+.22);o.connect(g);g.connect(mbus);o.start(t);o.stop(t+.25);
+    if(duck){duck.gain.cancelScheduledValues(t);duck.gain.setValueAtTime(.25,t);duck.gain.linearRampToValueAtTime(1,t+SP*3.2)}}
+  function sched(){
+    if(!duck){duck=AC.createGain();duck.connect(mbus)}
+    while(mNext<AC.currentTime+.15){
+      var i=mStep%64, bar=Math.floor(i/16), c=CH[bar], t=mNext, sec=Math.floor(mStep/64)%4;
+      if(i%2===0 && i%4!==0) c.forEach(function(m){ note('sawtooth',mf(m),t,SP*1.6,.03,3200,duck) });
+      if(i%4===0) c.forEach(function(m){ note('triangle',mf(m+12),t,SP*.9,.02,0,duck) });
+      if(i%2===0) note('square',mf(c[0]-24+(i%4===2?12:0)),t,SP*1.7,.07,900,duck);
+      if(sec>=1 && HOOK[i]) note('square',mf(HOOK[i]),t,SP*1.8,.035,5200);
+      if(sec>=1 && HOOK[i]) note('triangle',mf(HOOK[i]+12),t,SP*1.4,.012);
+      if(i%4===0) kick(t);
+      if(i%4===2) hit(t,.09,.06,8000);
+      if(i%8===4) { hit(t,.12,.09,1500,'bandpass'); hit(t+.012,.1,.06,2200,'bandpass') }
+      if(sec===3 && i>=56) hit(t,.06,.04,5000);
+      mStep++; mNext+=SP;
+    }
+  }
+  function musicStart(){ if(!musicOn||!ac()) return; try{if(AC.state!=='running')AC.resume()}catch(_){}
+    mbus.gain.cancelScheduledValues(AC.currentTime); mbus.gain.setValueAtTime(mbus.gain.value,AC.currentTime); mbus.gain.linearRampToValueAtTime(.8,AC.currentTime+1.2);
+    if(!mTimer){ mStep=0; mNext=AC.currentTime+.1; mTimer=setInterval(sched,30) } }
+  function musicStop(){ if(!AC||!mTimer) return; mbus.gain.cancelScheduledValues(AC.currentTime); mbus.gain.setValueAtTime(mbus.gain.value,AC.currentTime); mbus.gain.linearRampToValueAtTime(0,AC.currentTime+.6);
+    var tm=mTimer; mTimer=null; setTimeout(function(){clearInterval(tm)},700) }
+  function musLabel(){ var b=document.getElementById('mus'); b.style.opacity=musicOn?1:.45; b.setAttribute('aria-label',musicOn?'Mute music':'Play music') }
+  document.getElementById('mus').addEventListener('click',function(){ musicOn=!musicOn; try{localStorage.setItem('wr-music',musicOn?'1':'0')}catch(_){} musLabel(); if(musicOn) musicStart(); else musicStop() });
+  musLabel();
+  document.addEventListener('visibilitychange',function(){ if(document.hidden) musicStop(); else if(cur) musicStart() });
 
   // ---------- story engine ----------
   var story=document.getElementById('story'), box=document.getElementById('slides'), bars=document.getElementById('bars');
@@ -140,9 +250,11 @@
     els.forEach(function(el,j){ el.classList.toggle('on',j===idx) });
     var el=els[idx]; void el.offsetWidth;
     bars.querySelectorAll('b').forEach(function(b,j){ b.style.width=j<idx?'100%':'0' });
+    document.getElementById('arwl').hidden=idx===0; document.getElementById('arwr').hidden=idx===defs.length-1;
     countUp(el); if(defs[idx].chart) animateMine(el);
+    if(defs[idx].lchart){ var sv=el.querySelector('svg'); sv.classList.remove('draw'); void sv.offsetWidth; sv.classList.add('draw') }
     var dk=defs[idx].fg==='#000'||defs[idx].fg==='#cdf564';
-    story.querySelectorAll('.x,.snd').forEach(function(b){b.style.color=defs[idx].fg==='#000'?'#000':'#fff';b.style.background=defs[idx].fg==='#000'?'rgba(255,255,255,.3)':'rgba(0,0,0,.25)'});
+    story.querySelectorAll('.x,.snd,.mus').forEach(function(b){b.style.color=defs[idx].fg==='#000'?'#000':'#fff';b.style.background=defs[idx].fg==='#000'?'rgba(255,255,255,.3)':'rgba(0,0,0,.25)'});
   }
   function tick(ts){
     var dt=last?ts-last:0; last=ts;
@@ -154,21 +266,25 @@
     raf=requestAnimationFrame(tick);
   }
   function open(id, push){
-    if(!T[id]) return; cur=id; defs=slidesFor(id); box.innerHTML=''; bars.innerHTML='';
+    if(!T[id]&&id!=='league') return; cur=id; defs=id==='league'?leagueSlides():slidesFor(id); box.innerHTML=''; bars.innerHTML='';
     els=defs.map(function(d,j){
       var s=document.createElement('div'); s.className='slide'; s.style.background=d.bg; s.style.color=d.fg; s.innerHTML=d.h;
+      if(d.lchart){ chart(s.querySelector('svg'),{w:360,h:330,l:24,r:12,t:14,b:26,wk:3,wkPrefix:'W',axis:true,nolabel:true}) }
       if(d.chart){ chart(s.querySelector('svg'),{w:360,h:300,l:24,r:16,t:14,b:26,me:id,meColor:T[id].color==='#ffffff'?'#1ed760':T[id].color,wk:3,wkPrefix:'W',axis:true}) }
       box.appendChild(s); var bi=document.createElement('i'); bi.appendChild(document.createElement('b')); bars.appendChild(bi); return s;
     });
-    story.hidden=false; document.body.classList.add('lock'); paused=false; setPause();
+    story.hidden=false; document.body.classList.add('lock'); paused=false; setPause(); musicStart();
     if(push!==false) try{history.replaceState(null,'','#'+id)}catch(_){}
     show(0); last=0; cancelAnimationFrame(raf); raf=requestAnimationFrame(tick);
     try{document.getElementById('next').focus({preventScroll:true})}catch(_){}
   }
-  function close(){ story.hidden=true; document.body.classList.remove('lock'); cur=null; cancelAnimationFrame(raf); try{history.replaceState(null,'',location.pathname)}catch(_){} }
+  function close(){ musicStop(); story.hidden=true; document.body.classList.remove('lock'); cur=null; cancelAnimationFrame(raf); try{history.replaceState(null,'',location.pathname)}catch(_){} }
   function setPause(){ var b=document.getElementById('pause'); b.textContent=paused?'\u25B6':'II'; b.setAttribute('aria-label',paused?'Play':'Pause') }
+  document.querySelectorAll('.lgbtn').forEach(function(b){ b.addEventListener('click',function(){ open('league') }) });
   document.querySelectorAll('.pk').forEach(function(b){ b.addEventListener('click',function(){ open(b.getAttribute('data-t')) }) });
   document.getElementById('close').addEventListener('click',close);
+  document.getElementById('arwl').addEventListener('click',function(e){ e.stopPropagation(); show(idx-1) });
+  document.getElementById('arwr').addEventListener('click',function(e){ e.stopPropagation(); show(idx+1) });
   document.getElementById('pause').addEventListener('click',function(){ paused=!paused; setPause() });
   ['prev','next'].forEach(function(k){
     var b=document.getElementById(k), held=false, tm=0;
@@ -183,7 +299,7 @@
     var act=a.getAttribute('data-act');
     if(act==='again') show(0);
     else if(act==='pick'){ close(); document.querySelector('.picker').scrollIntoView({behavior:'smooth',block:'center'}) }
-    else { close(); document.querySelector('.league').scrollIntoView({behavior:'smooth'}) }
+    else if(act==='league'){ open('league') }
   });
   document.addEventListener('keydown',function(e){
     if(!cur) return;
@@ -212,5 +328,5 @@
   } else big.classList.remove('pre');
 
   var h=(location.hash||'').replace('#','');
-  if(T[h]) open(h,false);
+  if(T[h]||h==='league') open(h,false);
 })();

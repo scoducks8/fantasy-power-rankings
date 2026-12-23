@@ -34,6 +34,20 @@ PERSONA = {
     "12": ("The Villain Arc", "The biggest blowout of the season, 89.28 over Bingo Night. A 0.40 loss to Purdy Seconds to Mars. Four starting defenses that scored exactly zero. 7-7."),
     "1": ("The Schedule Victim", "Most points against in the league, 1,815.6. Played michael, CeeDeez Nutz and Cortisol Spyke Weeks twice each and lost all six. 2-12."),
 }
+SONGS = {
+    "2": ("I Gotta Feeling", "The Black Eyed Peas", "12-2. No. 1 in the power rankings for 10 of 14 weeks."),
+    "9": ("What Makes You Beautiful", "One Direction", "824.2 points on the bench, the most in the league."),
+    "3": ("Call Me Maybe", "Carly Rae Jepsen", "Seven starting quarterbacks: Rodgers, McCarthy, Brissett, Milton, Jackson, Willis, Huntley."),
+    "4": ("Hot n Cold", "Katy Perry", "180.22 in week 10. 77.44 in week 12."),
+    "5": ("Stronger (What Doesn't Kill You)", "Kelly Clarkson", "2-8, then five straight wins. Missed the playoffs anyway."),
+    "6": ("Thrift Shop", "Macklemore & Ryan Lewis", "Fewest points in the league. Made the playoffs."),
+    "7": ("We Are Never Ever Getting Back Together", "Taylor Swift", "3-11, including six straight losses."),
+    "8": ("Firework", "Katy Perry", "177.86 and No. 1 after week 1. Finished 7-7."),
+    "10": ("The Lazy Song", "Bruno Mars", "Expected wins: 6.0. Actual wins: 6."),
+    "11": ("Don't Stop Believin'", "Glee Cast", "Worst backfield in the league. 8-6 and a playoff spot."),
+    "12": ("Bad Romance", "Lady Gaga", "Won by 89.28 over Bingo Night. Lost by 0.40 to Purdy Seconds to Mars. Finished 7-7."),
+    "1": ("Someone Like You", "Adele", "2-12. Most points against in the league."),
+}
 PLAYOFF = {
     "2": "1 seed. First-round bye. Semifinal next: Cortisol Spyke Weeks.",
     "3": "2 seed. First-round bye. Semifinal next: michael's Monstrous Team.",
@@ -121,10 +135,42 @@ for tid, t in sorted(T.items(), key=lambda kv: kv[1]["ranks"][-1]):
     x["players"] = [{**p, "img": shot(p)} for p in t["players"]]
     x["best_perf"] = {**t["best_perf"], "img": shot(t["best_perf"])}
     x["persona"] = PERSONA[tid]
+    x["song"] = SONGS[tid]
     x["playoff"] = PLAYOFF[tid]
     x["color"] = COLORS[tid]
     x.pop("repeat_opps", None)
     data["teams"][tid] = x
+# league-wide data for the league story and the league section
+from collections import defaultdict
+pl = defaultdict(lambda: {"pts": 0.0, "starts": 0})
+qbs = set()
+for w in range(1, REG + 1):
+    d = json.loads((D / f"week-{w}.json").read_text())
+    for t in d["teams"]:
+        for p in t["starters"]:
+            x = pl[p["player_id"]]
+            x["pts"] += p["points"]; x["starts"] += 1; x["name"] = p["name"]; x["pos"] = p["position"]
+            x["team"] = str(t["team_id"]); x["pid"] = p["player_id"]; x["headshot"] = p.get("headshot_local") or p.get("headshot", "")
+            if p["slot"] == "QB":
+                qbs.add(p["name"])
+top10 = sorted(pl.values(), key=lambda x: -x["pts"])[:10]
+hist = [h for h in json.loads((D / "history.json").read_text()) if h["week"] <= REG]
+no1 = [[k for k, v in h["ranks"].items() if v == 1][0] for h in hist]
+margins = [g["m"] for g in games]
+standing = sorted(T.values(), key=lambda t: (-t["wins"], -t["pf"]))
+data["league"] = {
+    "pf": round(sum(t["pf"] for t in teams), 2), "bench": round(sum(t["bench"] for t in teams), 2),
+    "games": len(games), "under1": sum(1 for m in margins if m < 1), "under5": sum(1 for m in margins if m < 5),
+    "qbs": len(qbs), "starters": len(pl),
+    "top10": [{"name": x["name"], "pos": x["pos"], "pts": round(x["pts"], 1), "starts": x["starts"], "team": x["team"],
+               "img": shot(x)} for x in top10],
+    "no1": no1,
+    "hi": {"team": str(hi[0]["id"]), "week": hi[1], "score": hi[2]}, "lo": {"team": str(lo[0]["id"]), "week": lo[1], "score": lo[2]},
+    "close": close, "blow": blow,
+    "lucky": str(lucky["id"]), "unlucky": str(unlucky["id"]), "benchking": str(bench["id"]),
+    "luck": sorted([[str(t["id"]), t["luck"], t["wins"], round(t["exp_wins"], 1)] for t in teams], key=lambda r: -r[1]),
+    "standing": [str(t["id"]) for t in standing],
+}
 # league context the slides compare against
 data["max_bench"] = max(t["bench"] for t in teams)
 data["max_qbs"] = max(len(t["qbs"]) for t in teams)
@@ -179,6 +225,7 @@ page = f"""<!doctype html>
     <p class="eyebrow">Chach Champions League</p>
     <h1>Wrapped<br><span>2026</span></h1>
     <p class="lead">Fourteen weeks, twelve teams, a lot of bench points. Pick your team.</p>
+    <button class="lgbtn" type="button" data-t="league"><span class="pl" aria-hidden="true"></span>Play the league's Wrapped</button>
     <div class="picker">{picker}</div>
   </div>
 </header>
@@ -188,15 +235,40 @@ page = f"""<!doctype html>
     <div class="bars" id="bars"></div>
     <button class="x" id="close" type="button" aria-label="Close">&times;</button>
     <button class="snd" id="pause" type="button" aria-label="Pause">II</button>
+    <button class="mus" id="mus" type="button" aria-label="Music">&#9835;</button>
     <div class="slides" id="slides"></div>
     <button class="nav prev" id="prev" type="button" aria-label="Previous"></button>
     <button class="nav next" id="next" type="button" aria-label="Next"></button>
+    <button class="arw l" id="arwl" type="button" aria-label="Previous slide">&#8249;</button>
+    <button class="arw r" id="arwr" type="button" aria-label="Next slide">&#8250;</button>
   </div>
 </div>
 
 <main>
-  <section class="league">
+  <section class="league" id="league">
     <p class="eyebrow">The league, wrapped</p>
+    <h2>The season in numbers</h2>
+    <div class="nums" id="nums"></div>
+  </section>
+  <section>
+    <p class="eyebrow">Top 10</p>
+    <h2>The players who carried</h2>
+    <p class="sub">Most points as a starter, weeks 1 to {REG}.</p>
+    <ol class="top10" id="top10"></ol>
+  </section>
+  <section>
+    <p class="eyebrow">Weeks 1 to {REG}</p>
+    <h2>Who held No. 1</h2>
+    <div class="no1" id="no1"></div>
+  </section>
+  <section>
+    <p class="eyebrow">Luck</p>
+    <h2>Wins above (or below) what the scoring earned</h2>
+    <p class="sub">Actual wins minus expected wins. Expected wins are what a team would average if it played the whole league every week.</p>
+    <div class="luck" id="luck"></div>
+  </section>
+  <section>
+    <p class="eyebrow">Awards</p>
     <h2>Season awards</h2>
     <div class="awards">{award_html}</div>
   </section>
