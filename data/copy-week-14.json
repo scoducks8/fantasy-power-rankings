@@ -1,0 +1,46 @@
+{
+ "_comment": "Week 14 copy, clean skin. Numbers checked against fact_sheet --week 14; seeds from final records with total points as the tiebreak, matching ESPN's week 15 matchups.",
+ "headline": "The playoff field is set",
+ "card_headline": "Playoffs set.",
+ "standfirst": "Ben E. scored 171.86, the best of the week and the fourth-best of the season, and finished 12-2 as the 1 seed. CeeDeez Nutz is the 2 seed at 9-5 despite a 43.12 loss. Four teams finished 8-6 and total points set the order: michael's Monstrous Team, Cortisol Spyke Weeks, Drake Maye Sucks Ass, Bingo Night. Dake Bates and Team evil finished 7-7 and missed.",
+ "lede_scores": "Closest game first. No game this week was decided by less than ten. The closest was roadrunners over Dake Bates by 16.02.",
+ "lede_rankings": "These are the final regular-season rankings. Record counts for a lot, the last three weeks count the most, and total scoring and luck fill in the rest, so they do not match the playoff seeds. The color bar splits this week's points by position.",
+ "lede_positions": "Ben E.'s running backs put up 75.2 and Drake Maye Sucks Ass's receivers 68.7, the two biggest position groups of the week.",
+ "labels": {
+  "lede_season": "Fourteen weeks, the whole regular season. Ben E. was No. 1 in 10 of them. CeeDeez Nutz drops five spots in the final week, Cortisol climbs three.",
+  "cnote": "Rank one at the top."
+ },
+ "takes": {
+  "2": "The 1 seed at 12-2, and back to No. 1. 171.86 was the best score of the week and beat michael by 48.32. Jaxon Smith-Njigba scored 42.1 and Chuba Hubbard 39.5, the two best individual scores of the week. First-round bye.",
+  "5": "A fifth straight win, 142.18 over CeeDeez Nutz, and up to second. Bryce Young scored 28.2 and Carnell Tate 23.2 from the flex. 6-8, out of the playoffs, and the second-best team in the rankings anyway.",
+  "4": "Up three to third. Beat Team Galakrond 119.24 to 70.04. Jared Goff scored 25.8 and Isaiah Likely 19.6. 8-6, the 4 seed, and a first-round game against Drake Maye Sucks Ass.",
+  "6": "A fourth straight win, 149.80, the second-best score of the week. Jameson Williams scored 31.5, Anthony Richardson Sr. 26.5 at quarterback and Travis Kelce 23.0. 8-6, the 6 seed, and a first-round game against michael.",
+  "11": "142.18 beat Team evil by 54.40, the biggest margin of the week. Justin Herbert scored 32.6, and the receivers' 68.7 was the most at that position. Up two to fifth. 8-6, the 5 seed.",
+  "3": "Down five spots, the biggest drop of the week, after a 142.18 to 99.06 loss. Joe Milton III scored 2.0 at quarterback and DeVonta Smith 0.0. Still the 2 seed at 9-5, with a first-round bye.",
+  "9": "123.54 was the highest losing score of the week. Josh Allen scored 35.1 and Chris Olave 27.6. It ran into Ben E.'s 171.86. Down two to seventh. 8-6, and the 3 seed on total points.",
+  "10": "118.50 beat Dake Bates by 16.02, the lowest winning score of the week. James Cook III scored 26.7 and Matthew Golden 25.4. Up two to eighth. 6-8, out of the playoffs.",
+  "12": "Lost 142.18 to 87.78, the biggest margin of the week. Joe Burrow scored 14.7 and Christian McCaffrey 13.6, and 95.08 points sat on the bench. 7-7, and out of the playoffs.",
+  "8": "Lost 118.50 to 102.48, a second straight loss. DJ Moore scored 20.0 and Caleb Williams 16.9. 7-7, and out of the playoffs.",
+  "7": "A fourth straight loss, 149.80 to 108.68. Brock Purdy scored 19.5 and Josh Jacobs 18.1. 3-11.",
+  "1": "70.04, the lowest score of the week, and a fifth straight loss. Jonathan Taylor scored 23.5 from the flex. Kirk Cousins scored 4.5 and Quinshon Judkins 0.0. 2-12."
+ },
+ "og_title": "Week 14 power rankings: the playoff field is set",
+ "og_description": "Ben E. is the 1 seed at 12-2. CeeDeez Nutz has the other bye. michael vs Bingo Night and Cortisol vs Drake Maye Sucks Ass in round one.",
+ "up_next": {
+  "title": "Playoffs, round one",
+  "intro": "Ben E. and CeeDeez Nutz have byes. Next week's winners play them in the semifinals.",
+  "games": [
+   {
+    "a": 9,
+    "b": 6,
+    "gotw": true,
+    "text": "3 seed against 6 seed. Bingo Night has won four straight. michael has lost two straight."
+   },
+   {
+    "a": 4,
+    "b": 11,
+    "text": "4 seed against 5 seed. Both won last week."
+   }
+  ]
+ }
+}

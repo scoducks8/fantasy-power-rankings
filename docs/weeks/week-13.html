@@ -1,0 +1,490 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="theme-name" content="Clean" />
+<meta name="color-scheme" content="light dark" />
+<title>Week 13 power rankings &middot; Chach Champions League</title>
+<meta name="description" content="Ben E. scores 79.30 and loses. Adams and Jefferson has the top score. Five teams are 7-6 with one week left." />
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="Chach Champions League" />
+<meta property="og:url" content="https://scoducks8.github.io/fantasy-power-rankings/weeks/week-13.html" />
+<meta property="og:title" content="Week 13 power rankings: CeeDeez Nutz takes over No. 1" />
+<meta property="og:description" content="Ben E. scores 79.30 and loses. Adams and Jefferson has the top score. Five teams are 7-6 with one week left." />
+<meta property="og:image" content="https://scoducks8.github.io/fantasy-power-rankings/og-week-13.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="https://scoducks8.github.io/fantasy-power-rankings/og-week-13.png" />
+<style>/* ------------------------------------------------------------------
+   SKIN: clean (paired with scripts/layouts/clean.py)
+   Editorial reading page. Serif body, sans UI, one column, light + dark.
+   Position colours are the dataviz reference categorical slots
+   (1,2,3,4,5,7), validated in this order for both modes:
+   light passes with a contrast WARN on aqua/yellow/magenta, relieved by
+   the table view under the position chart; dark passes every check.
+   Fonts self-hosted (OFL).
+   ------------------------------------------------------------------ */
+@font-face{font-family:"Inter";font-weight:400;font-display:swap;src:url("../assets/fonts/inter-latin-400-normal.woff2") format("woff2")}
+@font-face{font-family:"Inter";font-weight:500;font-display:swap;src:url("../assets/fonts/inter-latin-500-normal.woff2") format("woff2")}
+@font-face{font-family:"Inter";font-weight:600;font-display:swap;src:url("../assets/fonts/inter-latin-600-normal.woff2") format("woff2")}
+@font-face{font-family:"Inter";font-weight:700;font-display:swap;src:url("../assets/fonts/inter-latin-700-normal.woff2") format("woff2")}
+@font-face{font-family:"Serif4";font-weight:400;font-display:swap;src:url("../assets/fonts/source-serif-4-latin-400-normal.woff2") format("woff2")}
+@font-face{font-family:"Serif4";font-weight:600;font-display:swap;src:url("../assets/fonts/source-serif-4-latin-600-normal.woff2") format("woff2")}
+
+:root{
+  color-scheme:light;
+  --page:#f9f9f7; --surface:#fcfcfb; --raised:#ffffff;
+  --ink:#0b0b0b; --ink2:#52514e; --muted:#898781;
+  --hair:#e1e0d9; --base:#c3c2b7; --ring:rgba(11,11,11,.10);
+  --accent:#2a78d6; --up:#006300; --down:#d03b3b;
+  --qb:#2a78d6; --rb:#eb6834; --wr:#1baf7a; --te:#eda100; --k:#e87ba4; --dst:#4a3aa7;
+  --gold:#b88400;
+  --sans:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --serif:"Serif4",Georgia,"Times New Roman",serif;
+  --measure:68ch;
+}
+@media (prefers-color-scheme:dark){
+  :root:where(:not([data-theme="light"])){
+    color-scheme:dark;
+    --page:#0d0d0d; --surface:#1a1a19; --raised:#1f1f1e;
+    --ink:#ffffff; --ink2:#c3c2b7; --muted:#898781;
+    --hair:#2c2c2a; --base:#383835; --ring:rgba(255,255,255,.10);
+    --accent:#3987e5; --up:#0ca30c; --down:#e66767;
+    --qb:#3987e5; --rb:#d95926; --wr:#199e70; --te:#c98500; --k:#d55181; --dst:#9085e9;
+    --gold:#e0b341;
+  }
+}
+:root[data-theme="dark"]{
+  color-scheme:dark;
+  --page:#0d0d0d; --surface:#1a1a19; --raised:#1f1f1e;
+  --ink:#ffffff; --ink2:#c3c2b7; --muted:#898781;
+  --hair:#2c2c2a; --base:#383835; --ring:rgba(255,255,255,.10);
+  --accent:#3987e5; --up:#0ca30c; --down:#e66767;
+  --qb:#3987e5; --rb:#d95926; --wr:#199e70; --te:#c98500; --k:#d55181; --dst:#9085e9;
+  --gold:#e0b341;
+}
+
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--page);color:var(--ink);font:400 16px/1.55 var(--sans);
+  -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+img{max-width:100%}
+a{color:inherit}
+
+/* top bar */
+.top{position:sticky;top:0;z-index:20;
+  background:color-mix(in srgb,var(--page) 82%,transparent);
+  -webkit-backdrop-filter:saturate(1.4) blur(12px);backdrop-filter:saturate(1.4) blur(12px);
+  border-bottom:1px solid var(--hair);padding-top:env(safe-area-inset-top,0px)}
+.top-in{max-width:760px;margin:0 auto;padding:12px 20px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.brand{font-weight:600;font-size:15px;text-decoration:none;letter-spacing:-.01em;white-space:nowrap;flex:none}
+.brand .short{display:none}
+.links{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
+.links::-webkit-scrollbar{display:none}
+.links a{font-size:14px;color:var(--ink2);text-decoration:none;padding:6px 10px;border-radius:8px;white-space:nowrap}
+.links a:hover{background:var(--surface);color:var(--ink)}
+
+main{max-width:760px;margin:0 auto;padding:0 20px 80px}
+section{scroll-margin-top:72px;padding-top:56px}
+
+/* intro */
+.intro{padding:56px 0 8px}
+.kicker{margin:0 0 14px;font-size:13px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--accent)}
+h1{margin:0;font-size:clamp(32px,6vw,48px);line-height:1.08;font-weight:700;letter-spacing:-.025em;text-wrap:balance}
+.dek{margin:20px 0 0;font:400 20px/1.6 var(--serif);color:var(--ink2);max-width:var(--measure);text-wrap:pretty}
+
+/* stat tiles */
+.glance{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;padding-top:40px}
+.tile{background:var(--surface);border:1px solid var(--hair);border-radius:14px;padding:16px 16px 14px}
+.tl{margin:0;font-size:13px;color:var(--ink2)}
+.tv{margin:6px 0 4px;font-size:30px;font-weight:600;letter-spacing:-.02em;line-height:1.1}
+.ts{margin:0;font-size:13px;line-height:1.35;color:var(--muted)}
+
+h2{margin:0;font-size:26px;font-weight:700;letter-spacing:-.02em}
+.lede{margin:10px 0 24px;font:400 18px/1.6 var(--serif);color:var(--ink2);max-width:var(--measure)}
+
+/* results */
+.games{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.game{background:var(--surface);border:1px solid var(--hair);border-radius:14px;padding:12px 14px 10px}
+.game.close{box-shadow:inset 3px 0 0 var(--gold)}
+.side{display:grid;grid-template-columns:28px minmax(0,1fr) auto;align-items:center;gap:10px;padding:5px 0;color:var(--ink2)}
+.side img{width:28px;height:28px;border-radius:50%;object-fit:cover;background:var(--hair)}
+.side .nm{font-size:15px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.side .sc{font-size:16px;font-variant-numeric:tabular-nums}
+.side.win{color:var(--ink)}
+.side.win .nm,.side.win .sc{font-weight:600}
+.mg{margin:6px 0 0;padding-top:8px;border-top:1px solid var(--hair);font-size:12.5px;color:var(--muted)}
+.game.close .mg{color:var(--gold);font-weight:500}
+
+/* legend */
+.legend{display:flex;flex-wrap:wrap;gap:6px 16px;margin:0 0 16px;font-size:13px;color:var(--ink2)}
+.lk{display:inline-flex;align-items:center;gap:7px}
+.sw{width:10px;height:10px;border-radius:3px;display:block}
+
+/* position fills */
+.qb{background:var(--qb)}.rb{background:var(--rb)}.wr{background:var(--wr)}
+.te{background:var(--te)}.k{background:var(--k)}.dst{background:var(--dst)}
+
+/* team entries */
+.teams{display:flex;flex-direction:column;gap:14px}
+.team{background:var(--surface);border:1px solid var(--hair);border-radius:16px;padding:20px 22px 18px}
+.team.first{border-color:color-mix(in srgb,var(--accent) 45%,var(--hair))}
+.th{display:grid;grid-template-columns:34px 44px minmax(0,1fr) auto;gap:12px;align-items:center}
+.rk{font-size:28px;font-weight:700;letter-spacing:-.03em;color:var(--muted);text-align:center;font-variant-numeric:tabular-nums}
+.team.first .rk{color:var(--accent)}
+.lg{width:44px;height:44px;border-radius:50%;object-fit:cover;background:var(--hair);box-shadow:0 0 0 1px var(--ring)}
+.who{min-width:0}
+.who h3{margin:0;font-size:19px;font-weight:600;letter-spacing:-.015em;line-height:1.25}
+.who p{margin:2px 0 0;font-size:14px;color:var(--ink2)}
+.dot{color:var(--muted);margin:0 2px}
+.mv{font-size:12.5px;font-weight:600;margin-left:6px;white-space:nowrap}
+.mv.up{color:var(--up)}.mv.dn{color:var(--down)}.mv.eq{color:var(--muted)}
+.pts{text-align:right}
+.pts b{display:block;font-size:26px;font-weight:600;letter-spacing:-.02em;line-height:1.1}
+.pts span{font-size:12.5px;color:var(--muted);white-space:nowrap}
+.bar{display:flex;gap:2px;height:8px;margin:16px 0 0;border-radius:4px;overflow:hidden;cursor:default;outline-offset:3px}
+.bar .seg{display:block;height:100%}
+.take{margin:16px 0 0;font:400 18px/1.65 var(--serif);color:var(--ink);text-wrap:pretty}
+.pog{display:flex;align-items:center;gap:10px;margin:16px 0 0;padding-top:14px;border-top:1px solid var(--hair);
+  font-size:14px;color:var(--ink2)}
+.pog img{width:34px;height:34px;border-radius:50%;object-fit:cover;object-position:top center;background:var(--hair)}
+.pog b{color:var(--ink);font-weight:600;margin-right:4px}
+
+/* position chart: one row per team, sorted by score */
+.pchart{background:var(--surface);border:1px solid var(--hair);border-radius:16px;padding:18px 20px 14px}
+.prow{display:grid;grid-template-columns:90px minmax(0,1fr);gap:12px;align-items:center;padding:5px 0;border-radius:6px;outline-offset:2px}
+.prow:hover .ps{filter:brightness(1.06)}
+.pn{font-size:14px;color:var(--ink2);text-align:right;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pt{display:flex;align-items:center;gap:10px;min-width:0}
+.ps{display:flex;gap:2px;height:18px;border-radius:0 4px 4px 0;overflow:hidden;flex:none}
+.ps .seg{display:block;height:100%}
+.pv{font-size:13.5px;font-weight:600;font-variant-numeric:tabular-nums;color:var(--ink)}
+.tview{margin-top:14px}
+.tview summary{cursor:pointer;font-size:14px;color:var(--accent);width:max-content}
+.twrap{overflow-x:auto;margin-top:12px;border:1px solid var(--hair);border-radius:12px;background:var(--surface)}
+.twrap table{width:100%;min-width:560px;border-collapse:collapse;font-size:14px;font-variant-numeric:tabular-nums}
+.twrap th,.twrap td{padding:9px 12px;border-bottom:1px solid var(--hair);text-align:right}
+.twrap th:first-child{text-align:left;font-weight:500}
+.twrap thead th{font-weight:600;color:var(--ink2);font-size:12.5px}
+.twrap .tot{font-weight:600}
+.twrap tbody tr:last-child th,.twrap tbody tr:last-child td{border-bottom:0}
+
+/* bump chart */
+.bumpwrap{margin:0;background:var(--surface);border:1px solid var(--hair);border-radius:16px;padding:16px 12px 12px}
+.bump{display:block;width:100%;height:auto}
+.bump .grid{stroke:var(--hair);stroke-width:1}
+.bump .wkl{fill:var(--muted);font:500 12px var(--sans)}
+.bump .ax{fill:var(--muted);font:500 12px var(--sans)}
+.bump .ln{cursor:pointer;outline:none}
+.bump .ln .hit{fill:none;stroke:transparent;stroke-width:16}
+.bump .ln .stroke{fill:none;stroke:var(--base);stroke-width:2;stroke-linejoin:round;stroke-linecap:round;transition:stroke .15s,opacity .15s}
+.bump .ln circle{fill:var(--base);stroke:var(--surface);stroke-width:2;transition:fill .15s}
+.bump .ln text{fill:var(--ink2);font:500 13px var(--sans);transition:fill .15s}
+.bump .ln.lead .stroke{stroke:var(--accent)}
+.bump .ln.lead circle{fill:var(--accent)}
+.bump .ln.lead text{fill:var(--ink);font-weight:600}
+.bump.focus .ln:not(.on){opacity:.25}
+.bump .ln.on .stroke{stroke:var(--ink);stroke-width:2.5}
+.bump .ln.on circle{fill:var(--ink)}
+.bump .ln.on text{fill:var(--ink);font-weight:600}
+.bumpwrap figcaption{margin:8px 8px 0;font-size:13px;color:var(--muted)}
+
+/* tooltip */
+.tip{position:fixed;z-index:50;pointer-events:none;min-width:150px;max-width:240px;padding:10px 12px;
+  background:var(--raised);color:var(--ink);border:1px solid var(--hair);border-radius:10px;
+  box-shadow:0 8px 24px rgba(0,0,0,.14);font-size:13px}
+.tip p{margin:0;display:flex;align-items:baseline;justify-content:space-between;gap:14px}
+.tip p b{order:2;font-weight:600;font-variant-numeric:tabular-nums}
+.tip p span{order:1;color:var(--ink2)}
+.tip .key{display:inline-block;width:10px;height:2px;border-radius:1px;margin-right:7px;vertical-align:middle}
+.tip .tt{display:block;font-weight:600;margin-bottom:6px}
+.tip .tsum{margin-top:6px;padding-top:6px;border-top:1px solid var(--hair)}
+
+.foot{margin-top:64px;padding-top:20px;border-top:1px solid var(--hair);font-size:14px;color:var(--muted)}
+.foot a{color:var(--ink2)}
+
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:6px}
+
+@media (max-width:720px){
+  .glance{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .games{grid-template-columns:minmax(0,1fr)}
+}
+@media (max-width:520px){
+  main,.top-in{padding-left:16px;padding-right:16px}
+  .intro{padding-top:36px}
+  .dek{font-size:18.5px}
+  .team{padding:16px 16px 14px}
+  .th{grid-template-columns:26px 38px minmax(0,1fr);gap:10px}
+  .rk{font-size:22px}
+  .lg{width:38px;height:38px}
+  .who h3{font-size:17.5px}
+  .pts{grid-column:1/-1;text-align:left;display:flex;align-items:baseline;gap:10px;padding-left:36px}
+  .pts b{font-size:22px}
+  .take{font-size:17.5px}
+  .prow{grid-template-columns:64px minmax(0,1fr);gap:10px}
+  .pn{font-size:13px}
+  .brand .full{display:none}
+  .brand .short{display:inline}
+  .links a{padding:6px 8px;font-size:13.5px}
+  .top-in{gap:8px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* up next */
+.nxs{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.nx{background:var(--surface);border:1px solid var(--hair);border-radius:14px;padding:12px 16px}
+.nx.gotw{box-shadow:inset 3px 0 0 var(--gold)}
+.nx-tag{display:block;margin-bottom:6px;font:600 11.5px/1 var(--sans);letter-spacing:.06em;text-transform:uppercase;color:var(--gold)}
+.nx-m{margin:0;display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;font:600 14.5px/1.35 var(--sans);color:var(--ink)}
+.nx-m img{width:22px;height:22px;border-radius:50%;object-fit:cover}
+.nx-r{font-weight:400;color:var(--muted)}
+.nx-u{display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
+.nx-vs{margin-right:2px;font-weight:400;color:var(--muted)}
+.nx-t{margin:8px 0 0;font-family:var(--serif);font-size:16px;line-height:1.55;color:var(--ink2)}
+</style>
+</head>
+<body>
+<nav class="top"><div class="top-in">
+  <a class="brand" href="../index.html"><span class="full">Chach Champions League</span><span class="short">CCL</span></a>
+  <div class="links"><a href="#results">Results</a><a href="#rankings">Rankings</a><a href="#positions">Positions</a><a href="#trend">Trend</a></div>
+</div></nav>
+
+<main>
+  <header class="intro">
+    <p class="kicker">Week 13 power rankings &middot; December 9, 2026</p>
+    <h1>CeeDeez Nutz takes over No. 1</h1>
+    <p class="dek">Ben E. scored 79.30, the lowest score of the week, and lost to Drake Maye Sucks Ass by 31.26. Jayden Daniels scored 0.4. CeeDeez Nutz won and moved up two to first, its first week at No. 1 this season. Adams and Jefferson had the top score for a fourth straight win. One week left in the regular season, and five teams are 7-6.</p>
+  </header>
+
+  <section class="glance" aria-label="At a glance"><div class="tile"><p class="tl">Top score</p><p class="tv">123.8</p><p class="ts">Adams and Jefferson</p></div><div class="tile"><p class="tl">Closest game</p><p class="tv">4.86</p><p class="ts">Adams and Jefferson over michael&#x27;s Monstrous Team</p></div><div class="tile"><p class="tl">Highest losing score</p><p class="tv">119.0</p><p class="ts">michael&#x27;s Monstrous Team</p></div></section>
+
+  <section id="results">
+    <h2>Results</h2>
+    <p class="lede">Closest game first. Four games were decided by less than ten, the gold borders. Adams and Jefferson beat michael by 4.86 and Cortisol beat roadrunners by 5.86.</p>
+    <ul class="games"><li class="game close">
+  <div class="side win"><img src="../assets/logos/5-adams-and-jefferson-33999f.svg" alt="" loading="lazy"><span class="nm">Adams and Jefferson</span><span class="sc">123.8</span></div>
+  <div class="side"><img src="../assets/logos/9-michael-s-monstrous-team-1ae92f.svg" alt="" loading="lazy"><span class="nm">michael&#x27;s Monstrous Team</span><span class="sc">119.0</span></div>
+  <p class="mg">Decided by 4.86</p>
+</li><li class="game close">
+  <div class="side win"><img src="../assets/logos/4-cortisol-spyke-weeks.png" alt="" loading="lazy"><span class="nm">Cortisol Spyke Weeks</span><span class="sc">100.7</span></div>
+  <div class="side"><img src="../assets/logos/10-roadrunners-913475.svg" alt="" loading="lazy"><span class="nm">roadrunners</span><span class="sc">94.9</span></div>
+  <p class="mg">Decided by 5.86</p>
+</li><li class="game close">
+  <div class="side win"><img src="../assets/logos/6-bingo-night-d7613d.svg" alt="" loading="lazy"><span class="nm">Bingo Night</span><span class="sc">87.5</span></div>
+  <div class="side"><img src="../assets/logos/8-dake-bates.png" alt="" loading="lazy"><span class="nm">Dake Bates</span><span class="sc">80.3</span></div>
+  <p class="mg">Decided by 7.22</p>
+</li><li class="game close">
+  <div class="side win"><img src="../assets/logos/3-ceedeez-nutz-2d8247.svg" alt="" loading="lazy"><span class="nm">CeeDeez Nutz</span><span class="sc">112.3</span></div>
+  <div class="side"><img src="../assets/logos/1-team-galakrond-v2.png" alt="" loading="lazy"><span class="nm">Team Galakrond</span><span class="sc">102.7</span></div>
+  <p class="mg">Decided by 9.64</p>
+</li><li class="game">
+  <div class="side win"><img src="../assets/logos/12-team-evil-mourinho.png" alt="" loading="lazy"><span class="nm">Team evil </span><span class="sc">106.8</span></div>
+  <div class="side"><img src="../assets/logos/7-purdy-seconds-to-mars.png" alt="" loading="lazy"><span class="nm">Purdy Seconds to Mars</span><span class="sc">93.8</span></div>
+  <p class="mg">Won by 13.0</p>
+</li><li class="game">
+  <div class="side win"><img src="../assets/logos/11-drake-maye-clown.png" alt="" loading="lazy"><span class="nm">Drake Maye Sucks Ass</span><span class="sc">110.6</span></div>
+  <div class="side"><img src="../assets/logos/2-ben-s-brilliant-team-f4dc7f.svg" alt="" loading="lazy"><span class="nm">Ben&#x27;s Brilliant Team</span><span class="sc">79.3</span></div>
+  <p class="mg">Won by 31.3</p>
+</li></ul>
+  </section>
+
+  <section id="rankings">
+    <h2>Power rankings</h2>
+    <p class="lede">Record counts for a lot, the last three weeks count the most, and total scoring and luck fill in the rest. The color bar splits this week&#x27;s points by position.</p>
+    <div class="legend"><span class="lk"><i class="sw qb"></i>Quarterback</span><span class="lk"><i class="sw rb"></i>Running back</span><span class="lk"><i class="sw wr"></i>Receiver</span><span class="lk"><i class="sw te"></i>Tight end</span><span class="lk"><i class="sw k"></i>Kicker</span><span class="lk"><i class="sw dst"></i>Defense</span></div>
+    <div class="teams"><article class="team first" id="t3" data-team="3">
+  <header class="th">
+    <span class="rk">1</span>
+    <img class="lg" src="../assets/logos/3-ceedeez-nutz-2d8247.svg" alt="" loading="lazy">
+    <div class="who"><h3>CeeDeez Nutz</h3>
+      <p>skyler cortez <span class="dot">&middot;</span> 9-4 <span class="mv up" aria-label="up 2">&#9650; 2</span></p></div>
+    <div class="pts"><b>112.3</b><span>-5.3 vs projection</span></div>
+  </header>
+  <div class="bar" tabindex="0" data-tip="{&quot;t&quot;: &quot;CeeDeez Nutz&quot;, &quot;rows&quot;: [[&quot;Quarterback&quot;, &quot;9.8&quot;, &quot;qb&quot;], [&quot;Running back&quot;, &quot;22.2&quot;, &quot;rb&quot;], [&quot;Receiver&quot;, &quot;57.2&quot;, &quot;wr&quot;], [&quot;Tight end&quot;, &quot;14.1&quot;, &quot;te&quot;], [&quot;Kicker&quot;, &quot;3.0&quot;, &quot;k&quot;], [&quot;Defense&quot;, &quot;6.0&quot;, &quot;dst&quot;]], &quot;total&quot;: &quot;112.3&quot;}" aria-label="Points by position"><span class="seg qb" style="width:8.73%"></span><span class="seg rb" style="width:19.77%"></span><span class="seg wr" style="width:50.93%"></span><span class="seg te" style="width:12.56%"></span><span class="seg k" style="width:2.67%"></span><span class="seg dst" style="width:5.34%"></span></div>
+  <p class="take">No. 1 for the first time this season, up two spots. 112.30 beat Team Galakrond by 9.64. CeeDee Lamb scored 20.9 and Christian Watson 20.3. Joe Milton III started at quarterback and scored 9.8. 9-4, and a second straight win.</p>
+  <p class="pog"><img src="../assets/players/4241389.png" alt="" loading="lazy"><span>Top performer <b>CeeDee Lamb</b> 20.9</span></p>
+</article><article class="team" id="t2" data-team="2">
+  <header class="th">
+    <span class="rk">2</span>
+    <img class="lg" src="../assets/logos/2-ben-s-brilliant-team-f4dc7f.svg" alt="" loading="lazy">
+    <div class="who"><h3>Ben&#x27;s Brilliant Team</h3>
+      <p>Ben Elton <span class="dot">&middot;</span> 11-2 <span class="mv dn" aria-label="down 1">&#9660; 1</span></p></div>
+    <div class="pts"><b>79.3</b><span>-45.4 vs projection</span></div>
+  </header>
+  <div class="bar" tabindex="0" data-tip="{&quot;t&quot;: &quot;Ben&#x27;s Brilliant Team&quot;, &quot;rows&quot;: [[&quot;Quarterback&quot;, &quot;0.4&quot;, &quot;qb&quot;], [&quot;Running back&quot;, &quot;33.0&quot;, &quot;rb&quot;], [&quot;Receiver&quot;, &quot;15.1&quot;, &quot;wr&quot;], [&quot;Tight end&quot;, &quot;12.8&quot;, &quot;te&quot;], [&quot;Kicker&quot;, &quot;10.0&quot;, &quot;k&quot;], [&quot;Defense&quot;, &quot;8.0&quot;, &quot;dst&quot;]], &quot;total&quot;: &quot;79.3&quot;}" aria-label="Points by position"><span class="seg qb" style="width:0.50%"></span><span class="seg rb" style="width:41.61%"></span><span class="seg wr" style="width:19.04%"></span><span class="seg te" style="width:16.14%"></span><span class="seg k" style="width:12.61%"></span><span class="seg dst" style="width:10.09%"></span></div>
+  <p class="take">79.30, the lowest score of the week, and a loss by 31.26. Jayden Daniels scored 0.4 at quarterback and Jaxon Smith-Njigba 5.2. Jonah Coleman led with 16.3. Down one to second at 11-2.</p>
+  <p class="pog"><img src="../assets/players/4702555.png" alt="" loading="lazy"><span>Top performer <b>Jonah Coleman</b> 16.3</span></p>
+</article><article class="team" id="t5" data-team="5">
+  <header class="th">
+    <span class="rk">3</span>
+    <img class="lg" src="../assets/logos/5-adams-and-jefferson-33999f.svg" alt="" loading="lazy">
+    <div class="who"><h3>Adams and Jefferson</h3>
+      <p>Lyudmil Zdravkov <span class="dot">&middot;</span> 5-8 <span class="mv up" aria-label="up 1">&#9650; 1</span></p></div>
+    <div class="pts"><b>123.8</b><span>+6.3 vs projection</span></div>
+  </header>
+  <div class="bar" tabindex="0" data-tip="{&quot;t&quot;: &quot;Adams and Jefferson&quot;, &quot;rows&quot;: [[&quot;Quarterback&quot;, &quot;10.2&quot;, &quot;qb&quot;], [&quot;Running back&quot;, &quot;34.6&quot;, &quot;rb&quot;], [&quot;Receiver&quot;, &quot;58.2&quot;, &quot;wr&quot;], [&quot;Tight end&quot;, &quot;14.8&quot;, &quot;te&quot;], [&quot;Kicker&quot;, &quot;3.0&quot;, &quot;k&quot;], [&quot;Defense&quot;, &quot;3.0&quot;, &quot;dst&quot;]], &quot;total&quot;: &quot;123.8&quot;}" aria-label="Points by position"><span class="seg qb" style="width:8.27%"></span><span class="seg rb" style="width:27.94%"></span><span class="seg wr" style="width:47.00%"></span><span class="seg te" style="width:11.95%"></span><span class="seg k" style="width:2.42%"></span><span class="seg dst" style="width:2.42%"></span></div>
+  <p class="take">The top score of the week, 123.84, and a fourth straight win. Justin Jefferson scored 40.9, the best individual score of the week, and Zach Charbonnet added 26.5. Another 96.1 points sat on the bench. Up one to third at 5-8.</p>
+  <p class="pog"><img src="../assets/players/4262921.png" alt="" loading="lazy"><span>Top performer <b>Justin Jefferson</b> 40.9</span></p>
+</article><article class="team" id="t6" data-team="6">
+  <header class="th">
+    <span class="rk">4</span>
+    <img class="lg" src="../assets/logos/6-bingo-night-d7613d.svg" alt="" loading="lazy">
+    <div class="who"><h3>Bingo Night</h3>
+      <p>Thomas Fowler <span class="dot">&middot;</span> 7-6 <span class="mv up" aria-label="up 2">&#9650; 2</span></p></div>
+    <div class="pts"><b>87.5</b><span>-16.6 vs projection</span></div>
+  </header>
+  <div class="bar" tabindex="0" data-tip="{&quot;t&quot;: &quot;Bingo Night&quot;, &quot;rows&quot;: [[&quot;Quarterback&quot;, &quot;6.3&quot;, &quot;qb&quot;], [&quot;Running back&quot;, &quot;47.2&quot;, &quot;rb&quot;], [&quot;Receiver&quot;, &quot;20.6&quot;, &quot;wr&quot;], [&quot;Tight end&quot;, &quot;6.4&quot;, &quot;te&quot;], [&quot;Kicker&quot;, &quot;7.0&quot;, &quot;k&quot;], [&quot;Defense&quot;, &quot;0.0&quot;, &quot;dst&quot;]], &quot;total&quot;: &quot;87.5&quot;}" aria-label="Points by position"><span class="seg qb" style="width:7.18%"></span><span class="seg rb" style="width:53.96%"></span><span class="seg wr" style="width:23.55%"></span><span class="seg te" style="width:7.32%"></span><span class="seg k" style="width:8.00%"></span></div>
+  <p class="take">A third straight win, 87.48 over Dake Bates, the lowest winning score of the week. Saquon Barkley scored 23.8 and Ladd McConkey 17.2. Sam Darnold gave 6.3 and the Commanders defense 0.0. Up two to fourth at 7-6.</p>
+  <p class="pog"><img src="../assets/players/3929630.png" alt="" loading="lazy"><span>Top performer <b>Saquon Barkley</b> 23.8</span></p>
+</article><article class="team" id="t9" data-team="9">
+  <header class="th">
+    <span class="rk">5</span>
+    <img class="lg" src="../assets/logos/9-michael-s-monstrous-team-1ae92f.svg" alt="" loading="lazy">
+    <div class="who"><h3>michael&#x27;s Monstrous Team</h3>
+      <p>michael prince <span class="dot">&middot;</span> 8-5 <span class="mv dn" aria-label="down 3">&#9660; 3</span></p></div>
+    <div class="pts"><b>119.0</b><span>-11.9 vs projection</span></div>
+  </header>
+  <div class="bar" tabindex="0" data-tip="{&quot;t&quot;: &quot;michael&#x27;s Monstrous Team&quot;, &quot;rows&quot;: [[&quot;Quarterback&quot;, &quot;21.7&quot;, &quot;qb&quot;], [&quot;Running back&quot;, &quot;61.1&quot;, &quot;rb&quot;], [&quot;Receiver&quot;, &quot;11.1&quot;, &quot;wr&quot;], [&quot;Tight end&quot;, &quot;11.1&quot;, &quot;te&quot;], [&quot;Kicker&quot;, &quot;4.0&quot;, &quot;k&quot;], [&quot;Defense&quot;, &quot;10.0&quot;, &quot;dst&quot;]], &quot;total&quot;: &quot;119.0&quot;}" aria-label="Points by position"><span class="seg qb" style="width:18.22%"></span><span class="seg rb" style="width:51.35%"></span><span class="seg wr" style="width:9.33%"></span><span class="seg te" style="width:9.33%"></span><span class="seg k" style="width:3.36%"></span><span class="seg dst" style="width:8.40%"></span></div>
+  <p class="take">118.98 was the second-best score of the week and the highest losing score, 4.86 short of Adams and Jefferson. Jahmyr Gibbs scored 23.5 and Josh Allen 21.7. Chris Olave gave 1.9. Down three to fifth at 8-5.</p>
+  <p class="pog"><img src="../assets/players/4429795.png" alt="" loading="lazy"><span>Top performer <b>Jahmyr Gibbs</b> 23.5</span></p>
+</article><article class="team" id="t4" data-team="4">
+  <header class="th">
+    <span class="rk">6</span>
+    <img class="lg" src="../assets/logos/4-cortisol-spyke-weeks.png" alt="" loading="lazy">
+    <div class="who"><h3>Cortisol Spyke Weeks</h3>
+      <p>Mason Morgan <span class="dot">&middot;</span> 7-6 <span class="mv up" aria-label="up 1">&#9650; 1</span></p></div>
+    <div class="pts"><b>100.7</b><span>-13.3 vs projection</span></div>
+  </header>
+  <div class="bar" tabindex="0" data-tip="{&quot;t&quot;: &quot;Cortisol Spyke Weeks&quot;, &quot;rows&quot;: [[&quot;Quarterback&quot;, &quot;15.3&quot;, &quot;qb&quot;], [&quot;Running back&quot;, &quot;11.7&quot;, &quot;rb&quot;], [&quot;Receiver&quot;, &quot;43.0&quot;, &quot;wr&quot;], [&quot;Tight end&quot;, &quot;18.7&quot;, &quot;te&quot;], [&quot;Kicker&quot;, &quot;7.0&quot;, &quot;k&quot;], [&quot;Defense&quot;, &quot;5.0&quot;, &quot;dst&quot;]], &quot;total&quot;: &quot;100.7&quot;}" aria-label="Points by position"><span class="seg qb" style="width:15.21%"></span><span class="seg rb" style="width:11.62%"></span><span class="seg wr" style="width:42.69%"></span><span class="seg te" style="width:18.57%"></span><span class="seg k" style="width:6.95%"></span><span class="seg dst" style="width:4.96%"></span></div>
+  <p class="take">Won 100.72 to 94.86. Ja&#x27;Marr Chase scored 29.2 and Isaiah Likely 18.7, the best tight end score of the week. Sean Tucker scored 0.0. Up one to sixth at 7-6.</p>
+  <p class="pog"><img src="../assets/players/4362628.png" alt="" loading="lazy"><span>Top performer <b>Ja&#x27;Marr Chase</b> 29.2</span></p>
+</article><article class="team" id="t11" data-team="11">
+  <header class="th">
+    <span class="rk">7</span>
+    <img class="lg" src="../assets/logos/11-drake-maye-clown.png" alt="" loading="lazy">
+    <div class="who"><h3>Drake Maye Sucks Ass</h3>
+      <p>Jackson Helling <span class="dot">&middot;</span> 7-6 <span class="mv up" aria-label="up 3">&#9650; 3</span></p></div>
+    <div class="pts"><b>110.6</b><span>+10.5 vs projection</span></div>
+  </header>
+  <div class="bar" tabindex="0" data-tip="{&quot;t&quot;: &quot;Drake Maye Sucks Ass&quot;, &quot;rows&quot;: [[&quot;Quarterback&quot;, &quot;21.9&quot;, &quot;qb&quot;], [&quot;Running back&quot;, &quot;13.1&quot;, &quot;rb&quot;], [&quot;Receiver&quot;, &quot;52.3&quot;, &quot;wr&quot;], [&quot;Tight end&quot;, &quot;5.3&quot;, &quot;te&quot;], [&quot;Kicker&quot;, &quot;7.0&quot;, &quot;k&quot;], [&quot;Defense&quot;, &quot;11.0&quot;, &quot;dst&quot;]], &quot;total&quot;: &quot;110.6&quot;}" aria-label="Points by position"><span class="seg qb" style="width:19.77%"></span><span class="seg rb" style="width:11.85%"></span><span class="seg wr" style="width:47.30%"></span><span class="seg te" style="width:4.79%"></span><span class="seg k" style="width:6.33%"></span><span class="seg dst" style="width:9.95%"></span></div>
+  <p class="take">Beat Ben E. 110.56 to 79.30. Drake London scored 22.8 and Shedeur Sanders 21.9 at quarterback. Up three to seventh at 7-6.</p>
+  <p class="pog"><img src="../assets/players/4426502.png" alt="" loading="lazy"><span>Top performer <b>Drake London</b> 22.8</span></p>
+</article><article class="team" id="t12" data-team="12">
+  <header class="th">
+    <span class="rk">8</span>
+    <img class="lg" src="../assets/logos/12-team-evil-mourinho.png" alt="" loading="lazy">
+    <div class="who"><h3>Team evil </h3>
+      <p>kelly brown <span class="dot">&middot;</span> 7-6 <span class="mv eq" aria-label="no change">&ndash;</span></p></div>
+    <div class="pts"><b>106.8</b><span>-1.3 vs projection</span></div>
+  </header>
+  <div class="bar" tabindex="0" data-tip="{&quot;t&quot;: &quot;Team evil &quot;, &quot;rows&quot;: [[&quot;Quarterback&quot;, &quot;10.2&quot;, &quot;qb&quot;], [&quot;Running back&quot;, &quot;40.9&quot;, &quot;rb&quot;], [&quot;Receiver&quot;, &quot;35.7&quot;, &quot;wr&quot;], [&quot;Tight end&quot;, &quot;4.0&quot;, &quot;te&quot;], [&quot;Kicker&quot;, &quot;8.0&quot;, &quot;k&quot;], [&quot;Defense&quot;, &quot;8.0&quot;, &quot;dst&quot;]], &quot;total&quot;: &quot;106.8&quot;}" aria-label="Points by position"><span class="seg qb" style="width:9.58%"></span><span class="seg rb" style="width:38.28%"></span><span class="seg wr" style="width:33.41%"></span><span class="seg te" style="width:3.74%"></span><span class="seg k" style="width:7.49%"></span><span class="seg dst" style="width:7.49%"></span></div>
+  <p class="take">Won 106.84 to 93.82 over Purdy Seconds to Mars. Rome Odunze scored 29.9 and Christian McCaffrey 24.8. Held at eighth, 7-6.</p>
+  <p class="pog"><img src="../assets/players/4431299.png" alt="" loading="lazy"><span>Top performer <b>Rome Odunze</b> 29.9</span></p>
+</article><article class="team" id="t8" data-team="8">
+  <header class="th">
+    <span class="rk">9</span>
+    <img class="lg" src="../assets/logos/8-dake-bates.png" alt="" loading="lazy">
+    <div class="who"><h3>Dake Bates</h3>
+      <p>Jake Danielson <span class="dot">&middot;</span> 7-6 <span class="mv dn" aria-label="down 4">&#9660; 4</span></p></div>
+    <div class="pts"><b>80.3</b><span>-21.4 vs projection</span></div>
+  </header>
+  <div class="bar" tabindex="0" data-tip="{&quot;t&quot;: &quot;Dake Bates&quot;, &quot;rows&quot;: [[&quot;Quarterback&quot;, &quot;23.8&quot;, &quot;qb&quot;], [&quot;Running back&quot;, &quot;21.0&quot;, &quot;rb&quot;], [&quot;Receiver&quot;, &quot;19.8&quot;, &quot;wr&quot;], [&quot;Tight end&quot;, &quot;3.7&quot;, &quot;te&quot;], [&quot;Kicker&quot;, &quot;4.0&quot;, &quot;k&quot;], [&quot;Defense&quot;, &quot;8.0&quot;, &quot;dst&quot;]], &quot;total&quot;: &quot;80.3&quot;}" aria-label="Points by position"><span class="seg qb" style="width:29.60%"></span><span class="seg rb" style="width:26.16%"></span><span class="seg wr" style="width:24.67%"></span><span class="seg te" style="width:4.61%"></span><span class="seg k" style="width:4.98%"></span><span class="seg dst" style="width:9.97%"></span></div>
+  <p class="take">Down four spots, the biggest drop of the week. 80.26 was the second-lowest score of the week and lost to Bingo Night by 7.22. Jordan Love led with 23.8. 7-6.</p>
+  <p class="pog"><img src="../assets/players/4036378.png" alt="" loading="lazy"><span>Top performer <b>Jordan Love</b> 23.8</span></p>
+</article><article class="team" id="t10" data-team="10">
+  <header class="th">
+    <span class="rk">10</span>
+    <img class="lg" src="../assets/logos/10-roadrunners-913475.svg" alt="" loading="lazy">
+    <div class="who"><h3>roadrunners</h3>
+      <p>Ricky Verastegui <span class="dot">&middot;</span> 5-8 <span class="mv dn" aria-label="down 1">&#9660; 1</span></p></div>
+    <div class="pts"><b>94.9</b><span>-22.9 vs projection</span></div>
+  </header>
+  <div class="bar" tabindex="0" data-tip="{&quot;t&quot;: &quot;roadrunners&quot;, &quot;rows&quot;: [[&quot;Quarterback&quot;, &quot;10.6&quot;, &quot;qb&quot;], [&quot;Running back&quot;, &quot;27.3&quot;, &quot;rb&quot;], [&quot;Receiver&quot;, &quot;34.8&quot;, &quot;wr&quot;], [&quot;Tight end&quot;, &quot;3.2&quot;, &quot;te&quot;], [&quot;Kicker&quot;, &quot;9.0&quot;, &quot;k&quot;], [&quot;Defense&quot;, &quot;10.0&quot;, &quot;dst&quot;]], &quot;total&quot;: &quot;94.9&quot;}" aria-label="Points by position"><span class="seg qb" style="width:11.13%"></span><span class="seg rb" style="width:28.78%"></span><span class="seg wr" style="width:36.69%"></span><span class="seg te" style="width:3.37%"></span><span class="seg k" style="width:9.49%"></span><span class="seg dst" style="width:10.54%"></span></div>
+  <p class="take">Lost by 5.86, a second straight loss. Matthew Golden scored 25.6 and James Cook III 14.3. Malik Nabers gave 4.7 and Nico Collins 4.5. 5-8.</p>
+  <p class="pog"><img src="../assets/players/4701936.png" alt="" loading="lazy"><span>Top performer <b>Matthew Golden</b> 25.6</span></p>
+</article><article class="team" id="t7" data-team="7">
+  <header class="th">
+    <span class="rk">11</span>
+    <img class="lg" src="../assets/logos/7-purdy-seconds-to-mars.png" alt="" loading="lazy">
+    <div class="who"><h3>Purdy Seconds to Mars</h3>
+      <p>Ben T <span class="dot">&middot;</span> 3-10 <span class="mv eq" aria-label="no change">&ndash;</span></p></div>
+    <div class="pts"><b>93.8</b><span>-13.0 vs projection</span></div>
+  </header>
+  <div class="bar" tabindex="0" data-tip="{&quot;t&quot;: &quot;Purdy Seconds to Mars&quot;, &quot;rows&quot;: [[&quot;Quarterback&quot;, &quot;29.3&quot;, &quot;qb&quot;], [&quot;Running back&quot;, &quot;25.9&quot;, &quot;rb&quot;], [&quot;Receiver&quot;, &quot;11.2&quot;, &quot;wr&quot;], [&quot;Tight end&quot;, &quot;13.4&quot;, &quot;te&quot;], [&quot;Kicker&quot;, &quot;10.0&quot;, &quot;k&quot;], [&quot;Defense&quot;, &quot;4.0&quot;, &quot;dst&quot;]], &quot;total&quot;: &quot;93.8&quot;}" aria-label="Points by position"><span class="seg qb" style="width:31.25%"></span><span class="seg rb" style="width:27.61%"></span><span class="seg wr" style="width:11.94%"></span><span class="seg te" style="width:14.28%"></span><span class="seg k" style="width:10.66%"></span><span class="seg dst" style="width:4.26%"></span></div>
+  <p class="take">Brock Purdy scored 29.3, the best quarterback score of the week. Deebo Samuel Sr. scored 0.0 and Jalen Coker 2.0. Lost by 13.02, a third straight loss. 3-10.</p>
+  <p class="pog"><img src="../assets/players/4361741.png" alt="" loading="lazy"><span>Top performer <b>Brock Purdy</b> 29.3</span></p>
+</article><article class="team" id="t1" data-team="1">
+  <header class="th">
+    <span class="rk">12</span>
+    <img class="lg" src="../assets/logos/1-team-galakrond-v2.png" alt="" loading="lazy">
+    <div class="who"><h3>Team Galakrond</h3>
+      <p>Neil Gibeaut <span class="dot">&middot;</span> 2-11 <span class="mv eq" aria-label="no change">&ndash;</span></p></div>
+    <div class="pts"><b>102.7</b><span>-4.2 vs projection</span></div>
+  </header>
+  <div class="bar" tabindex="0" data-tip="{&quot;t&quot;: &quot;Team Galakrond&quot;, &quot;rows&quot;: [[&quot;Quarterback&quot;, &quot;19.4&quot;, &quot;qb&quot;], [&quot;Running back&quot;, &quot;29.4&quot;, &quot;rb&quot;], [&quot;Receiver&quot;, &quot;20.1&quot;, &quot;wr&quot;], [&quot;Tight end&quot;, &quot;10.8&quot;, &quot;te&quot;], [&quot;Kicker&quot;, &quot;13.0&quot;, &quot;k&quot;], [&quot;Defense&quot;, &quot;10.0&quot;, &quot;dst&quot;]], &quot;total&quot;: &quot;102.7&quot;}" aria-label="Points by position"><span class="seg qb" style="width:18.86%"></span><span class="seg rb" style="width:28.64%"></span><span class="seg wr" style="width:19.58%"></span><span class="seg te" style="width:10.52%"></span><span class="seg k" style="width:12.66%"></span><span class="seg dst" style="width:9.74%"></span></div>
+  <p class="take">102.66 would have beaten six teams this week. It lost to CeeDeez Nutz by 9.64. Baker Mayfield scored 19.4 and Kenneth Walker III 19.0. Brian Thomas Jr. scored 0.0. A fourth straight loss, 2-11.</p>
+  <p class="pog"><img src="../assets/players/3052587.png" alt="" loading="lazy"><span>Top performer <b>Baker Mayfield</b> 19.4</span></p>
+</article></div>
+  </section>
+
+  <section id="positions">
+    <h2>Scoring by position</h2>
+    <p class="lede">michael&#x27;s running backs put up 61.1, the biggest position group of the week. Adams and Jefferson&#x27;s receivers had 58.2.</p>
+    <div class="legend"><span class="lk"><i class="sw qb"></i>Quarterback</span><span class="lk"><i class="sw rb"></i>Running back</span><span class="lk"><i class="sw wr"></i>Receiver</span><span class="lk"><i class="sw te"></i>Tight end</span><span class="lk"><i class="sw k"></i>Kicker</span><span class="lk"><i class="sw dst"></i>Defense</span></div>
+    <div class="pchart"><div class="prow" tabindex="0" data-tip="{&quot;t&quot;: &quot;Adams and Jefferson&quot;, &quot;rows&quot;: [[&quot;Quarterback&quot;, &quot;10.2&quot;, &quot;qb&quot;], [&quot;Running back&quot;, &quot;34.6&quot;, &quot;rb&quot;], [&quot;Receiver&quot;, &quot;58.2&quot;, &quot;wr&quot;], [&quot;Tight end&quot;, &quot;14.8&quot;, &quot;te&quot;], [&quot;Kicker&quot;, &quot;3.0&quot;, &quot;k&quot;], [&quot;Defense&quot;, &quot;3.0&quot;, &quot;dst&quot;]], &quot;total&quot;: &quot;123.8&quot;}"><span class="pn">Lyudmil</span><span class="pt"><span class="ps" style="width:calc((100% - 56px) * 1.0000)"><span class="seg qb" style="width:8.27%"></span><span class="seg rb" style="width:27.94%"></span><span class="seg wr" style="width:47.00%"></span><span class="seg te" style="width:11.95%"></span><span class="seg k" style="width:2.42%"></span><span class="seg dst" style="width:2.42%"></span></span><span class="pv">123.8</span></span></div><div class="prow" tabindex="0" data-tip="{&quot;t&quot;: &quot;michael&#x27;s Monstrous Team&quot;, &quot;rows&quot;: [[&quot;Quarterback&quot;, &quot;21.7&quot;, &quot;qb&quot;], [&quot;Running back&quot;, &quot;61.1&quot;, &quot;rb&quot;], [&quot;Receiver&quot;, &quot;11.1&quot;, &quot;wr&quot;], [&quot;Tight end&quot;, &quot;11.1&quot;, &quot;te&quot;], [&quot;Kicker&quot;, &quot;4.0&quot;, &quot;k&quot;], [&quot;Defense&quot;, &quot;10.0&quot;, &quot;dst&quot;]], &quot;total&quot;: &quot;119.0&quot;}"><span class="pn">michael</span><span class="pt"><span class="ps" style="width:calc((100% - 56px) * 0.9608)"><span class="seg qb" style="width:18.22%"></span><span class="seg rb" style="width:51.35%"></span><span class="seg wr" style="width:9.33%"></span><span class="seg te" style="width:9.33%"></span><span class="seg k" style="width:3.36%"></span><span class="seg dst" style="width:8.40%"></span></span><span class="pv">119.0</span></span></div><div class="prow" tabindex="0" data-tip="{&quot;t&quot;: &quot;CeeDeez Nutz&quot;, &quot;rows&quot;: [[&quot;Quarterback&quot;, &quot;9.8&quot;, &quot;qb&quot;], [&quot;Running back&quot;, &quot;22.2&quot;, &quot;rb&quot;], [&quot;Receiver&quot;, &quot;57.2&quot;, &quot;wr&quot;], [&quot;Tight end&quot;, &quot;14.1&quot;, &quot;te&quot;], [&quot;Kicker&quot;, &quot;3.0&quot;, &quot;k&quot;], [&quot;Defense&quot;, &quot;6.0&quot;, &quot;dst&quot;]], &quot;total&quot;: &quot;112.3&quot;}"><span class="pn">skyler</span><span class="pt"><span class="ps" style="width:calc((100% - 56px) * 0.9068)"><span class="seg qb" style="width:8.73%"></span><span class="seg rb" style="width:19.77%"></span><span class="seg wr" style="width:50.93%"></span><span class="seg te" style="width:12.56%"></span><span class="seg k" style="width:2.67%"></span><span class="seg dst" style="width:5.34%"></span></span><span class="pv">112.3</span></span></div><div class="prow" tabindex="0" data-tip="{&quot;t&quot;: &quot;Drake Maye Sucks Ass&quot;, &quot;rows&quot;: [[&quot;Quarterback&quot;, &quot;21.9&quot;, &quot;qb&quot;], [&quot;Running back&quot;, &quot;13.1&quot;, &quot;rb&quot;], [&quot;Receiver&quot;, &quot;52.3&quot;, &quot;wr&quot;], [&quot;Tight end&quot;, &quot;5.3&quot;, &quot;te&quot;], [&quot;Kicker&quot;, &quot;7.0&quot;, &quot;k&quot;], [&quot;Defense&quot;, &quot;11.0&quot;, &quot;dst&quot;]], &quot;total&quot;: &quot;110.6&quot;}"><span class="pn">Jackson</span><span class="pt"><span class="ps" style="width:calc((100% - 56px) * 0.8928)"><span class="seg qb" style="width:19.77%"></span><span class="seg rb" style="width:11.85%"></span><span class="seg wr" style="width:47.30%"></span><span class="seg te" style="width:4.79%"></span><span class="seg k" style="width:6.33%"></span><span class="seg dst" style="width:9.95%"></span></span><span class="pv">110.6</span></span></div><div class="prow" tabindex="0" data-tip="{&quot;t&quot;: &quot;Team evil &quot;, &quot;rows&quot;: [[&quot;Quarterback&quot;, &quot;10.2&quot;, &quot;qb&quot;], [&quot;Running back&quot;, &quot;40.9&quot;, &quot;rb&quot;], [&quot;Receiver&quot;, &quot;35.7&quot;, &quot;wr&quot;], [&quot;Tight end&quot;, &quot;4.0&quot;, &quot;te&quot;], [&quot;Kicker&quot;, &quot;8.0&quot;, &quot;k&quot;], [&quot;Defense&quot;, &quot;8.0&quot;, &quot;dst&quot;]], &quot;total&quot;: &quot;106.8&quot;}"><span class="pn">kelly</span><span class="pt"><span class="ps" style="width:calc((100% - 56px) * 0.8627)"><span class="seg qb" style="width:9.58%"></span><span class="seg rb" style="width:38.28%"></span><span class="seg wr" style="width:33.41%"></span><span class="seg te" style="width:3.74%"></span><span class="seg k" style="width:7.49%"></span><span class="seg dst" style="width:7.49%"></span></span><span class="pv">106.8</span></span></div><div class="prow" tabindex="0" data-tip="{&quot;t&quot;: &quot;Team Galakrond&quot;, &quot;rows&quot;: [[&quot;Quarterback&quot;, &quot;19.4&quot;, &quot;qb&quot;], [&quot;Running back&quot;, &quot;29.4&quot;, &quot;rb&quot;], [&quot;Receiver&quot;, &quot;20.1&quot;, &quot;wr&quot;], [&quot;Tight end&quot;, &quot;10.8&quot;, &quot;te&quot;], [&quot;Kicker&quot;, &quot;13.0&quot;, &quot;k&quot;], [&quot;Defense&quot;, &quot;10.0&quot;, &quot;dst&quot;]], &quot;total&quot;: &quot;102.7&quot;}"><span class="pn">Neil</span><span class="pt"><span class="ps" style="width:calc((100% - 56px) * 0.8290)"><span class="seg qb" style="width:18.86%"></span><span class="seg rb" style="width:28.64%"></span><span class="seg wr" style="width:19.58%"></span><span class="seg te" style="width:10.52%"></span><span class="seg k" style="width:12.66%"></span><span class="seg dst" style="width:9.74%"></span></span><span class="pv">102.7</span></span></div><div class="prow" tabindex="0" data-tip="{&quot;t&quot;: &quot;Cortisol Spyke Weeks&quot;, &quot;rows&quot;: [[&quot;Quarterback&quot;, &quot;15.3&quot;, &quot;qb&quot;], [&quot;Running back&quot;, &quot;11.7&quot;, &quot;rb&quot;], [&quot;Receiver&quot;, &quot;43.0&quot;, &quot;wr&quot;], [&quot;Tight end&quot;, &quot;18.7&quot;, &quot;te&quot;], [&quot;Kicker&quot;, &quot;7.0&quot;, &quot;k&quot;], [&quot;Defense&quot;, &quot;5.0&quot;, &quot;dst&quot;]], &quot;total&quot;: &quot;100.7&quot;}"><span class="pn">Mason</span><span class="pt"><span class="ps" style="width:calc((100% - 56px) * 0.8133)"><span class="seg qb" style="width:15.21%"></span><span class="seg rb" style="width:11.62%"></span><span class="seg wr" style="width:42.69%"></span><span class="seg te" style="width:18.57%"></span><span class="seg k" style="width:6.95%"></span><span class="seg dst" style="width:4.96%"></span></span><span class="pv">100.7</span></span></div><div class="prow" tabindex="0" data-tip="{&quot;t&quot;: &quot;roadrunners&quot;, &quot;rows&quot;: [[&quot;Quarterback&quot;, &quot;10.6&quot;, &quot;qb&quot;], [&quot;Running back&quot;, &quot;27.3&quot;, &quot;rb&quot;], [&quot;Receiver&quot;, &quot;34.8&quot;, &quot;wr&quot;], [&quot;Tight end&quot;, &quot;3.2&quot;, &quot;te&quot;], [&quot;Kicker&quot;, &quot;9.0&quot;, &quot;k&quot;], [&quot;Defense&quot;, &quot;10.0&quot;, &quot;dst&quot;]], &quot;total&quot;: &quot;94.9&quot;}"><span class="pn">Ricky</span><span class="pt"><span class="ps" style="width:calc((100% - 56px) * 0.7660)"><span class="seg qb" style="width:11.13%"></span><span class="seg rb" style="width:28.78%"></span><span class="seg wr" style="width:36.69%"></span><span class="seg te" style="width:3.37%"></span><span class="seg k" style="width:9.49%"></span><span class="seg dst" style="width:10.54%"></span></span><span class="pv">94.9</span></span></div><div class="prow" tabindex="0" data-tip="{&quot;t&quot;: &quot;Purdy Seconds to Mars&quot;, &quot;rows&quot;: [[&quot;Quarterback&quot;, &quot;29.3&quot;, &quot;qb&quot;], [&quot;Running back&quot;, &quot;25.9&quot;, &quot;rb&quot;], [&quot;Receiver&quot;, &quot;11.2&quot;, &quot;wr&quot;], [&quot;Tight end&quot;, &quot;13.4&quot;, &quot;te&quot;], [&quot;Kicker&quot;, &quot;10.0&quot;, &quot;k&quot;], [&quot;Defense&quot;, &quot;4.0&quot;, &quot;dst&quot;]], &quot;total&quot;: &quot;93.8&quot;}"><span class="pn">Ben T.</span><span class="pt"><span class="ps" style="width:calc((100% - 56px) * 0.7576)"><span class="seg qb" style="width:31.25%"></span><span class="seg rb" style="width:27.61%"></span><span class="seg wr" style="width:11.94%"></span><span class="seg te" style="width:14.28%"></span><span class="seg k" style="width:10.66%"></span><span class="seg dst" style="width:4.26%"></span></span><span class="pv">93.8</span></span></div><div class="prow" tabindex="0" data-tip="{&quot;t&quot;: &quot;Bingo Night&quot;, &quot;rows&quot;: [[&quot;Quarterback&quot;, &quot;6.3&quot;, &quot;qb&quot;], [&quot;Running back&quot;, &quot;47.2&quot;, &quot;rb&quot;], [&quot;Receiver&quot;, &quot;20.6&quot;, &quot;wr&quot;], [&quot;Tight end&quot;, &quot;6.4&quot;, &quot;te&quot;], [&quot;Kicker&quot;, &quot;7.0&quot;, &quot;k&quot;], [&quot;Defense&quot;, &quot;0.0&quot;, &quot;dst&quot;]], &quot;total&quot;: &quot;87.5&quot;}"><span class="pn">Thomas</span><span class="pt"><span class="ps" style="width:calc((100% - 56px) * 0.7064)"><span class="seg qb" style="width:7.18%"></span><span class="seg rb" style="width:53.96%"></span><span class="seg wr" style="width:23.55%"></span><span class="seg te" style="width:7.32%"></span><span class="seg k" style="width:8.00%"></span></span><span class="pv">87.5</span></span></div><div class="prow" tabindex="0" data-tip="{&quot;t&quot;: &quot;Dake Bates&quot;, &quot;rows&quot;: [[&quot;Quarterback&quot;, &quot;23.8&quot;, &quot;qb&quot;], [&quot;Running back&quot;, &quot;21.0&quot;, &quot;rb&quot;], [&quot;Receiver&quot;, &quot;19.8&quot;, &quot;wr&quot;], [&quot;Tight end&quot;, &quot;3.7&quot;, &quot;te&quot;], [&quot;Kicker&quot;, &quot;4.0&quot;, &quot;k&quot;], [&quot;Defense&quot;, &quot;8.0&quot;, &quot;dst&quot;]], &quot;total&quot;: &quot;80.3&quot;}"><span class="pn">Jake</span><span class="pt"><span class="ps" style="width:calc((100% - 56px) * 0.6481)"><span class="seg qb" style="width:29.60%"></span><span class="seg rb" style="width:26.16%"></span><span class="seg wr" style="width:24.67%"></span><span class="seg te" style="width:4.61%"></span><span class="seg k" style="width:4.98%"></span><span class="seg dst" style="width:9.97%"></span></span><span class="pv">80.3</span></span></div><div class="prow" tabindex="0" data-tip="{&quot;t&quot;: &quot;Ben&#x27;s Brilliant Team&quot;, &quot;rows&quot;: [[&quot;Quarterback&quot;, &quot;0.4&quot;, &quot;qb&quot;], [&quot;Running back&quot;, &quot;33.0&quot;, &quot;rb&quot;], [&quot;Receiver&quot;, &quot;15.1&quot;, &quot;wr&quot;], [&quot;Tight end&quot;, &quot;12.8&quot;, &quot;te&quot;], [&quot;Kicker&quot;, &quot;10.0&quot;, &quot;k&quot;], [&quot;Defense&quot;, &quot;8.0&quot;, &quot;dst&quot;]], &quot;total&quot;: &quot;79.3&quot;}"><span class="pn">Ben E.</span><span class="pt"><span class="ps" style="width:calc((100% - 56px) * 0.6403)"><span class="seg qb" style="width:0.50%"></span><span class="seg rb" style="width:41.61%"></span><span class="seg wr" style="width:19.04%"></span><span class="seg te" style="width:16.14%"></span><span class="seg k" style="width:12.61%"></span><span class="seg dst" style="width:10.09%"></span></span><span class="pv">79.3</span></span></div></div>
+    <details class="tview"><summary>Show as a table</summary>
+      <div class="twrap"><table><thead><tr><th>Team</th><th>QB</th><th>RB</th><th>WR</th><th>TE</th><th>K</th><th>D/ST</th><th>Total</th></tr></thead><tbody><tr><th>Adams and Jefferson</th><td>10.2</td><td>34.6</td><td>58.2</td><td>14.8</td><td>3.0</td><td>3.0</td><td class="tot">123.8</td></tr><tr><th>michael&#x27;s Monstrous Team</th><td>21.7</td><td>61.1</td><td>11.1</td><td>11.1</td><td>4.0</td><td>10.0</td><td class="tot">119.0</td></tr><tr><th>CeeDeez Nutz</th><td>9.8</td><td>22.2</td><td>57.2</td><td>14.1</td><td>3.0</td><td>6.0</td><td class="tot">112.3</td></tr><tr><th>Drake Maye Sucks Ass</th><td>21.9</td><td>13.1</td><td>52.3</td><td>5.3</td><td>7.0</td><td>11.0</td><td class="tot">110.6</td></tr><tr><th>Team evil </th><td>10.2</td><td>40.9</td><td>35.7</td><td>4.0</td><td>8.0</td><td>8.0</td><td class="tot">106.8</td></tr><tr><th>Team Galakrond</th><td>19.4</td><td>29.4</td><td>20.1</td><td>10.8</td><td>13.0</td><td>10.0</td><td class="tot">102.7</td></tr><tr><th>Cortisol Spyke Weeks</th><td>15.3</td><td>11.7</td><td>43.0</td><td>18.7</td><td>7.0</td><td>5.0</td><td class="tot">100.7</td></tr><tr><th>roadrunners</th><td>10.6</td><td>27.3</td><td>34.8</td><td>3.2</td><td>9.0</td><td>10.0</td><td class="tot">94.9</td></tr><tr><th>Purdy Seconds to Mars</th><td>29.3</td><td>25.9</td><td>11.2</td><td>13.4</td><td>10.0</td><td>4.0</td><td class="tot">93.8</td></tr><tr><th>Bingo Night</th><td>6.3</td><td>47.2</td><td>20.6</td><td>6.4</td><td>7.0</td><td>0.0</td><td class="tot">87.5</td></tr><tr><th>Dake Bates</th><td>23.8</td><td>21.0</td><td>19.8</td><td>3.7</td><td>4.0</td><td>8.0</td><td class="tot">80.3</td></tr><tr><th>Ben&#x27;s Brilliant Team</th><td>0.4</td><td>33.0</td><td>15.1</td><td>12.8</td><td>10.0</td><td>8.0</td><td class="tot">79.3</td></tr></tbody></table></div>
+    </details>
+  </section>
+
+  <section id="trend">
+    <h2>Rank by week</h2>
+    <p class="lede">Thirteen weeks on the board. CeeDeez Nutz is No. 1 for the first time. Drake Maye Sucks Ass climbs three. Dake Bates drops four, the biggest drop.</p>
+    <figure class="bumpwrap"><svg class="bump" viewBox="0 0 560 380" role="img" aria-label="Power ranking by week for every team"><line class="grid" x1="34.0" y1="22" x2="34.0" y2="370"/><text class="wkl" x="34.0" y="16" text-anchor="middle">Week 1</text><line class="grid" x1="65.3" y1="22" x2="65.3" y2="370"/><text class="wkl" x="65.3" y="16" text-anchor="middle">Week 2</text><line class="grid" x1="96.7" y1="22" x2="96.7" y2="370"/><text class="wkl" x="96.7" y="16" text-anchor="middle">Week 3</text><line class="grid" x1="128.0" y1="22" x2="128.0" y2="370"/><text class="wkl" x="128.0" y="16" text-anchor="middle">Week 4</text><line class="grid" x1="159.3" y1="22" x2="159.3" y2="370"/><text class="wkl" x="159.3" y="16" text-anchor="middle">Week 5</text><line class="grid" x1="190.7" y1="22" x2="190.7" y2="370"/><text class="wkl" x="190.7" y="16" text-anchor="middle">Week 6</text><line class="grid" x1="222.0" y1="22" x2="222.0" y2="370"/><text class="wkl" x="222.0" y="16" text-anchor="middle">Week 7</text><line class="grid" x1="253.3" y1="22" x2="253.3" y2="370"/><text class="wkl" x="253.3" y="16" text-anchor="middle">Week 8</text><line class="grid" x1="284.7" y1="22" x2="284.7" y2="370"/><text class="wkl" x="284.7" y="16" text-anchor="middle">Week 9</text><line class="grid" x1="316.0" y1="22" x2="316.0" y2="370"/><text class="wkl" x="316.0" y="16" text-anchor="middle">Week 10</text><line class="grid" x1="347.3" y1="22" x2="347.3" y2="370"/><text class="wkl" x="347.3" y="16" text-anchor="middle">Week 11</text><line class="grid" x1="378.7" y1="22" x2="378.7" y2="370"/><text class="wkl" x="378.7" y="16" text-anchor="middle">Week 12</text><line class="grid" x1="410.0" y1="22" x2="410.0" y2="370"/><text class="wkl" x="410.0" y="16" text-anchor="middle">Week 13</text><g class="ln" data-team="1" tabindex="0" data-tip="{&quot;t&quot;: &quot;Team Galakrond&quot;, &quot;rows&quot;: [[&quot;Week 1&quot;, &quot;#7&quot;], [&quot;Week 2&quot;, &quot;#9&quot;], [&quot;Week 3&quot;, &quot;#11&quot;], [&quot;Week 4&quot;, &quot;#11&quot;], [&quot;Week 5&quot;, &quot;#12&quot;], [&quot;Week 6&quot;, &quot;#8&quot;], [&quot;Week 7&quot;, &quot;#9&quot;], [&quot;Week 8&quot;, &quot;#10&quot;], [&quot;Week 9&quot;, &quot;#8&quot;], [&quot;Week 10&quot;, &quot;#10&quot;], [&quot;Week 11&quot;, &quot;#12&quot;], [&quot;Week 12&quot;, &quot;#12&quot;], [&quot;Week 13&quot;, &quot;#12&quot;]]}"><path class="hit" d="M34.0,212.2 L65.3,272.9 L96.7,333.6 L128.0,333.6 L159.3,364.0 L190.7,242.5 L222.0,272.9 L253.3,303.3 L284.7,242.5 L316.0,303.3 L347.3,364.0 L378.7,364.0 L410.0,364.0"/><path class="stroke" d="M34.0,212.2 L65.3,272.9 L96.7,333.6 L128.0,333.6 L159.3,364.0 L190.7,242.5 L222.0,272.9 L253.3,303.3 L284.7,242.5 L316.0,303.3 L347.3,364.0 L378.7,364.0 L410.0,364.0"/><circle cx="34.0" cy="212.2" r="4"/><circle cx="65.3" cy="272.9" r="4"/><circle cx="96.7" cy="333.6" r="4"/><circle cx="128.0" cy="333.6" r="4"/><circle cx="159.3" cy="364.0" r="4"/><circle cx="190.7" cy="242.5" r="4"/><circle cx="222.0" cy="272.9" r="4"/><circle cx="253.3" cy="303.3" r="4"/><circle cx="284.7" cy="242.5" r="4"/><circle cx="316.0" cy="303.3" r="4"/><circle cx="347.3" cy="364.0" r="4"/><circle cx="378.7" cy="364.0" r="4"/><circle cx="410.0" cy="364.0" r="4"/><text x="422.0" y="368.5">12. Neil</text></g><g class="ln" data-team="7" tabindex="0" data-tip="{&quot;t&quot;: &quot;Purdy Seconds to Mars&quot;, &quot;rows&quot;: [[&quot;Week 1&quot;, &quot;#8&quot;], [&quot;Week 2&quot;, &quot;#6&quot;], [&quot;Week 3&quot;, &quot;#4&quot;], [&quot;Week 4&quot;, &quot;#5&quot;], [&quot;Week 5&quot;, &quot;#9&quot;], [&quot;Week 6&quot;, &quot;#11&quot;], [&quot;Week 7&quot;, &quot;#12&quot;], [&quot;Week 8&quot;, &quot;#12&quot;], [&quot;Week 9&quot;, &quot;#12&quot;], [&quot;Week 10&quot;, &quot;#9&quot;], [&quot;Week 11&quot;, &quot;#11&quot;], [&quot;Week 12&quot;, &quot;#11&quot;], [&quot;Week 13&quot;, &quot;#11&quot;]]}"><path class="hit" d="M34.0,242.5 L65.3,181.8 L96.7,121.1 L128.0,151.5 L159.3,272.9 L190.7,333.6 L222.0,364.0 L253.3,364.0 L284.7,364.0 L316.0,272.9 L347.3,333.6 L378.7,333.6 L410.0,333.6"/><path class="stroke" d="M34.0,242.5 L65.3,181.8 L96.7,121.1 L128.0,151.5 L159.3,272.9 L190.7,333.6 L222.0,364.0 L253.3,364.0 L284.7,364.0 L316.0,272.9 L347.3,333.6 L378.7,333.6 L410.0,333.6"/><circle cx="34.0" cy="242.5" r="4"/><circle cx="65.3" cy="181.8" r="4"/><circle cx="96.7" cy="121.1" r="4"/><circle cx="128.0" cy="151.5" r="4"/><circle cx="159.3" cy="272.9" r="4"/><circle cx="190.7" cy="333.6" r="4"/><circle cx="222.0" cy="364.0" r="4"/><circle cx="253.3" cy="364.0" r="4"/><circle cx="284.7" cy="364.0" r="4"/><circle cx="316.0" cy="272.9" r="4"/><circle cx="347.3" cy="333.6" r="4"/><circle cx="378.7" cy="333.6" r="4"/><circle cx="410.0" cy="333.6" r="4"/><text x="422.0" y="338.1">11. Ben T.</text></g><g class="ln" data-team="10" tabindex="0" data-tip="{&quot;t&quot;: &quot;roadrunners&quot;, &quot;rows&quot;: [[&quot;Week 1&quot;, &quot;#9&quot;], [&quot;Week 2&quot;, &quot;#12&quot;], [&quot;Week 3&quot;, &quot;#12&quot;], [&quot;Week 4&quot;, &quot;#10&quot;], [&quot;Week 5&quot;, &quot;#10&quot;], [&quot;Week 6&quot;, &quot;#7&quot;], [&quot;Week 7&quot;, &quot;#10&quot;], [&quot;Week 8&quot;, &quot;#9&quot;], [&quot;Week 9&quot;, &quot;#5&quot;], [&quot;Week 10&quot;, &quot;#6&quot;], [&quot;Week 11&quot;, &quot;#4&quot;], [&quot;Week 12&quot;, &quot;#9&quot;], [&quot;Week 13&quot;, &quot;#10&quot;]]}"><path class="hit" d="M34.0,272.9 L65.3,364.0 L96.7,364.0 L128.0,303.3 L159.3,303.3 L190.7,212.2 L222.0,303.3 L253.3,272.9 L284.7,151.5 L316.0,181.8 L347.3,121.1 L378.7,272.9 L410.0,303.3"/><path class="stroke" d="M34.0,272.9 L65.3,364.0 L96.7,364.0 L128.0,303.3 L159.3,303.3 L190.7,212.2 L222.0,303.3 L253.3,272.9 L284.7,151.5 L316.0,181.8 L347.3,121.1 L378.7,272.9 L410.0,303.3"/><circle cx="34.0" cy="272.9" r="4"/><circle cx="65.3" cy="364.0" r="4"/><circle cx="96.7" cy="364.0" r="4"/><circle cx="128.0" cy="303.3" r="4"/><circle cx="159.3" cy="303.3" r="4"/><circle cx="190.7" cy="212.2" r="4"/><circle cx="222.0" cy="303.3" r="4"/><circle cx="253.3" cy="272.9" r="4"/><circle cx="284.7" cy="151.5" r="4"/><circle cx="316.0" cy="181.8" r="4"/><circle cx="347.3" cy="121.1" r="4"/><circle cx="378.7" cy="272.9" r="4"/><circle cx="410.0" cy="303.3" r="4"/><text x="422.0" y="307.8">10. Ricky</text></g><g class="ln" data-team="8" tabindex="0" data-tip="{&quot;t&quot;: &quot;Dake Bates&quot;, &quot;rows&quot;: [[&quot;Week 1&quot;, &quot;#1&quot;], [&quot;Week 2&quot;, &quot;#5&quot;], [&quot;Week 3&quot;, &quot;#6&quot;], [&quot;Week 4&quot;, &quot;#4&quot;], [&quot;Week 5&quot;, &quot;#3&quot;], [&quot;Week 6&quot;, &quot;#6&quot;], [&quot;Week 7&quot;, &quot;#4&quot;], [&quot;Week 8&quot;, &quot;#1&quot;], [&quot;Week 9&quot;, &quot;#6&quot;], [&quot;Week 10&quot;, &quot;#8&quot;], [&quot;Week 11&quot;, &quot;#10&quot;], [&quot;Week 12&quot;, &quot;#5&quot;], [&quot;Week 13&quot;, &quot;#9&quot;]]}"><path class="hit" d="M34.0,30.0 L65.3,151.5 L96.7,181.8 L128.0,121.1 L159.3,90.7 L190.7,181.8 L222.0,121.1 L253.3,30.0 L284.7,181.8 L316.0,242.5 L347.3,303.3 L378.7,151.5 L410.0,272.9"/><path class="stroke" d="M34.0,30.0 L65.3,151.5 L96.7,181.8 L128.0,121.1 L159.3,90.7 L190.7,181.8 L222.0,121.1 L253.3,30.0 L284.7,181.8 L316.0,242.5 L347.3,303.3 L378.7,151.5 L410.0,272.9"/><circle cx="34.0" cy="30.0" r="4"/><circle cx="65.3" cy="151.5" r="4"/><circle cx="96.7" cy="181.8" r="4"/><circle cx="128.0" cy="121.1" r="4"/><circle cx="159.3" cy="90.7" r="4"/><circle cx="190.7" cy="181.8" r="4"/><circle cx="222.0" cy="121.1" r="4"/><circle cx="253.3" cy="30.0" r="4"/><circle cx="284.7" cy="181.8" r="4"/><circle cx="316.0" cy="242.5" r="4"/><circle cx="347.3" cy="303.3" r="4"/><circle cx="378.7" cy="151.5" r="4"/><circle cx="410.0" cy="272.9" r="4"/><text x="422.0" y="277.4">9. Jake</text></g><g class="ln" data-team="12" tabindex="0" data-tip="{&quot;t&quot;: &quot;Team evil &quot;, &quot;rows&quot;: [[&quot;Week 1&quot;, &quot;#10&quot;], [&quot;Week 2&quot;, &quot;#11&quot;], [&quot;Week 3&quot;, &quot;#8&quot;], [&quot;Week 4&quot;, &quot;#9&quot;], [&quot;Week 5&quot;, &quot;#7&quot;], [&quot;Week 6&quot;, &quot;#9&quot;], [&quot;Week 7&quot;, &quot;#7&quot;], [&quot;Week 8&quot;, &quot;#4&quot;], [&quot;Week 9&quot;, &quot;#2&quot;], [&quot;Week 10&quot;, &quot;#2&quot;], [&quot;Week 11&quot;, &quot;#6&quot;], [&quot;Week 12&quot;, &quot;#8&quot;], [&quot;Week 13&quot;, &quot;#8&quot;]]}"><path class="hit" d="M34.0,303.3 L65.3,333.6 L96.7,242.5 L128.0,272.9 L159.3,212.2 L190.7,272.9 L222.0,212.2 L253.3,121.1 L284.7,60.4 L316.0,60.4 L347.3,181.8 L378.7,242.5 L410.0,242.5"/><path class="stroke" d="M34.0,303.3 L65.3,333.6 L96.7,242.5 L128.0,272.9 L159.3,212.2 L190.7,272.9 L222.0,212.2 L253.3,121.1 L284.7,60.4 L316.0,60.4 L347.3,181.8 L378.7,242.5 L410.0,242.5"/><circle cx="34.0" cy="303.3" r="4"/><circle cx="65.3" cy="333.6" r="4"/><circle cx="96.7" cy="242.5" r="4"/><circle cx="128.0" cy="272.9" r="4"/><circle cx="159.3" cy="212.2" r="4"/><circle cx="190.7" cy="272.9" r="4"/><circle cx="222.0" cy="212.2" r="4"/><circle cx="253.3" cy="121.1" r="4"/><circle cx="284.7" cy="60.4" r="4"/><circle cx="316.0" cy="60.4" r="4"/><circle cx="347.3" cy="181.8" r="4"/><circle cx="378.7" cy="242.5" r="4"/><circle cx="410.0" cy="242.5" r="4"/><text x="422.0" y="247.0">8. kelly</text></g><g class="ln" data-team="11" tabindex="0" data-tip="{&quot;t&quot;: &quot;Drake Maye Sucks Ass&quot;, &quot;rows&quot;: [[&quot;Week 1&quot;, &quot;#5&quot;], [&quot;Week 2&quot;, &quot;#8&quot;], [&quot;Week 3&quot;, &quot;#10&quot;], [&quot;Week 4&quot;, &quot;#8&quot;], [&quot;Week 5&quot;, &quot;#6&quot;], [&quot;Week 6&quot;, &quot;#4&quot;], [&quot;Week 7&quot;, &quot;#3&quot;], [&quot;Week 8&quot;, &quot;#8&quot;], [&quot;Week 9&quot;, &quot;#10&quot;], [&quot;Week 10&quot;, &quot;#12&quot;], [&quot;Week 11&quot;, &quot;#8&quot;], [&quot;Week 12&quot;, &quot;#10&quot;], [&quot;Week 13&quot;, &quot;#7&quot;]]}"><path class="hit" d="M34.0,151.5 L65.3,242.5 L96.7,303.3 L128.0,242.5 L159.3,181.8 L190.7,121.1 L222.0,90.7 L253.3,242.5 L284.7,303.3 L316.0,364.0 L347.3,242.5 L378.7,303.3 L410.0,212.2"/><path class="stroke" d="M34.0,151.5 L65.3,242.5 L96.7,303.3 L128.0,242.5 L159.3,181.8 L190.7,121.1 L222.0,90.7 L253.3,242.5 L284.7,303.3 L316.0,364.0 L347.3,242.5 L378.7,303.3 L410.0,212.2"/><circle cx="34.0" cy="151.5" r="4"/><circle cx="65.3" cy="242.5" r="4"/><circle cx="96.7" cy="303.3" r="4"/><circle cx="128.0" cy="242.5" r="4"/><circle cx="159.3" cy="181.8" r="4"/><circle cx="190.7" cy="121.1" r="4"/><circle cx="222.0" cy="90.7" r="4"/><circle cx="253.3" cy="242.5" r="4"/><circle cx="284.7" cy="303.3" r="4"/><circle cx="316.0" cy="364.0" r="4"/><circle cx="347.3" cy="242.5" r="4"/><circle cx="378.7" cy="303.3" r="4"/><circle cx="410.0" cy="212.2" r="4"/><text x="422.0" y="216.7">7. Jackson</text></g><g class="ln" data-team="4" tabindex="0" data-tip="{&quot;t&quot;: &quot;Cortisol Spyke Weeks&quot;, &quot;rows&quot;: [[&quot;Week 1&quot;, &quot;#12&quot;], [&quot;Week 2&quot;, &quot;#10&quot;], [&quot;Week 3&quot;, &quot;#5&quot;], [&quot;Week 4&quot;, &quot;#7&quot;], [&quot;Week 5&quot;, &quot;#4&quot;], [&quot;Week 6&quot;, &quot;#2&quot;], [&quot;Week 7&quot;, &quot;#5&quot;], [&quot;Week 8&quot;, &quot;#3&quot;], [&quot;Week 9&quot;, &quot;#7&quot;], [&quot;Week 10&quot;, &quot;#4&quot;], [&quot;Week 11&quot;, &quot;#7&quot;], [&quot;Week 12&quot;, &quot;#7&quot;], [&quot;Week 13&quot;, &quot;#6&quot;]]}"><path class="hit" d="M34.0,364.0 L65.3,303.3 L96.7,151.5 L128.0,212.2 L159.3,121.1 L190.7,60.4 L222.0,151.5 L253.3,90.7 L284.7,212.2 L316.0,121.1 L347.3,212.2 L378.7,212.2 L410.0,181.8"/><path class="stroke" d="M34.0,364.0 L65.3,303.3 L96.7,151.5 L128.0,212.2 L159.3,121.1 L190.7,60.4 L222.0,151.5 L253.3,90.7 L284.7,212.2 L316.0,121.1 L347.3,212.2 L378.7,212.2 L410.0,181.8"/><circle cx="34.0" cy="364.0" r="4"/><circle cx="65.3" cy="303.3" r="4"/><circle cx="96.7" cy="151.5" r="4"/><circle cx="128.0" cy="212.2" r="4"/><circle cx="159.3" cy="121.1" r="4"/><circle cx="190.7" cy="60.4" r="4"/><circle cx="222.0" cy="151.5" r="4"/><circle cx="253.3" cy="90.7" r="4"/><circle cx="284.7" cy="212.2" r="4"/><circle cx="316.0" cy="121.1" r="4"/><circle cx="347.3" cy="212.2" r="4"/><circle cx="378.7" cy="212.2" r="4"/><circle cx="410.0" cy="181.8" r="4"/><text x="422.0" y="186.3">6. Mason</text></g><g class="ln" data-team="9" tabindex="0" data-tip="{&quot;t&quot;: &quot;michael&#x27;s Monstrous Team&quot;, &quot;rows&quot;: [[&quot;Week 1&quot;, &quot;#2&quot;], [&quot;Week 2&quot;, &quot;#1&quot;], [&quot;Week 3&quot;, &quot;#3&quot;], [&quot;Week 4&quot;, &quot;#2&quot;], [&quot;Week 5&quot;, &quot;#2&quot;], [&quot;Week 6&quot;, &quot;#3&quot;], [&quot;Week 7&quot;, &quot;#6&quot;], [&quot;Week 8&quot;, &quot;#5&quot;], [&quot;Week 9&quot;, &quot;#3&quot;], [&quot;Week 10&quot;, &quot;#5&quot;], [&quot;Week 11&quot;, &quot;#2&quot;], [&quot;Week 12&quot;, &quot;#2&quot;], [&quot;Week 13&quot;, &quot;#5&quot;]]}"><path class="hit" d="M34.0,60.4 L65.3,30.0 L96.7,90.7 L128.0,60.4 L159.3,60.4 L190.7,90.7 L222.0,181.8 L253.3,151.5 L284.7,90.7 L316.0,151.5 L347.3,60.4 L378.7,60.4 L410.0,151.5"/><path class="stroke" d="M34.0,60.4 L65.3,30.0 L96.7,90.7 L128.0,60.4 L159.3,60.4 L190.7,90.7 L222.0,181.8 L253.3,151.5 L284.7,90.7 L316.0,151.5 L347.3,60.4 L378.7,60.4 L410.0,151.5"/><circle cx="34.0" cy="60.4" r="4"/><circle cx="65.3" cy="30.0" r="4"/><circle cx="96.7" cy="90.7" r="4"/><circle cx="128.0" cy="60.4" r="4"/><circle cx="159.3" cy="60.4" r="4"/><circle cx="190.7" cy="90.7" r="4"/><circle cx="222.0" cy="181.8" r="4"/><circle cx="253.3" cy="151.5" r="4"/><circle cx="284.7" cy="90.7" r="4"/><circle cx="316.0" cy="151.5" r="4"/><circle cx="347.3" cy="60.4" r="4"/><circle cx="378.7" cy="60.4" r="4"/><circle cx="410.0" cy="151.5" r="4"/><text x="422.0" y="156.0">5. michael</text></g><g class="ln" data-team="6" tabindex="0" data-tip="{&quot;t&quot;: &quot;Bingo Night&quot;, &quot;rows&quot;: [[&quot;Week 1&quot;, &quot;#6&quot;], [&quot;Week 2&quot;, &quot;#4&quot;], [&quot;Week 3&quot;, &quot;#7&quot;], [&quot;Week 4&quot;, &quot;#12&quot;], [&quot;Week 5&quot;, &quot;#11&quot;], [&quot;Week 6&quot;, &quot;#12&quot;], [&quot;Week 7&quot;, &quot;#8&quot;], [&quot;Week 8&quot;, &quot;#7&quot;], [&quot;Week 9&quot;, &quot;#9&quot;], [&quot;Week 10&quot;, &quot;#11&quot;], [&quot;Week 11&quot;, &quot;#9&quot;], [&quot;Week 12&quot;, &quot;#6&quot;], [&quot;Week 13&quot;, &quot;#4&quot;]]}"><path class="hit" d="M34.0,181.8 L65.3,121.1 L96.7,212.2 L128.0,364.0 L159.3,333.6 L190.7,364.0 L222.0,242.5 L253.3,212.2 L284.7,272.9 L316.0,333.6 L347.3,272.9 L378.7,181.8 L410.0,121.1"/><path class="stroke" d="M34.0,181.8 L65.3,121.1 L96.7,212.2 L128.0,364.0 L159.3,333.6 L190.7,364.0 L222.0,242.5 L253.3,212.2 L284.7,272.9 L316.0,333.6 L347.3,272.9 L378.7,181.8 L410.0,121.1"/><circle cx="34.0" cy="181.8" r="4"/><circle cx="65.3" cy="121.1" r="4"/><circle cx="96.7" cy="212.2" r="4"/><circle cx="128.0" cy="364.0" r="4"/><circle cx="159.3" cy="333.6" r="4"/><circle cx="190.7" cy="364.0" r="4"/><circle cx="222.0" cy="242.5" r="4"/><circle cx="253.3" cy="212.2" r="4"/><circle cx="284.7" cy="272.9" r="4"/><circle cx="316.0" cy="333.6" r="4"/><circle cx="347.3" cy="272.9" r="4"/><circle cx="378.7" cy="181.8" r="4"/><circle cx="410.0" cy="121.1" r="4"/><text x="422.0" y="125.6">4. Thomas</text></g><g class="ln" data-team="5" tabindex="0" data-tip="{&quot;t&quot;: &quot;Adams and Jefferson&quot;, &quot;rows&quot;: [[&quot;Week 1&quot;, &quot;#11&quot;], [&quot;Week 2&quot;, &quot;#7&quot;], [&quot;Week 3&quot;, &quot;#9&quot;], [&quot;Week 4&quot;, &quot;#6&quot;], [&quot;Week 5&quot;, &quot;#8&quot;], [&quot;Week 6&quot;, &quot;#10&quot;], [&quot;Week 7&quot;, &quot;#11&quot;], [&quot;Week 8&quot;, &quot;#11&quot;], [&quot;Week 9&quot;, &quot;#11&quot;], [&quot;Week 10&quot;, &quot;#7&quot;], [&quot;Week 11&quot;, &quot;#5&quot;], [&quot;Week 12&quot;, &quot;#4&quot;], [&quot;Week 13&quot;, &quot;#3&quot;]]}"><path class="hit" d="M34.0,333.6 L65.3,212.2 L96.7,272.9 L128.0,181.8 L159.3,242.5 L190.7,303.3 L222.0,333.6 L253.3,333.6 L284.7,333.6 L316.0,212.2 L347.3,151.5 L378.7,121.1 L410.0,90.7"/><path class="stroke" d="M34.0,333.6 L65.3,212.2 L96.7,272.9 L128.0,181.8 L159.3,242.5 L190.7,303.3 L222.0,333.6 L253.3,333.6 L284.7,333.6 L316.0,212.2 L347.3,151.5 L378.7,121.1 L410.0,90.7"/><circle cx="34.0" cy="333.6" r="4"/><circle cx="65.3" cy="212.2" r="4"/><circle cx="96.7" cy="272.9" r="4"/><circle cx="128.0" cy="181.8" r="4"/><circle cx="159.3" cy="242.5" r="4"/><circle cx="190.7" cy="303.3" r="4"/><circle cx="222.0" cy="333.6" r="4"/><circle cx="253.3" cy="333.6" r="4"/><circle cx="284.7" cy="333.6" r="4"/><circle cx="316.0" cy="212.2" r="4"/><circle cx="347.3" cy="151.5" r="4"/><circle cx="378.7" cy="121.1" r="4"/><circle cx="410.0" cy="90.7" r="4"/><text x="422.0" y="95.2">3. Lyudmil</text></g><g class="ln" data-team="2" tabindex="0" data-tip="{&quot;t&quot;: &quot;Ben&#x27;s Brilliant Team&quot;, &quot;rows&quot;: [[&quot;Week 1&quot;, &quot;#3&quot;], [&quot;Week 2&quot;, &quot;#3&quot;], [&quot;Week 3&quot;, &quot;#1&quot;], [&quot;Week 4&quot;, &quot;#1&quot;], [&quot;Week 5&quot;, &quot;#1&quot;], [&quot;Week 6&quot;, &quot;#1&quot;], [&quot;Week 7&quot;, &quot;#1&quot;], [&quot;Week 8&quot;, &quot;#2&quot;], [&quot;Week 9&quot;, &quot;#1&quot;], [&quot;Week 10&quot;, &quot;#1&quot;], [&quot;Week 11&quot;, &quot;#1&quot;], [&quot;Week 12&quot;, &quot;#1&quot;], [&quot;Week 13&quot;, &quot;#2&quot;]]}"><path class="hit" d="M34.0,90.7 L65.3,90.7 L96.7,30.0 L128.0,30.0 L159.3,30.0 L190.7,30.0 L222.0,30.0 L253.3,60.4 L284.7,30.0 L316.0,30.0 L347.3,30.0 L378.7,30.0 L410.0,60.4"/><path class="stroke" d="M34.0,90.7 L65.3,90.7 L96.7,30.0 L128.0,30.0 L159.3,30.0 L190.7,30.0 L222.0,30.0 L253.3,60.4 L284.7,30.0 L316.0,30.0 L347.3,30.0 L378.7,30.0 L410.0,60.4"/><circle cx="34.0" cy="90.7" r="4"/><circle cx="65.3" cy="90.7" r="4"/><circle cx="96.7" cy="30.0" r="4"/><circle cx="128.0" cy="30.0" r="4"/><circle cx="159.3" cy="30.0" r="4"/><circle cx="190.7" cy="30.0" r="4"/><circle cx="222.0" cy="30.0" r="4"/><circle cx="253.3" cy="60.4" r="4"/><circle cx="284.7" cy="30.0" r="4"/><circle cx="316.0" cy="30.0" r="4"/><circle cx="347.3" cy="30.0" r="4"/><circle cx="378.7" cy="30.0" r="4"/><circle cx="410.0" cy="60.4" r="4"/><text x="422.0" y="64.9">2. Ben E.</text></g><g class="ln lead" data-team="3" tabindex="0" data-tip="{&quot;t&quot;: &quot;CeeDeez Nutz&quot;, &quot;rows&quot;: [[&quot;Week 1&quot;, &quot;#4&quot;], [&quot;Week 2&quot;, &quot;#2&quot;], [&quot;Week 3&quot;, &quot;#2&quot;], [&quot;Week 4&quot;, &quot;#3&quot;], [&quot;Week 5&quot;, &quot;#5&quot;], [&quot;Week 6&quot;, &quot;#5&quot;], [&quot;Week 7&quot;, &quot;#2&quot;], [&quot;Week 8&quot;, &quot;#6&quot;], [&quot;Week 9&quot;, &quot;#4&quot;], [&quot;Week 10&quot;, &quot;#3&quot;], [&quot;Week 11&quot;, &quot;#3&quot;], [&quot;Week 12&quot;, &quot;#3&quot;], [&quot;Week 13&quot;, &quot;#1&quot;]]}"><path class="hit" d="M34.0,121.1 L65.3,60.4 L96.7,60.4 L128.0,90.7 L159.3,151.5 L190.7,151.5 L222.0,60.4 L253.3,181.8 L284.7,121.1 L316.0,90.7 L347.3,90.7 L378.7,90.7 L410.0,30.0"/><path class="stroke" d="M34.0,121.1 L65.3,60.4 L96.7,60.4 L128.0,90.7 L159.3,151.5 L190.7,151.5 L222.0,60.4 L253.3,181.8 L284.7,121.1 L316.0,90.7 L347.3,90.7 L378.7,90.7 L410.0,30.0"/><circle cx="34.0" cy="121.1" r="4"/><circle cx="65.3" cy="60.4" r="4"/><circle cx="96.7" cy="60.4" r="4"/><circle cx="128.0" cy="90.7" r="4"/><circle cx="159.3" cy="151.5" r="4"/><circle cx="190.7" cy="151.5" r="4"/><circle cx="222.0" cy="60.4" r="4"/><circle cx="253.3" cy="181.8" r="4"/><circle cx="284.7" cy="121.1" r="4"/><circle cx="316.0" cy="90.7" r="4"/><circle cx="347.3" cy="90.7" r="4"/><circle cx="378.7" cy="90.7" r="4"/><circle cx="410.0" cy="30.0" r="4"/><text x="422.0" y="34.5">1. skyler</text></g><text class="ax" x="20" y="34.0" text-anchor="end">1</text><text class="ax" x="20" y="368.0" text-anchor="end">12</text></svg>
+      <figcaption>Rank one at the top. Hover or tap a line to follow one team.</figcaption></figure>
+  </section>
+
+
+  <footer class="foot"><p>Data from ESPN, pulled Monday night once the last game is final.
+    <a href="../index.html">All weeks</a></p></footer>
+</main>
+<script>
+(function(){
+  var tip=document.createElement('div');tip.className='tip';tip.setAttribute('role','tooltip');tip.hidden=true;
+  document.body.appendChild(tip);
+  function show(el,x,y){
+    var d;try{d=JSON.parse(el.getAttribute('data-tip'))}catch(_){return}
+    while(tip.firstChild)tip.removeChild(tip.firstChild);
+    var h=document.createElement('p');h.className='tt';h.textContent=d.t;tip.appendChild(h);
+    d.rows.forEach(function(r){var p=document.createElement('p');var k=document.createElement('span');
+      k.textContent=r[0];if(r[2]){var i=document.createElement('i');i.className='key '+r[2];k.insertBefore(i,k.firstChild)}
+      var v=document.createElement('b');v.textContent=r[1];p.appendChild(v);p.appendChild(k);tip.appendChild(p)});
+    if(d.total!==undefined){var t=document.createElement('p');t.className='tsum';var b=document.createElement('b');
+      b.textContent=d.total;var s=document.createElement('span');s.textContent='Total';t.appendChild(b);t.appendChild(s);tip.appendChild(t)}
+    tip.hidden=false;place(x,y);
+  }
+  function place(x,y){var w=tip.offsetWidth,hh=tip.offsetHeight,vw=window.innerWidth;
+    var l=Math.min(Math.max(8,x+14),vw-w-8),t=y-hh-14;if(t<8)t=y+18;
+    tip.style.left=l+'px';tip.style.top=t+'px'}
+  function hide(){tip.hidden=true}
+  document.querySelectorAll('[data-tip]').forEach(function(el){
+    el.addEventListener('pointermove',function(ev){show(el,ev.clientX,ev.clientY)});
+    el.addEventListener('pointerleave',hide);
+    el.addEventListener('focus',function(){var r=el.getBoundingClientRect();show(el,r.left+r.width/2,r.top)});
+    el.addEventListener('blur',hide);
+  });
+  window.addEventListener('scroll',hide,{passive:true});
+  var chart=document.querySelector('.bump');
+  function hl(id){if(!chart)return;chart.classList.toggle('focus',!!id);
+    chart.querySelectorAll('.ln').forEach(function(g){g.classList.toggle('on',g.getAttribute('data-team')===id)})}
+  document.querySelectorAll('.bump .ln').forEach(function(g){
+    var id=g.getAttribute('data-team');
+    g.addEventListener('pointerenter',function(){hl(id)});g.addEventListener('pointerleave',function(){hl(null)});
+    g.addEventListener('focus',function(){hl(id)});g.addEventListener('blur',function(){hl(null)});
+  });
+})();
+</script>
+</body>
+</html>

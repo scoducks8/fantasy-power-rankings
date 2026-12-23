@@ -66,9 +66,17 @@ def load_latest() -> dict | None:
     if not path.exists():
         return None
     try:
-        return json.loads(path.read_text())
+        latest = json.loads(path.read_text())
     except json.JSONDecodeError:
         return None
+    # Playoff weeks break the power rankings (byes, bracket games), so the
+    # podium sticks with the final regular-season week once the playoffs start.
+    sched = DATA_DIR / "schedule.json"
+    if sched.exists():
+        reg = json.loads(sched.read_text()).get("regular_season_weeks")
+        if reg and latest.get("week", 0) > reg and (DATA_DIR / f"week-{reg}.json").exists():
+            return json.loads((DATA_DIR / f"week-{reg}.json").read_text())
+    return latest
 
 
 def render(weeks: list[dict], latest: dict | None, recap: dict | None = None) -> str:
@@ -103,6 +111,15 @@ def render(weeks: list[dict], latest: dict | None, recap: dict | None = None) ->
         <span class="feature-kicker">This week</span>
         <span class="feature-title">Week {n} Preview</span>
         <span class="feature-sub">Every matchup, and what's on the line</span>
+      </a>
+    </section>
+"""
+    if (ROOT / "docs" / "wrapped.html").exists():
+        feature += """    <section class="feature">
+      <a class="feature-card" href="wrapped.html">
+        <span class="feature-kicker">Season recap</span>
+        <span class="feature-title">CCL Wrapped 2026</span>
+        <span class="feature-sub">Pick your team. Your season, your stats, your personality.</span>
       </a>
     </section>
 """

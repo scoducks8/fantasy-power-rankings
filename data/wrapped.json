@@ -1,0 +1,3100 @@
+{
+ "reg_weeks": 14,
+ "league": "Chach Champions League",
+ "teams": {
+  "1": {
+   "id": 1,
+   "name": "Team Galakrond",
+   "owner": "Neil Gibeaut",
+   "logo": "assets/logos/1-team-galakrond-v2.png",
+   "wins": 2,
+   "losses": 12,
+   "pf": 1460.0,
+   "pa": 1815.6,
+   "ppg": 104.29,
+   "pf_rank": 11,
+   "pa_rank": 1,
+   "allplay": [
+    56,
+    98
+   ],
+   "exp_wins": 5.09,
+   "luck": -3.09,
+   "best": {
+    "week": 4,
+    "score": 140.28,
+    "against": 190.06,
+    "opp": "Adams and Jefferson",
+    "result": "L",
+    "margin": -49.78
+   },
+   "worst": {
+    "week": 14,
+    "score": 70.04,
+    "against": 119.24,
+    "opp": "Cortisol Spyke Weeks",
+    "result": "L",
+    "margin": -49.2
+   },
+   "closest_loss": {
+    "week": 13,
+    "score": 102.66,
+    "against": 112.3,
+    "opp": "CeeDeez Nutz",
+    "result": "L",
+    "margin": -9.64
+   },
+   "closest_win": {
+    "week": 9,
+    "score": 112.24,
+    "against": 110.76,
+    "opp": "Dake Bates",
+    "result": "W",
+    "margin": 1.48
+   },
+   "biggest_win": {
+    "week": 6,
+    "score": 126.42,
+    "against": 103.02,
+    "opp": "Team evil",
+    "result": "W",
+    "margin": 23.4
+   },
+   "biggest_loss": {
+    "week": 12,
+    "score": 103.34,
+    "against": 155.44,
+    "opp": "michael's Monstrous Team",
+    "result": "L",
+    "margin": -52.1
+   },
+   "win_streak": 1,
+   "loss_streak": 5,
+   "bench": 493.06,
+   "bench_rank": 11,
+   "bench_best_week": 77.26,
+   "players": [
+    {
+     "pts": 229.0,
+     "starts": 13,
+     "pid": 4242335,
+     "name": "Jonathan Taylor",
+     "position": "RB",
+     "headshot": "assets/players/4242335.png"
+    },
+    {
+     "pts": 225.9,
+     "starts": 10,
+     "pid": 4567048,
+     "name": "Kenneth Walker III",
+     "position": "RB",
+     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4567048.png"
+    },
+    {
+     "pts": 130.0,
+     "starts": 10,
+     "pid": 16737,
+     "name": "Mike Evans",
+     "position": "WR",
+     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/16737.png"
+    },
+    {
+     "pts": 127.2,
+     "starts": 12,
+     "pid": 4685702,
+     "name": "Quinshon Judkins",
+     "position": "RB",
+     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4685702.png"
+    },
+    {
+     "pts": 121.8,
+     "starts": 11,
+     "pid": 4567750,
+     "name": "Emeka Egbuka",
+     "position": "WR",
+     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4567750.png"
+    }
+   ],
+   "top_share": 15.7,
+   "best_perf": {
+    "name": "Kenneth Walker III",
+    "pid": 4567048,
+    "pts": 36.3,
+    "week": 9,
+    "headshot": "assets/players/4567048.png"
+   },
+   "qbs": [
+    "Baker Mayfield",
+    "Justin Herbert",
+    "Kirk Cousins",
+    "Kyler Murray"
+   ],
+   "zeros": [
+    {
+     "name": "Bengals D/ST",
+     "pts": 0.0,
+     "week": 3
+    },
+    {
+     "name": "Ted Hurst III",
+     "pts": 0.0,
+     "week": 7
+    },
+    {
+     "name": "Will Reichard",
+     "pts": 0.0,
+     "week": 8
+    },
+    {
+     "name": "Xavier Worthy",
+     "pts": 0.0,
+     "week": 10
+    },
+    {
+     "name": "J.K. Dobbins",
+     "pts": 0.0,
+     "week": 11
+    },
+    {
+     "name": "Lions D/ST",
+     "pts": 0.0,
+     "week": 12
+    },
+    {
+     "name": "Brian Thomas Jr.",
+     "pts": 0.0,
+     "week": 13
+    },
+    {
+     "name": "Quinshon Judkins",
+     "pts": 0.0,
+     "week": 14
+    }
+   ],
+   "top_weeks": 0,
+   "low_weeks": 2,
+   "ranks": [
+    7,
+    9,
+    11,
+    11,
+    12,
+    8,
+    9,
+    10,
+    8,
+    10,
+    12,
+    12,
+    12,
+    12
+   ],
+   "weeks_at_1": 0,
+   "best_rank": 7,
+   "worst_rank": 12,
+   "posdiff": {
+    "QB": -4.4,
+    "RB": 7.6,
+    "WR": -13.9,
+    "TE": -0.2,
+    "K": -0.6,
+    "D/ST": 0.1
+   },
+   "results": [
+    "L",
+    "L",
+    "L",
+    "L",
+    "L",
+    "W",
+    "L",
+    "L",
+    "W",
+    "L",
+    "L",
+    "L",
+    "L",
+    "L"
+   ],
+   "scores": [
+    129.56,
+    105.28,
+    91.14,
+    140.28,
+    123.46,
+    126.42,
+    96.6,
+    96.6,
+    112.24,
+    92.28,
+    70.1,
+    103.34,
+    102.66,
+    70.04
+   ],
+   "repeat_opps": {
+    "michael's Monstrous Team": [
+     [
+      1,
+      "L",
+      129.56,
+      146.26
+     ],
+     [
+      12,
+      "L",
+      103.34,
+      155.44
+     ]
+    ],
+    "CeeDeez Nutz": [
+     [
+      2,
+      "L",
+      105.28,
+      147.3
+     ],
+     [
+      13,
+      "L",
+      102.66,
+      112.3
+     ]
+    ],
+    "Cortisol Spyke Weeks": [
+     [
+      3,
+      "L",
+      91.14,
+      139.44
+     ],
+     [
+      14,
+      "L",
+      70.04,
+      119.24
+     ]
+    ]
+   }
+  },
+  "2": {
+   "id": 2,
+   "name": "Ben's Brilliant Team",
+   "owner": "Ben Elton",
+   "logo": "assets/logos/2-ben-s-brilliant-team-f4dc7f.svg",
+   "wins": 12,
+   "losses": 2,
+   "pf": 1945.72,
+   "pa": 1706.72,
+   "ppg": 138.98,
+   "pf_rank": 1,
+   "pa_rank": 4,
+   "allplay": [
+    122,
+    32
+   ],
+   "exp_wins": 11.09,
+   "luck": 0.91,
+   "best": {
+    "week": 14,
+    "score": 171.86,
+    "against": 123.54,
+    "opp": "michael's Monstrous Team",
+    "result": "W",
+    "margin": 48.32
+   },
+   "worst": {
+    "week": 13,
+    "score": 79.3,
+    "against": 110.56,
+    "opp": "Drake Maye Sucks Ass",
+    "result": "L",
+    "margin": -31.26
+   },
+   "closest_loss": {
+    "week": 8,
+    "score": 128.38,
+    "against": 138.08,
+    "opp": "Team evil",
+    "result": "L",
+    "margin": -9.7
+   },
+   "closest_win": {
+    "week": 4,
+    "score": 133.38,
+    "against": 133.18,
+    "opp": "CeeDeez Nutz",
+    "result": "W",
+    "margin": 0.2
+   },
+   "biggest_win": {
+    "week": 14,
+    "score": 171.86,
+    "against": 123.54,
+    "opp": "michael's Monstrous Team",
+    "result": "W",
+    "margin": 48.32
+   },
+   "biggest_loss": {
+    "week": 13,
+    "score": 79.3,
+    "against": 110.56,
+    "opp": "Drake Maye Sucks Ass",
+    "result": "L",
+    "margin": -31.26
+   },
+   "win_streak": 7,
+   "loss_streak": 1,
+   "bench": 786.8,
+   "bench_rank": 3,
+   "bench_best_week": 74.14,
+   "players": [
+    {
+     "pts": 337.26,
+     "starts": 13,
+     "pid": 4430878,
+     "name": "Jaxon Smith-Njigba",
+     "position": "WR",
+     "headshot": "assets/players/4430878.png"
+    },
+    {
+     "pts": 279.8,
+     "starts": 12,
+     "pid": 4241416,
+     "name": "Chuba Hubbard",
+     "position": "RB",
+     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4241416.png"
+    },
+    {
+     "pts": 198.4,
+     "starts": 12,
+     "pid": 4259545,
+     "name": "D'Andre Swift",
+     "position": "RB",
+     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4259545.png"
+    },
+    {
+     "pts": 196.1,
+     "starts": 12,
+     "pid": 4429615,
+     "name": "Zay Flowers",
+     "position": "WR",
+     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4429615.png"
+    },
+    {
+     "pts": 158.3,
+     "starts": 10,
+     "pid": 4432665,
+     "name": "Brock Bowers",
+     "position": "TE",
+     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4432665.png"
+    }
+   ],
+   "top_share": 17.3,
+   "best_perf": {
+    "name": "Chuba Hubbard",
+    "pid": 4241416,
+    "pts": 44.0,
+    "week": 12,
+    "headshot": "assets/players/4241416.png"
+   },
+   "qbs": [
+    "C.J. Stroud",
+    "Jayden Daniels"
+   ],
+   "zeros": [
+    {
+     "name": "Jets D/ST",
+     "pts": 0.0,
+     "week": 7
+    },
+    {
+     "name": "Zay Flowers",
+     "pts": 0.0,
+     "week": 8
+    },
+    {
+     "name": "Brock Bowers",
+     "pts": 0.0,
+     "week": 12
+    },
+    {
+     "name": "Chase McLaughlin",
+     "pts": 0.0,
+     "week": 12
+    }
+   ],
+   "top_weeks": 3,
+   "low_weeks": 1,
+   "ranks": [
+    3,
+    3,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1
+   ],
+   "weeks_at_1": 10,
+   "best_rank": 1,
+   "worst_rank": 3,
+   "posdiff": {
+    "QB": -1.2,
+    "RB": 9.9,
+    "WR": 14.2,
+    "TE": 2.8,
+    "K": -3.3,
+    "D/ST": 1.1
+   },
+   "results": [
+    "W",
+    "W",
+    "W",
+    "W",
+    "W",
+    "W",
+    "W",
+    "L",
+    "W",
+    "W",
+    "W",
+    "W",
+    "L",
+    "W"
+   ],
+   "scores": [
+    144.56,
+    131.14,
+    150.84,
+    133.38,
+    156.56,
+    135.6,
+    132.42,
+    128.38,
+    114.06,
+    164.36,
+    147.96,
+    155.3,
+    79.3,
+    171.86
+   ],
+   "repeat_opps": {
+    "Purdy Seconds to Mars": [
+     [
+      1,
+      "W",
+      144.56,
+      113.7
+     ],
+     [
+      12,
+      "W",
+      155.3,
+      127.52
+     ]
+    ],
+    "Drake Maye Sucks Ass": [
+     [
+      2,
+      "W",
+      131.14,
+      110.92
+     ],
+     [
+      13,
+      "L",
+      79.3,
+      110.56
+     ]
+    ],
+    "michael's Monstrous Team": [
+     [
+      3,
+      "W",
+      150.84,
+      146.96
+     ],
+     [
+      14,
+      "W",
+      171.86,
+      123.54
+     ]
+    ]
+   }
+  },
+  "3": {
+   "id": 3,
+   "name": "CeeDeez Nutz",
+   "owner": "skyler cortez",
+   "logo": "assets/logos/3-ceedeez-nutz-2d8247.svg",
+   "wins": 9,
+   "losses": 5,
+   "pf": 1685.58,
+   "pa": 1494.66,
+   "ppg": 120.4,
+   "pf_rank": 4,
+   "pa_rank": 11,
+   "allplay": [
+    87,
+    67
+   ],
+   "exp_wins": 7.91,
+   "luck": 1.09,
+   "best": {
+    "week": 12,
+    "score": 147.52,
+    "against": 77.44,
+    "opp": "Cortisol Spyke Weeks",
+    "result": "W",
+    "margin": 70.08
+   },
+   "worst": {
+    "week": 8,
+    "score": 75.0,
+    "against": 131.22,
+    "opp": "Dake Bates",
+    "result": "L",
+    "margin": -56.22
+   },
+   "closest_loss": {
+    "week": 4,
+    "score": 133.18,
+    "against": 133.38,
+    "opp": "Ben's Brilliant Team",
+    "result": "L",
+    "margin": -0.2
+   },
+   "closest_win": {
+    "week": 13,
+    "score": 112.3,
+    "against": 102.66,
+    "opp": "Team Galakrond",
+    "result": "W",
+    "margin": 9.64
+   },
+   "biggest_win": {
+    "week": 12,
+    "score": 147.52,
+    "against": 77.44,
+    "opp": "Cortisol Spyke Weeks",
+    "result": "W",
+    "margin": 70.08
+   },
+   "biggest_loss": {
+    "week": 8,
+    "score": 75.0,
+    "against": 131.22,
+    "opp": "Dake Bates",
+    "result": "L",
+    "margin": -56.22
+   },
+   "win_streak": 3,
+   "loss_streak": 2,
+   "bench": 584.96,
+   "bench_rank": 9,
+   "bench_best_week": 88.7,
+   "players": [
+    {
+     "pts": 293.5,
+     "starts": 13,
+     "pid": 4241389,
+     "name": "CeeDee Lamb",
+     "position": "WR",
+     "headshot": "assets/players/4241389.png"
+    },
+    {
+     "pts": 237.2,
+     "starts": 13,
+     "pid": 4248528,
+     "name": "Christian Watson",
+     "position": "WR",
+     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4248528.png"
+    },
+    {
+     "pts": 173.6,
+     "starts": 13,
+     "pid": 4362238,
+     "name": "Chase Brown",
+     "position": "RB",
+     "headshot": "assets/players/4362238.png"
+    },
+    {
+     "pts": 137.1,
+     "starts": 8,
+     "pid": 4241478,
+     "name": "DeVonta Smith",
+     "position": "WR",
+     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4241478.png"
+    },
+    {
+     "pts": 115.0,
+     "starts": 10,
+     "pid": -16016,
+     "name": "Vikings D/ST",
+     "position": "D/ST",
+     "headshot": ""
+    }
+   ],
+   "top_share": 17.4,
+   "best_perf": {
+    "name": "DeVonta Smith",
+    "pid": 4241478,
+    "pts": 43.0,
+    "week": 12,
+    "headshot": "assets/players/4241478.png"
+   },
+   "qbs": [
+    "Aaron Rodgers",
+    "J.J. McCarthy",
+    "Jacoby Brissett",
+    "Joe Milton III",
+    "Lamar Jackson",
+    "Malik Willis",
+    "Tyler Huntley"
+   ],
+   "zeros": [
+    {
+     "name": "Cairo Santos",
+     "pts": 0.0,
+     "week": 5
+    },
+    {
+     "name": "Lamar Jackson",
+     "pts": 0.0,
+     "week": 8
+    },
+    {
+     "name": "Jordan Addison",
+     "pts": 0.0,
+     "week": 10
+    },
+    {
+     "name": "Vikings D/ST",
+     "pts": 0.0,
+     "week": 11
+    },
+    {
+     "name": "DeVonta Smith",
+     "pts": 0.0,
+     "week": 14
+    }
+   ],
+   "top_weeks": 0,
+   "low_weeks": 1,
+   "ranks": [
+    4,
+    2,
+    2,
+    3,
+    5,
+    5,
+    2,
+    6,
+    4,
+    3,
+    3,
+    3,
+    1,
+    6
+   ],
+   "weeks_at_1": 1,
+   "best_rank": 1,
+   "worst_rank": 6,
+   "posdiff": {
+    "QB": -3.8,
+    "RB": -9.6,
+    "WR": 12.7,
+    "TE": -0.9,
+    "K": 1.5,
+    "D/ST": 4.9
+   },
+   "results": [
+    "W",
+    "W",
+    "W",
+    "L",
+    "L",
+    "W",
+    "W",
+    "L",
+    "W",
+    "W",
+    "L",
+    "W",
+    "W",
+    "L"
+   ],
+   "scores": [
+    138.66,
+    147.3,
+    133.64,
+    133.18,
+    117.68,
+    112.2,
+    118.82,
+    75.0,
+    130.02,
+    129.62,
+    90.58,
+    147.52,
+    112.3,
+    99.06
+   ],
+   "repeat_opps": {
+    "Cortisol Spyke Weeks": [
+     [
+      1,
+      "W",
+      138.66,
+      92.0
+     ],
+     [
+      12,
+      "W",
+      147.52,
+      77.44
+     ]
+    ],
+    "Team Galakrond": [
+     [
+      2,
+      "W",
+      147.3,
+      105.28
+     ],
+     [
+      13,
+      "W",
+      112.3,
+      102.66
+     ]
+    ],
+    "Adams and Jefferson": [
+     [
+      3,
+      "W",
+      133.64,
+      90.0
+     ],
+     [
+      14,
+      "L",
+      99.06,
+      142.18
+     ]
+    ]
+   }
+  },
+  "4": {
+   "id": 4,
+   "name": "Cortisol Spyke Weeks",
+   "owner": "Mason Morgan",
+   "logo": "assets/logos/4-cortisol-spyke-weeks.png",
+   "wins": 8,
+   "losses": 6,
+   "pf": 1700.98,
+   "pa": 1580.1,
+   "ppg": 121.5,
+   "pf_rank": 3,
+   "pa_rank": 7,
+   "allplay": [
+    87,
+    67
+   ],
+   "exp_wins": 7.91,
+   "luck": 0.09,
+   "best": {
+    "week": 10,
+    "score": 180.22,
+    "against": 145.84,
+    "opp": "michael's Monstrous Team",
+    "result": "W",
+    "margin": 34.38
+   },
+   "worst": {
+    "week": 12,
+    "score": 77.44,
+    "against": 147.52,
+    "opp": "CeeDeez Nutz",
+    "result": "L",
+    "margin": -70.08
+   },
+   "closest_loss": {
+    "week": 11,
+    "score": 122.6,
+    "against": 122.9,
+    "opp": "Bingo Night",
+    "result": "L",
+    "margin": -0.3
+   },
+   "closest_win": {
+    "week": 13,
+    "score": 100.72,
+    "against": 94.86,
+    "opp": "roadrunners",
+    "result": "W",
+    "margin": 5.86
+   },
+   "biggest_win": {
+    "week": 6,
+    "score": 129.22,
+    "against": 67.86,
+    "opp": "Purdy Seconds to Mars",
+    "result": "W",
+    "margin": 61.36
+   },
+   "biggest_loss": {
+    "week": 12,
+    "score": 77.44,
+    "against": 147.52,
+    "opp": "CeeDeez Nutz",
+    "result": "L",
+    "margin": -70.08
+   },
+   "win_streak": 2,
+   "loss_streak": 2,
+   "bench": 809.84,
+   "bench_rank": 2,
+   "bench_best_week": 89.68,
+   "players": [
+    {
+     "pts": 248.6,
+     "starts": 13,
+     "pid": 4362628,
+     "name": "Ja'Marr Chase",
+     "position": "WR",
+     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4362628.png"
+    },
+    {
+     "pts": 198.58,
+     "starts": 13,
+     "pid": 3043078,
+     "name": "Derrick Henry",
+     "position": "RB",
+     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3043078.png"
+    },
+    {
+     "pts": 188.6,
+     "starts": 12,
+     "pid": 4426354,
+     "name": "George Pickens",
+     "position": "WR",
+     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4426354.png"
+    },
+    {
+     "pts": 186.1,
+     "starts": 9,
+     "pid": 2577417,
+     "name": "Dak Prescott",
+     "position": "QB",
+     "headshot": "assets/players/2577417.png"
+    },
+    {
+     "pts": 175.5,
+     "starts": 12,
+     "pid": 4361050,
+     "name": "Isaiah Likely",
+     "position": "TE",
+     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4361050.png"
+    }
+   ],
+   "top_share": 14.6,
+   "best_perf": {
+    "name": "George Pickens",
+    "pid": 4426354,
+    "pts": 43.5,
+    "week": 10,
+    "headshot": "assets/players/4426354.png"
+   },
+   "qbs": [
+    "Dak Prescott",
+    "Jared Goff"
+   ],
+   "zeros": [
+    {
+     "name": "Kyle Pitts Sr.",
+     "pts": 0.0,
+     "week": 1
+    },
+    {
+     "name": "Colts D/ST",
+     "pts": -1.0,
+     "week": 5
+    },
+    {
+     "name": "Sean Tucker",
+     "pts": 0.0,
+     "week": 13
+    }
+   ],
+   "top_weeks": 2,
+   "low_weeks": 2,
+   "ranks": [
+    12,
+    10,
+    5,
+    7,
+    4,
+    2,
+    5,
+    3,
+    7,
+    4,
+    7,
+    7,
+    6,
+    3
+   ],
+   "weeks_at_1": 0,
+   "best_rank": 2,
+   "worst_rank": 12,
+   "posdiff": {
+    "QB": 1.8,
+    "RB": -5.7,
+    "WR": 7.7,
+    "TE": 1.9,
+    "K": 0.5,
+    "D/ST": -0.3
+   },
+   "results": [
+    "L",
+    "W",
+    "W",
+    "L",
+    "W",
+    "W",
+    "L",
+    "W",
+    "L",
+    "W",
+    "L",
+    "L",
+    "W",
+    "W"
+   ],
+   "scores": [
+    92.0,
+    112.46,
+    139.44,
+    93.0,
+    168.44,
+    129.22,
+    115.42,
+    130.2,
+    120.58,
+    180.22,
+    122.6,
+    77.44,
+    100.72,
+    119.24
+   ],
+   "repeat_opps": {
+    "CeeDeez Nutz": [
+     [
+      1,
+      "L",
+      92.0,
+      138.66
+     ],
+     [
+      12,
+      "L",
+      77.44,
+      147.52
+     ]
+    ],
+    "roadrunners": [
+     [
+      2,
+      "W",
+      112.46,
+      61.66
+     ],
+     [
+      13,
+      "W",
+      100.72,
+      94.86
+     ]
+    ],
+    "Team Galakrond": [
+     [
+      3,
+      "W",
+      139.44,
+      91.14
+     ],
+     [
+      14,
+      "W",
+      119.24,
+      70.04
+     ]
+    ]
+   }
+  },
+  "5": {
+   "id": 5,
+   "name": "Adams and Jefferson",
+   "owner": "Lyudmil Zdravkov",
+   "logo": "assets/logos/5-adams-and-jefferson-33999f.svg",
+   "wins": 6,
+   "losses": 8,
+   "pf": 1649.68,
+   "pa": 1677.68,
+   "ppg": 117.83,
+   "pf_rank": 5,
+   "pa_rank": 5,
+   "allplay": [
+    75,
+    78
+   ],
+   "exp_wins": 6.86,
+   "luck": -0.86,
+   "best": {
+    "week": 4,
+    "score": 190.06,
+    "against": 140.28,
+    "opp": "Team Galakrond",
+    "result": "W",
+    "margin": 49.78
+   },
+   "worst": {
+    "week": 8,
+    "score": 88.08,
+    "against": 91.56,
+    "opp": "Bingo Night",
+    "result": "L",
+    "margin": -3.48
+   },
+   "closest_loss": {
+    "week": 8,
+    "score": 88.08,
+    "against": 91.56,
+    "opp": "Bingo Night",
+    "result": "L",
+    "margin": -3.48
+   },
+   "closest_win": {
+    "week": 11,
+    "score": 117.06,
+    "against": 113.4,
+    "opp": "Purdy Seconds to Mars",
+    "result": "W",
+    "margin": 3.66
+   },
+   "biggest_win": {
+    "week": 4,
+    "score": 190.06,
+    "against": 140.28,
+    "opp": "Team Galakrond",
+    "result": "W",
+    "margin": 49.78
+   },
+   "biggest_loss": {
+    "week": 3,
+    "score": 90.0,
+    "against": 133.64,
+    "opp": "CeeDeez Nutz",
+    "result": "L",
+    "margin": -43.64
+   },
+   "win_streak": 5,
+   "loss_streak": 5,
+   "bench": 719.2,
+   "bench_rank": 4,
+   "bench_best_week": 96.1,
+   "players": [
+    {
+     "pts": 196.9,
+     "starts": 12,
+     "pid": 4262921,
+     "name": "Justin Jefferson",
+     "position": "WR",
+     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4262921.png"
+    },
+    {
+     "pts": 186.8,
+     "starts": 13,
+     "pid": 4430737,
+     "name": "Kyren Williams",
+     "position": "RB",
+     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4430737.png"
+    },
+    {
+     "pts": 181.9,
+     "starts": 12,
+     "pid": 4685472,
+     "name": "Tetairoa McMillan",
+     "position": "WR",
+     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4685472.png"
+    },
+    {
+     "pts": 156.0,
+     "starts": 11,
+     "pid": 3040151,
+     "name": "George Kittle",
+     "position": "TE",
+     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3040151.png"
+    },
+    {
+     "pts": 140.0,
+     "starts": 13,
+     "pid": 2971573,
+     "name": "Ka'imi Fairbairn",
+     "position": "K",
+     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/2971573.png"
+    }
+   ],
+   "top_share": 11.9,
+   "best_perf": {
+    "name": "Tetairoa McMillan",
+    "pid": 4685472,
+    "pts": 45.2,
+    "week": 4,
+    "headshot": "assets/players/4685472.png"
+   },
+   "qbs": [
+    "Bo Nix",
+    "Bryce Young",
+    "Matthew Stafford"
+   ],
+   "zeros": [],
+   "top_weeks": 2,
+   "low_weeks": 0,
+   "ranks": [
+    11,
+    7,
+    9,
+    6,
+    8,
+    10,
+    11,
+    11,
+    11,
+    7,
+    5,
+    4,
+    3,
+    2
+   ],
+   "weeks_at_1": 0,
+   "best_rank": 2,
+   "worst_rank": 11,
+   "posdiff": {
+    "QB": -3.6,
+    "RB": -4.7,
+    "WR": 5.6,
+    "TE": 1.7,
+    "K": 2.4,
+    "D/ST": 0.7
+   },
+   "results": [
+    "L",
+    "L",
+    "L",
+    "W",
+    "L",
+    "L",
+    "L",
+    "L",
+    "L",
+    "W",
+    "W",
+    "W",
+    "W",
+    "W"
+   ],
+   "scores": [
+    100.7,
+    140.22,
+    90.0,
+    190.06,
+    131.62,
+    112.98,
+    93.92,
+    88.08,
+    99.52,
+    97.5,
+    117.06,
+    122.0,
+    123.84,
+    142.18
+   ],
+   "repeat_opps": {
+    "Drake Maye Sucks Ass": [
+     [
+      1,
+      "L",
+      100.7,
+      114.92
+     ],
+     [
+      12,
+      "W",
+      122.0,
+      90.12
+     ]
+    ],
+    "michael's Monstrous Team": [
+     [
+      2,
+      "L",
+      140.22,
+      155.42
+     ],
+     [
+      13,
+      "W",
+      123.84,
+      118.98
+     ]
+    ],
+    "CeeDeez Nutz": [
+     [
+      3,
+      "L",
+      90.0,
+      133.64
+     ],
+     [
+      14,
+      "W",
+      142.18,
+      99.06
+     ]
+    ]
+   }
+  },
+  "6": {
+   "id": 6,
+   "name": "Bingo Night",
+   "owner": "Thomas Fowler",
+   "logo": "assets/logos/6-bingo-night-d7613d.svg",
+   "wins": 8,
+   "losses": 6,
+   "pf": 1383.5,
+   "pa": 1552.9,
+   "ppg": 98.82,
+   "pf_rank": 12,
+   "pa_rank": 8,
+   "allplay": [
+    46,
+    108
+   ],
+   "exp_wins": 4.18,
+   "luck": 3.82,
+   "best": {
+    "week": 14,
+    "score": 149.8,
+    "against": 108.68,
+    "opp": "Purdy Seconds to Mars",
+    "result": "W",
+    "margin": 41.12
+   },
+   "worst": {
+    "week": 10,
+    "score": 63.98,
+    "against": 153.26,
+    "opp": "Team evil",
+    "result": "L",
+    "margin": -89.28
+   },
+   "closest_loss": {
+    "week": 4,
+    "score": 91.72,
+    "against": 112.26,
+    "opp": "Drake Maye Sucks Ass",
+    "result": "L",
+    "margin": -20.54
+   },
+   "closest_win": {
+    "week": 11,
+    "score": 122.9,
+    "against": 122.6,
+    "opp": "Cortisol Spyke Weeks",
+    "result": "W",
+    "margin": 0.3
+   },
+   "biggest_win": {
+    "week": 2,
+    "score": 99.76,
+    "against": 56.52,
+    "opp": "Dake Bates",
+    "result": "W",
+    "margin": 43.24
+   },
+   "biggest_loss": {
+    "week": 10,
+    "score": 63.98,
+    "against": 153.26,
+    "opp": "Team evil",
+    "result": "L",
+    "margin": -89.28
+   },
+   "win_streak": 4,
+   "loss_streak": 4,
+   "bench": 611.68,
+   "bench_rank": 8,
+   "bench_best_week": 82.8,
+   "players": [
+    {
+     "pts": 180.3,
+     "starts": 13,
+     "pid": 4569173,
+     "name": "Rhamondre Stevenson",
+     "position": "RB",
+     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4569173.png"
+    },
+    {
+     "pts": 170.2,
+     "starts": 13,
+     "pid": 15847,
+     "name": "Travis Kelce",
+     "position": "TE",
+     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/15847.png"
+    },
+    {
+     "pts": 165.5,
+     "starts": 11,
+     "pid": 4426388,
+     "name": "Jameson Williams",
+     "position": "WR",
+     "headshot": "assets/players/4426388.png"
+    },
+    {
+     "pts": 104.1,
+     "starts": 8,
+     "pid": 4612826,
+     "name": "Ladd McConkey",
+     "position": "WR",
+     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4612826.png"
+    },
+    {
+     "pts": 102.8,
+     "starts": 11,
+     "pid": 3929630,
+     "name": "Saquon Barkley",
+     "position": "RB",
+     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3929630.png"
+    }
+   ],
+   "top_share": 13.0,
+   "best_perf": {
+    "name": "Rhamondre Stevenson",
+    "pid": 4569173,
+    "pts": 42.0,
+    "week": 12,
+    "headshot": "assets/players/4569173.png"
+   },
+   "qbs": [
+    "Anthony Richardson Sr.",
+    "Bo Nix",
+    "Deshaun Watson",
+    "J.J. McCarthy",
+    "Jacoby Brissett",
+    "Jalen Hurts",
+    "Sam Darnold"
+   ],
+   "zeros": [
+    {
+     "name": "Ladd McConkey",
+     "pts": 0.0,
+     "week": 9
+    },
+    {
+     "name": "Commanders D/ST",
+     "pts": 0.0,
+     "week": 13
+    }
+   ],
+   "top_weeks": 0,
+   "low_weeks": 4,
+   "ranks": [
+    6,
+    4,
+    7,
+    12,
+    11,
+    12,
+    8,
+    7,
+    9,
+    11,
+    9,
+    6,
+    4,
+    4
+   ],
+   "weeks_at_1": 0,
+   "best_rank": 4,
+   "worst_rank": 12,
+   "posdiff": {
+    "QB": -3.2,
+    "RB": -9.0,
+    "WR": -9.0,
+    "TE": 1.3,
+    "K": 1.4,
+    "D/ST": 1.7
+   },
+   "results": [
+    "W",
+    "W",
+    "L",
+    "L",
+    "L",
+    "L",
+    "W",
+    "W",
+    "L",
+    "L",
+    "W",
+    "W",
+    "W",
+    "W"
+   ],
+   "scores": [
+    111.32,
+    99.76,
+    65.92,
+    91.72,
+    87.8,
+    79.16,
+    119.42,
+    91.56,
+    83.48,
+    63.98,
+    122.9,
+    129.2,
+    87.48,
+    149.8
+   ],
+   "repeat_opps": {
+    "roadrunners": [
+     [
+      1,
+      "W",
+      111.32,
+      110.4
+     ],
+     [
+      12,
+      "W",
+      129.2,
+      114.12
+     ]
+    ],
+    "Dake Bates": [
+     [
+      2,
+      "W",
+      99.76,
+      56.52
+     ],
+     [
+      13,
+      "W",
+      87.48,
+      80.26
+     ]
+    ],
+    "Purdy Seconds to Mars": [
+     [
+      3,
+      "L",
+      65.92,
+      149.08
+     ],
+     [
+      14,
+      "W",
+      149.8,
+      108.68
+     ]
+    ]
+   }
+  },
+  "7": {
+   "id": 7,
+   "name": "Purdy Seconds to Mars",
+   "owner": "Ben T",
+   "logo": "assets/logos/7-purdy-seconds-to-mars.png",
+   "wins": 3,
+   "losses": 11,
+   "pf": 1525.88,
+   "pa": 1754.04,
+   "ppg": 108.99,
+   "pf_rank": 9,
+   "pa_rank": 3,
+   "allplay": [
+    60,
+    94
+   ],
+   "exp_wins": 5.45,
+   "luck": -2.45,
+   "best": {
+    "week": 3,
+    "score": 149.08,
+    "against": 65.92,
+    "opp": "Bingo Night",
+    "result": "W",
+    "margin": 83.16
+   },
+   "worst": {
+    "week": 6,
+    "score": 67.86,
+    "against": 129.22,
+    "opp": "Cortisol Spyke Weeks",
+    "result": "L",
+    "margin": -61.36
+   },
+   "closest_loss": {
+    "week": 11,
+    "score": 113.4,
+    "against": 117.06,
+    "opp": "Adams and Jefferson",
+    "result": "L",
+    "margin": -3.66
+   },
+   "closest_win": {
+    "week": 2,
+    "score": 112.58,
+    "against": 112.18,
+    "opp": "Team evil",
+    "result": "W",
+    "margin": 0.4
+   },
+   "biggest_win": {
+    "week": 3,
+    "score": 149.08,
+    "against": 65.92,
+    "opp": "Bingo Night",
+    "result": "W",
+    "margin": 83.16
+   },
+   "biggest_loss": {
+    "week": 6,
+    "score": 67.86,
+    "against": 129.22,
+    "opp": "Cortisol Spyke Weeks",
+    "result": "L",
+    "margin": -61.36
+   },
+   "win_streak": 2,
+   "loss_streak": 6,
+   "bench": 570.5,
+   "bench_rank": 10,
+   "bench_best_week": 77.8,
+   "players": [
+    {
+     "pts": 273.96,
+     "starts": 12,
+     "pid": 4361741,
+     "name": "Brock Purdy",
+     "position": "QB",
+     "headshot": "assets/players/4361741.png"
+    },
+    {
+     "pts": 253.6,
+     "starts": 13,
+     "pid": 4430807,
+     "name": "Bijan Robinson",
+     "position": "RB",
+     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4430807.png"
+    },
+    {
+     "pts": 218.4,
+     "starts": 13,
+     "pid": 4361307,
+     "name": "Trey McBride",
+     "position": "TE",
+     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4361307.png"
+    },
+    {
+     "pts": 110.7,
+     "starts": 11,
+     "pid": 4696981,
+     "name": "Cam Skattebo",
+     "position": "RB",
+     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4696981.png"
+    },
+    {
+     "pts": 109.3,
+     "starts": 11,
+     "pid": 4428331,
+     "name": "Rashee Rice",
+     "position": "WR",
+     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4428331.png"
+    }
+   ],
+   "top_share": 18.0,
+   "best_perf": {
+    "name": "Bijan Robinson",
+    "pid": 4430807,
+    "pts": 35.3,
+    "week": 3,
+    "headshot": "assets/players/4430807.png"
+   },
+   "qbs": [
+    "Brock Purdy",
+    "Geno Smith",
+    "Tyler Shough"
+   ],
+   "zeros": [
+    {
+     "name": "Texans D/ST",
+     "pts": -4.0,
+     "week": 1
+    },
+    {
+     "name": "Rashee Rice",
+     "pts": 0.0,
+     "week": 4
+    },
+    {
+     "name": "Jalen Coker",
+     "pts": 0.0,
+     "week": 4
+    },
+    {
+     "name": "Cam Skattebo",
+     "pts": 0.0,
+     "week": 6
+    },
+    {
+     "name": "Texans D/ST",
+     "pts": -2.0,
+     "week": 6
+    },
+    {
+     "name": "Romeo Doubs",
+     "pts": 0.0,
+     "week": 7
+    },
+    {
+     "name": "Cam Skattebo",
+     "pts": 0.0,
+     "week": 9
+    },
+    {
+     "name": "Deebo Samuel Sr.",
+     "pts": 0.0,
+     "week": 13
+    }
+   ],
+   "top_weeks": 0,
+   "low_weeks": 1,
+   "ranks": [
+    8,
+    6,
+    4,
+    5,
+    9,
+    11,
+    12,
+    12,
+    12,
+    9,
+    11,
+    11,
+    11,
+    11
+   ],
+   "weeks_at_1": 0,
+   "best_rank": 4,
+   "worst_rank": 12,
+   "posdiff": {
+    "QB": 4.3,
+    "RB": -0.7,
+    "WR": -13.3,
+    "TE": 4.9,
+    "K": -0.6,
+    "D/ST": -1.1
+   },
+   "results": [
+    "L",
+    "W",
+    "W",
+    "L",
+    "L",
+    "L",
+    "L",
+    "L",
+    "L",
+    "W",
+    "L",
+    "L",
+    "L",
+    "L"
+   ],
+   "scores": [
+    113.7,
+    112.58,
+    149.08,
+    96.02,
+    96.56,
+    67.86,
+    104.42,
+    115.9,
+    109.38,
+    116.96,
+    113.4,
+    127.52,
+    93.82,
+    108.68
+   ],
+   "repeat_opps": {
+    "Ben's Brilliant Team": [
+     [
+      1,
+      "L",
+      113.7,
+      144.56
+     ],
+     [
+      12,
+      "L",
+      127.52,
+      155.3
+     ]
+    ],
+    "Team evil": [
+     [
+      2,
+      "W",
+      112.58,
+      112.18
+     ],
+     [
+      13,
+      "L",
+      93.82,
+      106.84
+     ]
+    ],
+    "Bingo Night": [
+     [
+      3,
+      "W",
+      149.08,
+      65.92
+     ],
+     [
+      14,
+      "L",
+      108.68,
+      149.8
+     ]
+    ]
+   }
+  },
+  "8": {
+   "id": 8,
+   "name": "Dake Bates",
+   "owner": "Jake Danielson",
+   "logo": "assets/logos/8-dake-bates.png",
+   "wins": 7,
+   "losses": 7,
+   "pf": 1595.08,
+   "pa": 1415.54,
+   "ppg": 113.93,
+   "pf_rank": 6,
+   "pa_rank": 12,
+   "allplay": [
+    79,
+    75
+   ],
+   "exp_wins": 7.18,
+   "luck": -0.18,
+   "best": {
+    "week": 1,
+    "score": 177.86,
+    "against": 101.96,
+    "opp": "Team evil",
+    "result": "W",
+    "margin": 75.9
+   },
+   "worst": {
+    "week": 2,
+    "score": 56.52,
+    "against": 99.76,
+    "opp": "Bingo Night",
+    "result": "L",
+    "margin": -43.24
+   },
+   "closest_loss": {
+    "week": 9,
+    "score": 110.76,
+    "against": 112.24,
+    "opp": "Team Galakrond",
+    "result": "L",
+    "margin": -1.48
+   },
+   "closest_win": {
+    "week": 3,
+    "score": 96.48,
+    "against": 91.34,
+    "opp": "roadrunners",
+    "result": "W",
+    "margin": 5.14
+   },
+   "biggest_win": {
+    "week": 1,
+    "score": 177.86,
+    "against": 101.96,
+    "opp": "Team evil",
+    "result": "W",
+    "margin": 75.9
+   },
+   "biggest_loss": {
+    "week": 2,
+    "score": 56.52,
+    "against": 99.76,
+    "opp": "Bingo Night",
+    "result": "L",
+    "margin": -43.24
+   },
+   "win_streak": 3,
+   "loss_streak": 3,
+   "bench": 623.66,
+   "bench_rank": 7,
+   "bench_best_week": 76.92,
+   "players": [
+    {
+     "pts": 232.3,
+     "starts": 13,
+     "pid": 4361579,
+     "name": "Javonte Williams",
+     "position": "RB",
+     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4361579.png"
+    },
+    {
+     "pts": 203.9,
+     "starts": 13,
+     "pid": 4890973,
+     "name": "Ashton Jeanty",
+     "position": "RB",
+     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4890973.png"
+    },
+    {
+     "pts": 173.6,
+     "starts": 7,
+     "pid": 4426515,
+     "name": "Puka Nacua",
+     "position": "WR",
+     "headshot": "assets/players/4426515.png"
+    },
+    {
+     "pts": 150.12,
+     "starts": 8,
+     "pid": 4036378,
+     "name": "Jordan Love",
+     "position": "QB",
+     "headshot": "assets/players/4036378.png"
+    },
+    {
+     "pts": 133.0,
+     "starts": 11,
+     "pid": 3915416,
+     "name": "DJ Moore",
+     "position": "WR",
+     "headshot": "assets/players/3915416.png"
+    }
+   ],
+   "top_share": 14.6,
+   "best_perf": {
+    "name": "Puka Nacua",
+    "pid": 4426515,
+    "pts": 37.7,
+    "week": 5,
+    "headshot": "assets/players/4426515.png"
+   },
+   "qbs": [
+    "Caleb Williams",
+    "Jordan Love"
+   ],
+   "zeros": [
+    {
+     "name": "DJ Moore",
+     "pts": -0.1,
+     "week": 2
+    },
+    {
+     "name": "Steelers D/ST",
+     "pts": -7.0,
+     "week": 10
+    }
+   ],
+   "top_weeks": 1,
+   "low_weeks": 1,
+   "ranks": [
+    1,
+    5,
+    6,
+    4,
+    3,
+    6,
+    4,
+    1,
+    6,
+    8,
+    10,
+    5,
+    9,
+    10
+   ],
+   "weeks_at_1": 2,
+   "best_rank": 1,
+   "worst_rank": 10,
+   "posdiff": {
+    "QB": 1.3,
+    "RB": 3.2,
+    "WR": -3.9,
+    "TE": -2.2,
+    "K": -1.0,
+    "D/ST": 0.9
+   },
+   "results": [
+    "W",
+    "L",
+    "W",
+    "W",
+    "W",
+    "L",
+    "W",
+    "W",
+    "L",
+    "L",
+    "L",
+    "W",
+    "L",
+    "L"
+   ],
+   "scores": [
+    177.86,
+    56.52,
+    96.48,
+    131.38,
+    134.38,
+    100.44,
+    121.06,
+    131.22,
+    110.76,
+    77.9,
+    127.14,
+    147.2,
+    80.26,
+    102.48
+   ],
+   "repeat_opps": {
+    "Team evil": [
+     [
+      1,
+      "W",
+      177.86,
+      101.96
+     ],
+     [
+      12,
+      "W",
+      147.2,
+      97.34
+     ]
+    ],
+    "Bingo Night": [
+     [
+      2,
+      "L",
+      56.52,
+      99.76
+     ],
+     [
+      13,
+      "L",
+      80.26,
+      87.48
+     ]
+    ],
+    "roadrunners": [
+     [
+      3,
+      "W",
+      96.48,
+      91.34
+     ],
+     [
+      14,
+      "L",
+      102.48,
+      118.5
+     ]
+    ]
+   }
+  },
+  "9": {
+   "id": 9,
+   "name": "michael's Monstrous Team",
+   "owner": "michael prince",
+   "logo": "assets/logos/9-michael-s-monstrous-team-1ae92f.svg",
+   "wins": 8,
+   "losses": 6,
+   "pf": 1829.52,
+   "pa": 1755.84,
+   "ppg": 130.68,
+   "pf_rank": 2,
+   "pa_rank": 2,
+   "allplay": [
+    107,
+    47
+   ],
+   "exp_wins": 9.73,
+   "luck": -1.73,
+   "best": {
+    "week": 8,
+    "score": 165.46,
+    "against": 115.9,
+    "opp": "Purdy Seconds to Mars",
+    "result": "W",
+    "margin": 49.56
+   },
+   "worst": {
+    "week": 6,
+    "score": 85.3,
+    "against": 142.74,
+    "opp": "roadrunners",
+    "result": "L",
+    "margin": -57.44
+   },
+   "closest_loss": {
+    "week": 3,
+    "score": 146.96,
+    "against": 150.84,
+    "opp": "Ben's Brilliant Team",
+    "result": "L",
+    "margin": -3.88
+   },
+   "closest_win": {
+    "week": 4,
+    "score": 125.92,
+    "against": 123.42,
+    "opp": "Team evil",
+    "result": "W",
+    "margin": 2.5
+   },
+   "biggest_win": {
+    "week": 12,
+    "score": 155.44,
+    "against": 103.34,
+    "opp": "Team Galakrond",
+    "result": "W",
+    "margin": 52.1
+   },
+   "biggest_loss": {
+    "week": 6,
+    "score": 85.3,
+    "against": 142.74,
+    "opp": "roadrunners",
+    "result": "L",
+    "margin": -57.44
+   },
+   "win_streak": 2,
+   "loss_streak": 2,
+   "bench": 824.18,
+   "bench_rank": 1,
+   "bench_best_week": 107.54,
+   "players": [
+    {
+     "pts": 352.9,
+     "starts": 12,
+     "pid": 4429795,
+     "name": "Jahmyr Gibbs",
+     "position": "RB",
+     "headshot": "assets/players/4429795.png"
+    },
+    {
+     "pts": 295.54,
+     "starts": 13,
+     "pid": 3918298,
+     "name": "Josh Allen",
+     "position": "QB",
+     "headshot": "assets/players/3918298.png"
+    },
+    {
+     "pts": 216.0,
+     "starts": 13,
+     "pid": 4361370,
+     "name": "Chris Olave",
+     "position": "WR",
+     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4361370.png"
+    },
+    {
+     "pts": 206.9,
+     "starts": 12,
+     "pid": 4596448,
+     "name": "Bucky Irving",
+     "position": "RB",
+     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4596448.png"
+    },
+    {
+     "pts": 119.7,
+     "starts": 11,
+     "pid": 5083076,
+     "name": "Harold Fannin Jr.",
+     "position": "TE",
+     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/5083076.png"
+    }
+   ],
+   "top_share": 19.3,
+   "best_perf": {
+    "name": "Jahmyr Gibbs",
+    "pid": 4429795,
+    "pts": 48.2,
+    "week": 12,
+    "headshot": "assets/players/4429795.png"
+   },
+   "qbs": [
+    "Josh Allen",
+    "Patrick Mahomes"
+   ],
+   "zeros": [
+    {
+     "name": "Juwan Johnson",
+     "pts": 0.0,
+     "week": 6
+    },
+    {
+     "name": "Chris Godwin Jr.",
+     "pts": 0.0,
+     "week": 8
+    },
+    {
+     "name": "Juwan Johnson",
+     "pts": 0.0,
+     "week": 11
+    },
+    {
+     "name": "Bears D/ST",
+     "pts": -1.0,
+     "week": 14
+    }
+   ],
+   "top_weeks": 3,
+   "low_weeks": 1,
+   "ranks": [
+    2,
+    1,
+    3,
+    2,
+    2,
+    3,
+    6,
+    5,
+    3,
+    5,
+    2,
+    2,
+    5,
+    7
+   ],
+   "weeks_at_1": 1,
+   "best_rank": 1,
+   "worst_rank": 7,
+   "posdiff": {
+    "QB": 4.0,
+    "RB": 21.5,
+    "WR": -8.4,
+    "TE": -2.1,
+    "K": 0.4,
+    "D/ST": -0.4
+   },
+   "results": [
+    "W",
+    "W",
+    "L",
+    "W",
+    "W",
+    "L",
+    "L",
+    "W",
+    "W",
+    "L",
+    "W",
+    "W",
+    "L",
+    "L"
+   ],
+   "scores": [
+    146.26,
+    155.42,
+    146.96,
+    125.92,
+    134.78,
+    85.3,
+    91.8,
+    165.46,
+    119.66,
+    145.84,
+    114.16,
+    155.44,
+    118.98,
+    123.54
+   ],
+   "repeat_opps": {
+    "Team Galakrond": [
+     [
+      1,
+      "W",
+      146.26,
+      129.56
+     ],
+     [
+      12,
+      "W",
+      155.44,
+      103.34
+     ]
+    ],
+    "Adams and Jefferson": [
+     [
+      2,
+      "W",
+      155.42,
+      140.22
+     ],
+     [
+      13,
+      "L",
+      118.98,
+      123.84
+     ]
+    ],
+    "Ben's Brilliant Team": [
+     [
+      3,
+      "L",
+      146.96,
+      150.84
+     ],
+     [
+      14,
+      "L",
+      123.54,
+      171.86
+     ]
+    ]
+   }
+  },
+  "10": {
+   "id": 10,
+   "name": "roadrunners",
+   "owner": "Ricky Verastegui",
+   "logo": "assets/logos/10-roadrunners-913475.svg",
+   "wins": 6,
+   "losses": 8,
+   "pf": 1563.32,
+   "pa": 1514.44,
+   "ppg": 111.67,
+   "pf_rank": 8,
+   "pa_rank": 9,
+   "allplay": [
+    66,
+    88
+   ],
+   "exp_wins": 6.0,
+   "luck": 0.0,
+   "best": {
+    "week": 6,
+    "score": 142.74,
+    "against": 85.3,
+    "opp": "michael's Monstrous Team",
+    "result": "W",
+    "margin": 57.44
+   },
+   "worst": {
+    "week": 2,
+    "score": 61.66,
+    "against": 112.46,
+    "opp": "Cortisol Spyke Weeks",
+    "result": "L",
+    "margin": -50.8
+   },
+   "closest_loss": {
+    "week": 1,
+    "score": 110.4,
+    "against": 111.32,
+    "opp": "Bingo Night",
+    "result": "L",
+    "margin": -0.92
+   },
+   "closest_win": {
+    "week": 14,
+    "score": 118.5,
+    "against": 102.48,
+    "opp": "Dake Bates",
+    "result": "W",
+    "margin": 16.02
+   },
+   "biggest_win": {
+    "week": 6,
+    "score": 142.74,
+    "against": 85.3,
+    "opp": "michael's Monstrous Team",
+    "result": "W",
+    "margin": 57.44
+   },
+   "biggest_loss": {
+    "week": 2,
+    "score": 61.66,
+    "against": 112.46,
+    "opp": "Cortisol Spyke Weeks",
+    "result": "L",
+    "margin": -50.8
+   },
+   "win_streak": 2,
+   "loss_streak": 3,
+   "bench": 700.78,
+   "bench_rank": 5,
+   "bench_best_week": 75.7,
+   "players": [
+    {
+     "pts": 247.8,
+     "starts": 13,
+     "pid": 4379399,
+     "name": "James Cook III",
+     "position": "RB",
+     "headshot": "assets/players/4379399.png"
+    },
+    {
+     "pts": 216.3,
+     "starts": 12,
+     "pid": 4701936,
+     "name": "Matthew Golden",
+     "position": "WR",
+     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4701936.png"
+    },
+    {
+     "pts": 201.1,
+     "starts": 12,
+     "pid": 4360310,
+     "name": "Trevor Lawrence",
+     "position": "QB",
+     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4360310.png"
+    },
+    {
+     "pts": 185.7,
+     "starts": 13,
+     "pid": 4595348,
+     "name": "Malik Nabers",
+     "position": "WR",
+     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4595348.png"
+    },
+    {
+     "pts": 150.6,
+     "starts": 10,
+     "pid": 4258173,
+     "name": "Nico Collins",
+     "position": "WR",
+     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4258173.png"
+    }
+   ],
+   "top_share": 15.9,
+   "best_perf": {
+    "name": "Emmett Johnson",
+    "pid": 4832955,
+    "pts": 35.1,
+    "week": 10,
+    "headshot": "assets/players/4832955.png"
+   },
+   "qbs": [
+    "Aaron Rodgers",
+    "Bryce Young",
+    "Trevor Lawrence"
+   ],
+   "zeros": [
+    {
+     "name": "Colston Loveland",
+     "pts": 0.0,
+     "week": 1
+    },
+    {
+     "name": "Oronde Gadsden",
+     "pts": 0.0,
+     "week": 3
+    },
+    {
+     "name": "Cowboys D/ST",
+     "pts": -2.0,
+     "week": 5
+    },
+    {
+     "name": "Jaguars D/ST",
+     "pts": -2.0,
+     "week": 6
+    },
+    {
+     "name": "Titans D/ST",
+     "pts": 0.0,
+     "week": 7
+    },
+    {
+     "name": "Colston Loveland",
+     "pts": -0.5,
+     "week": 12
+    },
+    {
+     "name": "Packers D/ST",
+     "pts": 0.0,
+     "week": 14
+    }
+   ],
+   "top_weeks": 1,
+   "low_weeks": 0,
+   "ranks": [
+    9,
+    12,
+    12,
+    10,
+    10,
+    7,
+    10,
+    9,
+    5,
+    6,
+    4,
+    9,
+    10,
+    8
+   ],
+   "weeks_at_1": 0,
+   "best_rank": 4,
+   "worst_rank": 12,
+   "posdiff": {
+    "QB": -1.3,
+    "RB": 0.3,
+    "WR": 4.6,
+    "TE": -3.1,
+    "K": -1.7,
+    "D/ST": -2.7
+   },
+   "results": [
+    "L",
+    "L",
+    "L",
+    "W",
+    "L",
+    "W",
+    "L",
+    "W",
+    "W",
+    "L",
+    "W",
+    "L",
+    "L",
+    "W"
+   ],
+   "scores": [
+    110.4,
+    61.66,
+    91.34,
+    118.08,
+    119.74,
+    142.74,
+    96.58,
+    116.5,
+    128.48,
+    139.78,
+    110.54,
+    114.12,
+    94.86,
+    118.5
+   ],
+   "repeat_opps": {
+    "Bingo Night": [
+     [
+      1,
+      "L",
+      110.4,
+      111.32
+     ],
+     [
+      12,
+      "L",
+      114.12,
+      129.2
+     ]
+    ],
+    "Cortisol Spyke Weeks": [
+     [
+      2,
+      "L",
+      61.66,
+      112.46
+     ],
+     [
+      13,
+      "L",
+      94.86,
+      100.72
+     ]
+    ],
+    "Dake Bates": [
+     [
+      3,
+      "L",
+      91.34,
+      96.48
+     ],
+     [
+      14,
+      "W",
+      118.5,
+      102.48
+     ]
+    ]
+   }
+  },
+  "11": {
+   "id": 11,
+   "name": "Drake Maye Sucks Ass",
+   "owner": "Jackson Helling",
+   "logo": "assets/logos/11-drake-maye-clown.png",
+   "wins": 8,
+   "losses": 6,
+   "pf": 1490.3,
+   "pa": 1495.9,
+   "ppg": 106.45,
+   "pf_rank": 10,
+   "pa_rank": 10,
+   "allplay": [
+    64,
+    89
+   ],
+   "exp_wins": 5.86,
+   "luck": 2.14,
+   "best": {
+    "week": 14,
+    "score": 142.18,
+    "against": 87.78,
+    "opp": "Team evil",
+    "result": "W",
+    "margin": 54.4
+   },
+   "worst": {
+    "week": 9,
+    "score": 74.46,
+    "against": 119.66,
+    "opp": "michael's Monstrous Team",
+    "result": "L",
+    "margin": -45.2
+   },
+   "closest_loss": {
+    "week": 3,
+    "score": 94.76,
+    "against": 109.08,
+    "opp": "Team evil",
+    "result": "L",
+    "margin": -14.32
+   },
+   "closest_win": {
+    "week": 6,
+    "score": 105.1,
+    "against": 100.44,
+    "opp": "Dake Bates",
+    "result": "W",
+    "margin": 4.66
+   },
+   "biggest_win": {
+    "week": 14,
+    "score": 142.18,
+    "against": 87.78,
+    "opp": "Team evil",
+    "result": "W",
+    "margin": 54.4
+   },
+   "biggest_loss": {
+    "week": 9,
+    "score": 74.46,
+    "against": 119.66,
+    "opp": "michael's Monstrous Team",
+    "result": "L",
+    "margin": -45.2
+   },
+   "win_streak": 4,
+   "loss_streak": 3,
+   "bench": 471.9,
+   "bench_rank": 12,
+   "bench_best_week": 64.8,
+   "players": [
+    {
+     "pts": 257.0,
+     "starts": 13,
+     "pid": 4374302,
+     "name": "Amon-Ra St. Brown",
+     "position": "WR",
+     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4374302.png"
+    },
+    {
+     "pts": 204.7,
+     "starts": 13,
+     "pid": 4426502,
+     "name": "Drake London",
+     "position": "WR",
+     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4426502.png"
+    },
+    {
+     "pts": 182.2,
+     "starts": 10,
+     "pid": 4431452,
+     "name": "Drake Maye",
+     "position": "QB",
+     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4431452.png"
+    },
+    {
+     "pts": 130.4,
+     "starts": 13,
+     "pid": 4430027,
+     "name": "Sam LaPorta",
+     "position": "TE",
+     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4430027.png"
+    },
+    {
+     "pts": 98.9,
+     "starts": 8,
+     "pid": 4427366,
+     "name": "Breece Hall",
+     "position": "RB",
+     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4427366.png"
+    }
+   ],
+   "top_share": 17.2,
+   "best_perf": {
+    "name": "Drake Maye",
+    "pid": 4431452,
+    "pts": 39.46,
+    "week": 5,
+    "headshot": "assets/players/4431452.png"
+   },
+   "qbs": [
+    "Drake Maye",
+    "Geno Smith",
+    "Justin Herbert",
+    "Shedeur Sanders"
+   ],
+   "zeros": [
+    {
+     "name": "Eagles D/ST",
+     "pts": -1.0,
+     "week": 3
+    },
+    {
+     "name": "Roman Wilson",
+     "pts": 0.0,
+     "week": 5
+    },
+    {
+     "name": "Patriots D/ST",
+     "pts": -1.0,
+     "week": 7
+    },
+    {
+     "name": "Adonai Mitchell",
+     "pts": 0.0,
+     "week": 9
+    },
+    {
+     "name": "Patriots D/ST",
+     "pts": -5.0,
+     "week": 9
+    },
+    {
+     "name": "Rachaad White",
+     "pts": 0.0,
+     "week": 11
+    },
+    {
+     "name": "Buccaneers D/ST",
+     "pts": -1.0,
+     "week": 11
+    },
+    {
+     "name": "Buccaneers D/ST",
+     "pts": -4.0,
+     "week": 12
+    }
+   ],
+   "top_weeks": 1,
+   "low_weeks": 1,
+   "ranks": [
+    5,
+    8,
+    10,
+    8,
+    6,
+    4,
+    3,
+    8,
+    10,
+    12,
+    8,
+    10,
+    7,
+    5
+   ],
+   "weeks_at_1": 0,
+   "best_rank": 3,
+   "worst_rank": 12,
+   "posdiff": {
+    "QB": 1.9,
+    "RB": -11.7,
+    "WR": 5.3,
+    "TE": -1.3,
+    "K": 0.8,
+    "D/ST": -4.2
+   },
+   "results": [
+    "W",
+    "L",
+    "L",
+    "W",
+    "W",
+    "W",
+    "W",
+    "L",
+    "L",
+    "L",
+    "W",
+    "L",
+    "W",
+    "W"
+   ],
+   "scores": [
+    114.92,
+    110.92,
+    94.76,
+    112.26,
+    124.76,
+    105.1,
+    132.94,
+    101.96,
+    74.46,
+    93.02,
+    82.34,
+    90.12,
+    110.56,
+    142.18
+   ],
+   "repeat_opps": {
+    "Adams and Jefferson": [
+     [
+      1,
+      "W",
+      114.92,
+      100.7
+     ],
+     [
+      12,
+      "L",
+      90.12,
+      122.0
+     ]
+    ],
+    "Ben's Brilliant Team": [
+     [
+      2,
+      "L",
+      110.92,
+      131.14
+     ],
+     [
+      13,
+      "W",
+      110.56,
+      79.3
+     ]
+    ],
+    "Team evil": [
+     [
+      3,
+      "L",
+      94.76,
+      109.08
+     ],
+     [
+      14,
+      "W",
+      142.18,
+      87.78
+     ]
+    ]
+   }
+  },
+  "12": {
+   "id": 12,
+   "name": "Team evil",
+   "owner": "kelly brown",
+   "logo": "assets/logos/12-team-evil-mourinho.png",
+   "wins": 7,
+   "losses": 7,
+   "pf": 1589.68,
+   "pa": 1655.82,
+   "ppg": 113.55,
+   "pf_rank": 7,
+   "pa_rank": 6,
+   "allplay": [
+    74,
+    80
+   ],
+   "exp_wins": 6.73,
+   "luck": 0.27,
+   "best": {
+    "week": 10,
+    "score": 153.26,
+    "against": 63.98,
+    "opp": "Bingo Night",
+    "result": "W",
+    "margin": 89.28
+   },
+   "worst": {
+    "week": 11,
+    "score": 76.4,
+    "against": 110.54,
+    "opp": "roadrunners",
+    "result": "L",
+    "margin": -34.14
+   },
+   "closest_loss": {
+    "week": 2,
+    "score": 112.18,
+    "against": 112.58,
+    "opp": "Purdy Seconds to Mars",
+    "result": "L",
+    "margin": -0.4
+   },
+   "closest_win": {
+    "week": 8,
+    "score": 138.08,
+    "against": 128.38,
+    "opp": "Ben's Brilliant Team",
+    "result": "W",
+    "margin": 9.7
+   },
+   "biggest_win": {
+    "week": 10,
+    "score": 153.26,
+    "against": 63.98,
+    "opp": "Bingo Night",
+    "result": "W",
+    "margin": 89.28
+   },
+   "biggest_loss": {
+    "week": 1,
+    "score": 101.96,
+    "against": 177.86,
+    "opp": "Dake Bates",
+    "result": "L",
+    "margin": -75.9
+   },
+   "win_streak": 4,
+   "loss_streak": 2,
+   "bench": 681.72,
+   "bench_rank": 6,
+   "bench_best_week": 95.08,
+   "players": [
+    {
+     "pts": 296.26,
+     "starts": 13,
+     "pid": 3915511,
+     "name": "Joe Burrow",
+     "position": "QB",
+     "headshot": "assets/players/3915511.png"
+    },
+    {
+     "pts": 284.7,
+     "starts": 13,
+     "pid": 3117251,
+     "name": "Christian McCaffrey",
+     "position": "RB",
+     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3117251.png"
+    },
+    {
+     "pts": 191.3,
+     "starts": 11,
+     "pid": 4239993,
+     "name": "Tee Higgins",
+     "position": "WR",
+     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4239993.png"
+    },
+    {
+     "pts": 147.6,
+     "starts": 11,
+     "pid": 4569618,
+     "name": "Garrett Wilson",
+     "position": "WR",
+     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4569618.png"
+    },
+    {
+     "pts": 102.3,
+     "starts": 10,
+     "pid": 4685382,
+     "name": "Omarion Hampton",
+     "position": "RB",
+     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4685382.png"
+    }
+   ],
+   "top_share": 18.6,
+   "best_perf": {
+    "name": "Christian McCaffrey",
+    "pid": 3117251,
+    "pts": 46.3,
+    "week": 10,
+    "headshot": "assets/players/3117251.png"
+   },
+   "qbs": [
+    "Jacoby Brissett",
+    "Joe Burrow"
+   ],
+   "zeros": [
+    {
+     "name": "Chargers D/ST",
+     "pts": 0.0,
+     "week": 1
+    },
+    {
+     "name": "49ers D/ST",
+     "pts": 0.0,
+     "week": 3
+    },
+    {
+     "name": "Jets D/ST",
+     "pts": 0.0,
+     "week": 4
+    },
+    {
+     "name": "Jaguars D/ST",
+     "pts": 0.0,
+     "week": 7
+    },
+    {
+     "name": "Omar Cooper Jr.",
+     "pts": 0.0,
+     "week": 8
+    }
+   ],
+   "top_weeks": 1,
+   "low_weeks": 0,
+   "ranks": [
+    10,
+    11,
+    8,
+    9,
+    7,
+    9,
+    7,
+    4,
+    2,
+    2,
+    6,
+    8,
+    8,
+    9
+   ],
+   "weeks_at_1": 0,
+   "best_rank": 2,
+   "worst_rank": 11,
+   "posdiff": {
+    "QB": 4.1,
+    "RB": -1.1,
+    "WR": -1.7,
+    "TE": -2.8,
+    "K": 0.0,
+    "D/ST": -0.6
+   },
+   "results": [
+    "L",
+    "L",
+    "W",
+    "L",
+    "W",
+    "L",
+    "W",
+    "W",
+    "W",
+    "W",
+    "L",
+    "L",
+    "W",
+    "L"
+   ],
+   "scores": [
+    101.96,
+    112.18,
+    109.08,
+    123.42,
+    128.2,
+    103.02,
+    109.88,
+    138.08,
+    142.24,
+    153.26,
+    76.4,
+    97.34,
+    106.84,
+    87.78
+   ],
+   "repeat_opps": {
+    "Dake Bates": [
+     [
+      1,
+      "L",
+      101.96,
+      177.86
+     ],
+     [
+      12,
+      "L",
+      97.34,
+      147.2
+     ]
+    ],
+    "Purdy Seconds to Mars": [
+     [
+      2,
+      "L",
+      112.18,
+      112.58
+     ],
+     [
+      13,
+      "W",
+      106.84,
+      93.82
+     ]
+    ],
+    "Drake Maye Sucks Ass": [
+     [
+      3,
+      "W",
+      109.08,
+      94.76
+     ],
+     [
+      14,
+      "L",
+      87.78,
+      142.18
+     ]
+    ]
+   }
+  }
+ },
+ "ranks": {},
+ "weekly": {}
+}

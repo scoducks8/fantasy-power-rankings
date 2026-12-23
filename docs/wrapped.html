@@ -1,0 +1,438 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<title>CCL Wrapped 2026</title>
+<meta name="description" content="Your 2026 Chach Champions League season, wrapped. Pick your team.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://scoducks8.github.io/fantasy-power-rankings/wrapped.html">
+<meta property="og:title" content="CCL Wrapped 2026">
+<meta property="og:description" content="Your season, wrapped. Pick your team.">
+<meta property="og:image" content="https://scoducks8.github.io/fantasy-power-rankings/og-wrapped.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<style>@font-face{font-family:W;font-weight:400;src:url(assets/fonts/inter-latin-400-normal.woff2) format("woff2");font-display:swap}
+@font-face{font-family:W;font-weight:600;src:url(assets/fonts/inter-latin-600-normal.woff2) format("woff2");font-display:swap}
+@font-face{font-family:W;font-weight:700;src:url(assets/fonts/inter-latin-700-normal.woff2) format("woff2");font-display:swap}
+@font-face{font-family:W;font-weight:800;src:url(assets/fonts/inter-latin-800-normal.woff2) format("woff2");font-display:swap}
+@font-face{font-family:W;font-weight:900;src:url(assets/fonts/inter-latin-900-normal.woff2) format("woff2");font-display:swap}
+:root{--g:#1ed760;--bg:#121212;--ink:#fff;--mut:#b3b3b3;--card:#1e1e1e}
+*{box-sizing:border-box}
+html{background:#000}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:W,system-ui,sans-serif;-webkit-font-smoothing:antialiased;letter-spacing:-.01em}
+body.lock{overflow:hidden}
+a{color:inherit}
+img{display:block}
+button{font:inherit;color:inherit}
+
+/* hero + picker */
+.hero{position:relative;overflow:hidden;min-height:100svh;background:#000}
+.blobs i{position:absolute;border-radius:50%;filter:blur(2px);opacity:.95;animation:float 14s ease-in-out infinite}
+.blobs i:nth-child(1){width:62vmax;height:62vmax;left:-22vmax;top:-26vmax;background:#1ed760}
+.blobs i:nth-child(2){width:44vmax;height:44vmax;right:-14vmax;top:8vh;background:#f037a5;animation-delay:-4s}
+.blobs i:nth-child(3){width:36vmax;height:36vmax;left:18vw;bottom:-20vmax;background:#2d46b9;animation-delay:-8s}
+.blobs i:nth-child(4){width:20vmax;height:20vmax;right:12vw;bottom:6vh;background:#cdf564;animation-delay:-2s}
+@keyframes float{50%{transform:translate(3vmax,-2vmax) scale(1.06)}}
+.hero::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 50% 60%,rgba(0,0,0,.25),rgba(0,0,0,.72))}
+.hin{position:relative;z-index:1;max-width:1040px;margin:0 auto;padding:56px 20px 64px}
+.eyebrow{margin:0 0 10px;font-weight:700;font-size:14px;letter-spacing:.12em;text-transform:uppercase;color:var(--g)}
+.hero .eyebrow{color:#fff}
+.hero h1{margin:0;font-weight:900;font-size:clamp(76px,17vw,200px);line-height:.82;letter-spacing:-.06em}
+.hero h1 span{color:var(--g);-webkit-text-stroke:0}
+.lead{margin:22px 0 30px;font-size:clamp(18px,2.4vw,24px);font-weight:600;max-width:30ch}
+.picker{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px}
+.pk{display:flex;align-items:center;gap:12px;padding:12px 14px;border:0;border-radius:14px;background:rgba(18,18,18,.82);backdrop-filter:blur(10px);text-align:left;cursor:pointer;transition:transform .15s,background .15s;box-shadow:inset 0 0 0 1px rgba(255,255,255,.08)}
+.pk:hover,.pk:focus-visible{transform:translateY(-2px);background:rgba(40,40,40,.92);box-shadow:inset 0 0 0 2px var(--c);outline:none}
+.pk img{width:46px;height:46px;border-radius:50%;object-fit:cover;flex:none;box-shadow:0 0 0 3px var(--c)}
+.pk span{min-width:0}
+.pk b{display:block;font-weight:800;font-size:16px;line-height:1.15;overflow-wrap:anywhere}
+.pk small{display:block;margin-top:3px;color:var(--mut);font-size:13px}
+
+/* story */
+.story{position:fixed;inset:0;z-index:50;background:#000;display:flex;align-items:center;justify-content:center}
+.story[hidden]{display:none}
+.frame{position:relative;width:100%;height:100%;overflow:hidden;background:#000}
+@media (min-width:700px){.frame{width:min(440px,calc((100svh - 40px) * .5625));height:min(782px,calc(100svh - 40px));border-radius:18px;box-shadow:0 30px 80px rgba(0,0,0,.6)}}
+.bars{position:absolute;z-index:6;left:10px;right:10px;top:max(10px,env(safe-area-inset-top));display:flex;gap:4px}
+.bars i{flex:1;height:3px;border-radius:2px;background:rgba(255,255,255,.35);overflow:hidden}
+.bars i b{display:block;height:100%;width:0;background:#fff}
+.x,.snd{position:absolute;z-index:7;top:calc(max(10px,env(safe-area-inset-top)) + 10px);width:36px;height:36px;border:0;border-radius:50%;background:rgba(0,0,0,.25);color:#fff;font-size:22px;font-weight:700;cursor:pointer}
+.x{right:10px}.snd{right:52px;font-size:12px;letter-spacing:-.1em}
+.nav{position:absolute;z-index:5;top:60px;bottom:0;border:0;background:transparent;cursor:pointer;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+.prev{left:0;width:32%}.next{right:0;width:68%}
+.slides{position:absolute;inset:0}
+.slide{position:absolute;inset:0;padding:84px 26px 34px;display:flex;flex-direction:column;justify-content:center;overflow:hidden;opacity:0;visibility:hidden;transition:opacity .35s}
+.slide.on{opacity:1;visibility:visible}
+.slide{isolation:isolate}
+.slide>*{position:relative}
+.slide>.deco{position:absolute;z-index:-1;border-radius:50%;pointer-events:none}
+.slide.on .deco{animation:spin 18s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.rise{opacity:0;transform:translateY(28px)}
+.slide.on .rise{animation:rise .7s cubic-bezier(.2,.8,.2,1) forwards}
+.slide.on .d1{animation-delay:.15s}.slide.on .d2{animation-delay:.6s}.slide.on .d3{animation-delay:1.1s}.slide.on .d4{animation-delay:1.7s}.slide.on .d5{animation-delay:2.3s}.slide.on .d6{animation-delay:2.9s}
+@keyframes rise{to{opacity:1;transform:none}}
+.pop{opacity:0;transform:scale(.6)}
+.slide.on .pop{animation:pop .8s cubic-bezier(.2,1.4,.4,1) forwards}
+@keyframes pop{to{opacity:1;transform:none}}
+.k{margin:0 0 10px;font-weight:800;font-size:22px;line-height:1.15;letter-spacing:-.02em}
+.big{margin:0;font-weight:900;font-size:clamp(62px,19vw,92px);line-height:.88;letter-spacing:-.06em;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.mid{margin:0;font-weight:900;font-size:clamp(36px,11vw,52px);line-height:.95;letter-spacing:-.04em;overflow-wrap:anywhere}
+.t{margin:14px 0 0;font-weight:600;font-size:18px;line-height:1.35}
+.q{margin:18px 0 0;font-weight:700;font-size:19px;line-height:1.3}
+.lg{width:84px;height:84px;border-radius:50%;object-fit:cover;margin-bottom:22px;box-shadow:0 0 0 5px currentColor}
+.face{width:min(62vw,250px);aspect-ratio:1;border-radius:50%;object-fit:cover;object-position:center top;background:rgba(0,0,0,.2);margin:0 0 22px}
+.list{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:12px}
+.list li{display:grid;grid-template-columns:34px 52px minmax(0,1fr) auto;gap:12px;align-items:center}
+.list .n{font-weight:900;font-size:26px}
+.list img{width:52px;height:52px;border-radius:8px;object-fit:cover;object-position:center top;background:#2a2a2a}
+.list b{display:block;font-weight:800;font-size:17px;line-height:1.15}
+.list small{display:block;color:var(--mut);font-size:13px;margin-top:2px}
+.list em{font-style:normal;font-weight:800;font-size:17px;font-variant-numeric:tabular-nums}
+.split{display:grid;gap:16px}
+.box{border-radius:16px;padding:16px 18px;background:rgba(0,0,0,.14)}
+.box .lbl{margin:0;font-weight:800;font-size:13px;letter-spacing:.1em;text-transform:uppercase;opacity:.75}
+.box .v{margin:6px 0 0;font-weight:900;font-size:44px;line-height:1;letter-spacing:-.04em;font-variant-numeric:tabular-nums}
+.box .s{margin:6px 0 0;font-weight:600;font-size:15px;line-height:1.3}
+.rows{display:grid;gap:14px;margin-top:6px}
+.row{display:grid;grid-template-columns:auto 1fr;gap:16px;align-items:center}
+.row .v{font-weight:900;font-size:52px;line-height:1;letter-spacing:-.05em;min-width:1.4em;font-variant-numeric:tabular-nums}
+.row p{margin:0;font-weight:700;font-size:16px;line-height:1.3}
+.row small{display:block;font-weight:500;opacity:.8;font-size:13px;margin-top:3px}
+.mini{width:100%;height:auto;margin:8px 0 10px}
+.mini .gl{stroke:rgba(255,255,255,.1)}
+.mini .o{fill:none;stroke:rgba(255,255,255,.16);stroke-width:2}
+.mini .me{fill:none;stroke-width:5;stroke-linecap:round;stroke-linejoin:round}
+.mini text{fill:rgba(255,255,255,.55);font:700 11px W,sans-serif}
+.mini .dot{stroke:#121212;stroke-width:2}
+.trio{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.trio div{background:rgba(255,255,255,.08);border-radius:12px;padding:10px}
+.trio b{display:block;font-weight:900;font-size:28px;letter-spacing:-.03em}
+.trio small{font-size:12px;font-weight:600;color:var(--mut)}
+.persona{font-size:clamp(44px,13vw,64px)}
+/* summary card */
+.card{border-radius:20px;padding:20px;background:#121212;color:#fff;box-shadow:0 20px 50px rgba(0,0,0,.35)}
+.card .top{display:flex;gap:12px;align-items:center;margin-bottom:14px}
+.card .top img{width:54px;height:54px;border-radius:50%;object-fit:cover;box-shadow:0 0 0 3px var(--c)}
+.card .top b{display:block;font-weight:900;font-size:20px;line-height:1.05}
+.card .top small{color:var(--mut);font-size:13px}
+.card .cols{display:grid;grid-template-columns:1fr 1fr;gap:12px 14px}
+.card .lbl{margin:0;color:var(--mut);font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
+.card ol{margin:4px 0 0;padding-left:18px;font-weight:700;font-size:14px;line-height:1.5}
+.card .v{margin:2px 0 0;font-weight:900;font-size:24px;letter-spacing:-.03em;line-height:1.05}
+.card .brand{margin:14px 0 0;font-weight:900;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--c)}
+.acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px;position:relative;z-index:8}
+.acts button{border:0;border-radius:999px;padding:11px 16px;font-weight:800;font-size:14px;background:#000;color:#fff;cursor:pointer}
+.acts button.alt{background:rgba(0,0,0,.18);color:inherit}
+
+/* league */
+main{max-width:1040px;margin:0 auto;padding:0 20px 60px}
+section{margin-top:84px}
+h2{margin:0;font-weight:900;font-size:clamp(38px,7vw,64px);line-height:.95;letter-spacing:-.05em}
+.sub{margin:12px 0 0;color:var(--mut);font-size:17px;font-weight:500}
+.awards{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px;margin-top:26px}
+.aw{position:relative;overflow:hidden;border-radius:16px;padding:18px;background:var(--c);color:#000;min-height:150px}
+.aw img{position:absolute;right:-10px;bottom:-6px;width:120px;height:120px;object-fit:cover;object-position:center top;opacity:.95}
+.awk{margin:0;font-weight:800;font-size:13px;letter-spacing:.08em;text-transform:uppercase}
+.awv{position:relative;margin:12px 0 0;font-weight:900;font-size:28px;line-height:1;letter-spacing:-.04em;max-width:13ch;overflow-wrap:anywhere}
+.aws{position:relative;margin:8px 0 0;font-weight:600;font-size:14px;line-height:1.3;max-width:24ch}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 14px}
+.chips button{display:inline-flex;align-items:center;gap:7px;border:0;border-radius:999px;padding:7px 12px 7px 8px;background:var(--card);font-weight:700;font-size:13px;cursor:pointer}
+.chips button i{width:12px;height:12px;border-radius:50%;background:var(--c)}
+.chips button.on{background:var(--c);color:#000}
+.chartbox{background:var(--card);border-radius:18px;padding:16px 10px 10px}
+#bigchart{width:100%;height:auto;display:block}
+#bigchart .gl{stroke:rgba(255,255,255,.08)}
+#bigchart text{fill:var(--mut);font:700 12px W,sans-serif}
+#bigchart .ln path{fill:none;stroke-width:3;stroke-linecap:round;stroke-linejoin:round;transition:opacity .2s,stroke-width .2s}
+#bigchart .ln text{font-weight:800;font-size:12px}
+#bigchart .ln .hit{stroke:transparent;stroke-width:16}
+#bigchart.focus .ln{opacity:.12}
+#bigchart.focus .ln.on{opacity:1}
+#bigchart.focus .ln.on path.s{stroke-width:5}
+#bigchart .ln{cursor:pointer;transition:opacity .2s}
+.wks{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px;margin-top:24px}
+.wk{display:flex;gap:14px;align-items:flex-start;padding:14px 16px;border-radius:14px;background:var(--card);text-decoration:none;transition:background .15s}
+.wk:hover{background:#2a2a2a}
+.wk b{font-weight:900;font-size:30px;line-height:1;color:var(--g);letter-spacing:-.04em}
+.wk span{min-width:0}
+.wk em{display:block;font-style:normal;font-weight:800;font-size:16px}
+.wk small{display:block;margin-top:4px;color:var(--mut);font-size:13px;line-height:1.3}
+.more{margin-top:20px;color:var(--mut);font-weight:600}
+footer{margin-top:60px;color:#6a6a6a;font-size:13px}
+@media (max-width:620px){.hin{padding-top:40px}.picker{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.rise,.pop{opacity:1;transform:none}}
+#bigchart.pre .ln path.s{stroke-dasharray:1;stroke-dashoffset:1}
+#bigchart.pre .ln text{opacity:0}
+#bigchart.draw .ln path.s{stroke-dasharray:1;animation:drawln 2.6s cubic-bezier(.4,0,.2,1) forwards}
+#bigchart.draw .ln text{opacity:0;animation:fadein .5s 2.4s forwards}
+@keyframes drawln{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+@keyframes fadein{to{opacity:1}}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="blobs" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+  <div class="hin">
+    <p class="eyebrow">Chach Champions League</p>
+    <h1>Wrapped<br><span>2026</span></h1>
+    <p class="lead">Fourteen weeks, twelve teams, a lot of bench points. Pick your team.</p>
+    <div class="picker"><button class="pk" type="button" data-t="2" style="--c:#1ed760"><img src="assets/logos/2-ben-s-brilliant-team-f4dc7f.svg" alt=""><span><b>Ben&#x27;s Brilliant Team</b><small>Ben Elton &middot; 12-2</small></span></button><button class="pk" type="button" data-t="5" style="--c:#cdf564"><img src="assets/logos/5-adams-and-jefferson-33999f.svg" alt=""><span><b>Adams and Jefferson</b><small>Lyudmil Zdravkov &middot; 6-8</small></span></button><button class="pk" type="button" data-t="4" style="--c:#f037a5"><img src="assets/logos/4-cortisol-spyke-weeks.png" alt=""><span><b>Cortisol Spyke Weeks</b><small>Mason Morgan &middot; 8-6</small></span></button><button class="pk" type="button" data-t="6" style="--c:#ffc864"><img src="assets/logos/6-bingo-night-d7613d.svg" alt=""><span><b>Bingo Night</b><small>Thomas Fowler &middot; 8-6</small></span></button><button class="pk" type="button" data-t="11" style="--c:#e8115b"><img src="assets/logos/11-drake-maye-clown.png" alt=""><span><b>Drake Maye Sucks Ass</b><small>Jackson Helling &middot; 8-6</small></span></button><button class="pk" type="button" data-t="3" style="--c:#509bf5"><img src="assets/logos/3-ceedeez-nutz-2d8247.svg" alt=""><span><b>CeeDeez Nutz</b><small>skyler cortez &middot; 9-5</small></span></button><button class="pk" type="button" data-t="9" style="--c:#ff4632"><img src="assets/logos/9-michael-s-monstrous-team-1ae92f.svg" alt=""><span><b>michael&#x27;s Monstrous Team</b><small>michael prince &middot; 8-6</small></span></button><button class="pk" type="button" data-t="10" style="--c:#ff9e4d"><img src="assets/logos/10-roadrunners-913475.svg" alt=""><span><b>roadrunners</b><small>Ricky Verastegui &middot; 6-8</small></span></button><button class="pk" type="button" data-t="12" style="--c:#ffffff"><img src="assets/logos/12-team-evil-mourinho.png" alt=""><span><b>Team evil</b><small>kelly brown &middot; 7-7</small></span></button><button class="pk" type="button" data-t="8" style="--c:#b49bc8"><img src="assets/logos/8-dake-bates.png" alt=""><span><b>Dake Bates</b><small>Jake Danielson &middot; 7-7</small></span></button><button class="pk" type="button" data-t="7" style="--c:#9bf0e1"><img src="assets/logos/7-purdy-seconds-to-mars.png" alt=""><span><b>Purdy Seconds to Mars</b><small>Ben T &middot; 3-11</small></span></button><button class="pk" type="button" data-t="1" style="--c:#8d67ab"><img src="assets/logos/1-team-galakrond-v2.png" alt=""><span><b>Team Galakrond</b><small>Neil Gibeaut &middot; 2-12</small></span></button></div>
+  </div>
+</header>
+
+<div class="story" id="story" hidden role="dialog" aria-modal="true" aria-label="Your season wrapped">
+  <div class="frame">
+    <div class="bars" id="bars"></div>
+    <button class="x" id="close" type="button" aria-label="Close">&times;</button>
+    <button class="snd" id="pause" type="button" aria-label="Pause">II</button>
+    <div class="slides" id="slides"></div>
+    <button class="nav prev" id="prev" type="button" aria-label="Previous"></button>
+    <button class="nav next" id="next" type="button" aria-label="Next"></button>
+  </div>
+</div>
+
+<main>
+  <section class="league">
+    <p class="eyebrow">The league, wrapped</p>
+    <h2>Season awards</h2>
+    <div class="awards"><div class="aw" style="--c:#1ed760"><img src="assets/players/4429795.png" alt="" loading="lazy"><p class="awk">Top player of the season</p><p class="awv">Jahmyr Gibbs</p><p class="aws">352.9 points for michael&#x27;s Monstrous Team</p></div><div class="aw" style="--c:#ff4632"><img src="assets/players/4429795.png" alt="" loading="lazy"><p class="awk">Best single game</p><p class="awv">Jahmyr Gibbs</p><p class="aws">48.2 in week 12 for michael&#x27;s Monstrous Team</p></div><div class="aw" style="--c:#509bf5"><p class="awk">Highest score</p><p class="awv">190.06</p><p class="aws">Adams and Jefferson, week 4</p></div><div class="aw" style="--c:#f037a5"><p class="awk">Lowest score</p><p class="awv">56.52</p><p class="aws">Dake Bates, week 2</p></div><div class="aw" style="--c:#cdf564"><p class="awk">Closest game</p><p class="awv">0.20</p><p class="aws">Ben&#x27;s Brilliant Team over CeeDeez Nutz, week 4</p></div><div class="aw" style="--c:#ffc864"><p class="awk">Biggest blowout</p><p class="awv">89.28</p><p class="aws">Team evil over Bingo Night, week 10</p></div><div class="aw" style="--c:#9bf0e1"><p class="awk">Luckiest</p><p class="awv">Bingo Night</p><p class="aws">8-6 with 4.2 expected wins</p></div><div class="aw" style="--c:#ff9e4d"><p class="awk">Unluckiest</p><p class="awv">Team Galakrond</p><p class="aws">2-12 with 5.1 expected wins</p></div><div class="aw" style="--c:#b49bc8"><p class="awk">Most points on the bench</p><p class="awv">michael&#x27;s Monstrous Team</p><p class="aws">824.2 points never counted</p></div></div>
+  </section>
+  <section class="chartsec">
+    <p class="eyebrow">Weeks 1 to 14</p>
+    <h2>The whole season, one chart</h2>
+    <p class="sub">Power ranking every week. Tap a team to follow it.</p>
+    <div class="chips" id="chips"></div>
+    <div class="chartbox"><svg id="bigchart" viewBox="0 0 780 460" role="img" aria-label="Power ranking by week for every team"></svg></div>
+  </section>
+  <section class="weeks">
+    <p class="eyebrow">Every week</p>
+    <h2>The rankings, week by week</h2>
+    <div class="wks"><a class="wk" href="weeks/week-1.html"><b>01</b><span><em>SportsCenter</em><small>Dake Bates hangs 177.9 on the league</small></span></a><a class="wk" href="weeks/week-2.html"><b>02</b><span><em>RuneScape</em><small>Dake Bates gets scammed out of his partyhat and michael takes the Hiscores</small></span></a><a class="wk" href="weeks/week-3.html"><b>03</b><span><em>Ryan Day: a life and a career</em></span></a><a class="wk" href="weeks/week-4.html"><b>04</b><span><em>Clean</em><small>Adams and Jefferson hang 190 on the league</small></span></a><a class="wk" href="weeks/week-5.html"><b>05</b><span><em>Clean</em><small>Cortisol Spyke Weeks climbs from last to fourth</small></span></a><a class="wk" href="weeks/week-6.html"><b>06</b><span><em>Hyphy</em><small>The Roadrunners Went STUPID</small></span></a><a class="wk" href="weeks/week-7.html"><b>07</b><span><em>Wedding</em><small>Congratulations, Mason</small></span></a><a class="wk" href="weeks/week-8.html"><b>08</b><span><em>Group chat</em><small>BEN E. GOT FANUM TAXED 🌽</small></span></a><a class="wk" href="weeks/week-9.html"><b>09</b><span><em>Sco Ducks</em><small>Oregon owns the Horseshoe.</small></span></a><a class="wk" href="weeks/week-10.html"><b>10</b><span><em>Semiconductor CEO Simulator</em></span></a><a class="wk" href="weeks/week-11.html"><b>11</b><span><em>Clean</em><small>Bingo Night beats Cortisol Spyke Weeks by 0.30</small></span></a><a class="wk" href="weeks/week-12.html"><b>12</b><span><em>Clean</em><small>Jahmyr Gibbs scores 48.2 and michael posts the top score</small></span></a><a class="wk" href="weeks/week-13.html"><b>13</b><span><em>Clean</em><small>CeeDeez Nutz takes over No. 1</small></span></a><a class="wk" href="weeks/week-14.html"><b>14</b><span><em>Clean</em><small>The playoff field is set</small></span></a></div>
+    <p class="more"><a href="draft-recap.html">Draft recap</a> &middot; <a href="index.html">All pages</a></p>
+  </section>
+  <footer>Regular season stats, weeks 1 to 14. Playoffs in progress.</footer>
+</main>
+<script>window.WR={"reg": 14, "teams": {"2": {"id": 2, "name": "Ben's Brilliant Team", "owner": "Ben Elton", "logo": "assets/logos/2-ben-s-brilliant-team-f4dc7f.svg", "wins": 12, "losses": 2, "pf": 1945.72, "pa": 1706.72, "ppg": 138.98, "pf_rank": 1, "pa_rank": 4, "allplay": [122, 32], "exp_wins": 11.09, "luck": 0.91, "best": {"week": 14, "score": 171.86, "against": 123.54, "opp": "michael's Monstrous Team", "result": "W", "margin": 48.32}, "worst": {"week": 13, "score": 79.3, "against": 110.56, "opp": "Drake Maye Sucks Ass", "result": "L", "margin": -31.26}, "closest_loss": {"week": 8, "score": 128.38, "against": 138.08, "opp": "Team evil", "result": "L", "margin": -9.7}, "closest_win": {"week": 4, "score": 133.38, "against": 133.18, "opp": "CeeDeez Nutz", "result": "W", "margin": 0.2}, "biggest_win": {"week": 14, "score": 171.86, "against": 123.54, "opp": "michael's Monstrous Team", "result": "W", "margin": 48.32}, "biggest_loss": {"week": 13, "score": 79.3, "against": 110.56, "opp": "Drake Maye Sucks Ass", "result": "L", "margin": -31.26}, "win_streak": 7, "loss_streak": 1, "bench": 786.8, "bench_rank": 3, "bench_best_week": 74.14, "players": [{"pts": 337.26, "starts": 13, "pid": 4430878, "name": "Jaxon Smith-Njigba", "position": "WR", "headshot": "assets/players/4430878.png", "img": "assets/players/4430878.png"}, {"pts": 279.8, "starts": 12, "pid": 4241416, "name": "Chuba Hubbard", "position": "RB", "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4241416.png", "img": "assets/players/4241416.png"}, {"pts": 198.4, "starts": 12, "pid": 4259545, "name": "D'Andre Swift", "position": "RB", "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4259545.png", "img": "assets/players/4259545.png"}, {"pts": 196.1, "starts": 12, "pid": 4429615, "name": "Zay Flowers", "position": "WR", "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4429615.png", "img": "https://a.espncdn.com/i/headshots/nfl/players/full/4429615.png"}, {"pts": 158.3, "starts": 10, "pid": 4432665, "name": "Brock Bowers", "position": "TE", "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4432665.png", "img": "assets/players/4432665.png"}], "top_share": 17.3, "best_perf": {"name": "Chuba Hubbard", "pid": 4241416, "pts": 44.0, "week": 12, "headshot": "assets/players/4241416.png", "img": "assets/players/4241416.png"}, "qbs": ["C.J. Stroud", "Jayden Daniels"], "zeros": [{"name": "Jets D/ST", "pts": 0.0, "week": 7}, {"name": "Zay Flowers", "pts": 0.0, "week": 8}, {"name": "Brock Bowers", "pts": 0.0, "week": 12}, {"name": "Chase McLaughlin", "pts": 0.0, "week": 12}], "top_weeks": 3, "low_weeks": 1, "ranks": [3, 3, 1, 1, 1, 1, 1, 2, 1, 1, 1, 1, 2, 1], "weeks_at_1": 10, "best_rank": 1, "worst_rank": 3, "posdiff": {"QB": -1.2, "RB": 9.9, "WR": 14.2, "TE": 2.8, "K": -3.3, "D/ST": 1.1}, "results": ["W", "W", "W", "W", "W", "W", "W", "L", "W", "W", "W", "W", "L", "W"], "scores": [144.56, 131.14, 150.84, 133.38, 156.56, 135.6, 132.42, 128.38, 114.06, 164.36, 147.96, 155.3, 79.3, 171.86], "persona": ["The Final Boss", "No. 1 in the power rankings for 10 of 14 weeks, most points in the league, a seven-game win streak. Everyone else was playing for second."], "playoff": "1 seed. First-round bye. Semifinal next: Cortisol Spyke Weeks.", "color": "#1ed760"}, "5": {"id": 5, "name": "Adams and Jefferson", "owner": "Lyudmil Zdravkov", "logo": "assets/logos/5-adams-and-jefferson-33999f.svg", "wins": 6, "losses": 8, "pf": 1649.68, "pa": 1677.68, "ppg": 117.83, "pf_rank": 5, "pa_rank": 5, "allplay": [75, 78], "exp_wins": 6.86, "luck": -0.86, "best": {"week": 4, "score": 190.06, "against": 140.28, "opp": "Team Galakrond", "result": "W", "margin": 49.78}, "worst": {"week": 8, "score": 88.08, "against": 91.56, "opp": "Bingo Night", "result": "L", "margin": -3.48}, "closest_loss": {"week": 8, "score": 88.08, "against": 91.56, "opp": "Bingo Night", "result": "L", "margin": -3.48}, "closest_win": {"week": 11, "score": 117.06, "against": 113.4, "opp": "Purdy Seconds to Mars", "result": "W", "margin": 3.66}, "biggest_win": {"week": 4, "score": 190.06, "against": 140.28, "opp": "Team Galakrond", "result": "W", "margin": 49.78}, "biggest_loss": {"week": 3, "score": 90.0, "against": 133.64, "opp": "CeeDeez Nutz", "result": "L", "margin": -43.64}, "win_streak": 5, "loss_streak": 5, "bench": 719.2, "bench_rank": 4, "bench_best_week": 96.1, "players": [{"pts": 196.9, "starts": 12, "pid": 4262921, "name": "Justin Jefferson", "position": "WR", "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4262921.png", "img": "assets/players/4262921.png"}, {"pts": 186.8, "starts": 13, "pid": 4430737, "name": "Kyren Williams", "position": "RB", "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4430737.png", "img": "assets/players/4430737.png"}, {"pts": 181.9, "starts": 12, "pid": 4685472, "name": "Tetairoa McMillan", "position": "WR", "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4685472.png", "img": "assets/players/4685472.png"}, {"pts": 156.0, "starts": 11, "pid": 3040151, "name": "George Kittle", "position": "TE", "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3040151.png", "img": "https://a.espncdn.com/i/headshots/nfl/players/full/3040151.png"}, {"pts": 140.0, "starts": 13, "pid": 2971573, "name": "Ka'imi Fairbairn", "position": "K", "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/2971573.png", "img": "assets/players/2971573.png"}], "top_share": 11.9, "best_perf": {"name": "Tetairoa McMillan", "pid": 4685472, "pts": 45.2, "week": 4, "headshot": "assets/players/4685472.png", "img": "assets/players/4685472.png"}, "qbs": ["Bo Nix", "Bryce Young", "Matthew Stafford"], "zeros": [], "top_weeks": 2, "low_weeks": 0, "ranks": [11, 7, 9, 6, 8, 10, 11, 11, 11, 7, 5, 4, 3, 2], "weeks_at_1": 0, "best_rank": 2, "worst_rank": 11, "posdiff": {"QB": -3.6, "RB": -4.7, "WR": 5.6, "TE": 1.7, "K": 2.4, "D/ST": 0.7}, "results": ["L", "L", "L", "W", "L", "L", "L", "L", "L", "W", "W", "W", "W", "W"], "scores": [100.7, 140.22, 90.0, 190.06, 131.62, 112.98, 93.92, 88.08, 99.52, 97.5, 117.06, 122.0, 123.84, 142.18], "persona": ["The Late Bloomer", "2-8 after ten weeks, then five straight wins and second in the final power rankings. Out of the playoffs anyway. Also the only team that never started a player who scored zero."], "playoff": "Missed the playoffs at 6-8.", "color": "#cdf564"}, "4": {"id": 4, "name": "Cortisol Spyke Weeks", "owner": "Mason Morgan", "logo": "assets/logos/4-cortisol-spyke-weeks.png", "wins": 8, "losses": 6, "pf": 1700.98, "pa": 1580.1, "ppg": 121.5, "pf_rank": 3, "pa_rank": 7, "allplay": [87, 67], "exp_wins": 7.91, "luck": 0.09, "best": {"week": 10, "score": 180.22, "against": 145.84, "opp": "michael's Monstrous Team", "result": "W", "margin": 34.38}, "worst": {"week": 12, "score": 77.44, "against": 147.52, "opp": "CeeDeez Nutz", "result": "L", "margin": -70.08}, "closest_loss": {"week": 11, "score": 122.6, "against": 122.9, "opp": "Bingo Night", "result": "L", "margin": -0.3}, "closest_win": {"week": 13, "score": 100.72, "against": 94.86, "opp": "roadrunners", "result": "W", "margin": 5.86}, "biggest_win": {"week": 6, "score": 129.22, "against": 67.86, "opp": "Purdy Seconds to Mars", "result": "W", "margin": 61.36}, "biggest_loss": {"week": 12, "score": 77.44, "against": 147.52, "opp": "CeeDeez Nutz", "result": "L", "margin": -70.08}, "win_streak": 2, "loss_streak": 2, "bench": 809.84, "bench_rank": 2, "bench_best_week": 89.68, "players": [{"pts": 248.6, "starts": 13, "pid": 4362628, "name": "Ja'Marr Chase", "position": "WR", "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4362628.png", "img": "assets/players/4362628.png"}, {"pts": 198.58, "starts": 13, "pid": 3043078, "name": "Derrick Henry", "position": "RB", "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3043078.png", "img": "assets/players/3043078.png"}, {"pts": 188.6, "starts": 12, "pid": 4426354, "name": "George Pickens", "position": "WR", "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4426354.png", "img": "assets/players/4426354.png"}, {"pts": 186.1, "starts": 9, "pid": 2577417, "name": "Dak Prescott", "position": "QB", "headshot": "assets/players/2577417.png", "img": "assets/players/2577417.png"}, {"pts": 175.5, "starts": 12, "pid": 4361050, "name": "Isaiah Likely", "position": "TE", "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4361050.png", "img": "https://a.espncdn.com/i/headshots/nfl/players/full/4361050.png"}], "top_share": 14.6, "best_perf": {"name": "George Pickens", "pid": 4426354, "pts": 43.5, "week": 10, "headshot": "assets/players/4426354.png", "img": "assets/players/4426354.png"}, "qbs": ["Dak Prescott", "Jared Goff"], "zeros": [{"name": "Kyle Pitts Sr.", "pts": 0.0, "week": 1}, {"name": "Colts D/ST", "pts": -1.0, "week": 5}, {"name": "Sean Tucker", "pts": 0.0, "week": 13}], "top_weeks": 2, "low_weeks": 2, "ranks": [12, 10, 5, 7, 4, 2, 5, 3, 7, 4, 7, 7, 6, 3], "weeks_at_1": 0, "best_rank": 2, "worst_rank": 12, "posdiff": {"QB": 1.8, "RB": -5.7, "WR": 7.7, "TE": 1.9, "K": 0.5, "D/ST": -0.3}, "results": ["L", "W", "W", "L", "W", "W", "L", "W", "L", "W", "L", "L", "W", "W"], "scores": [92.0, 112.46, 139.44, 93.0, 168.44, 129.22, 115.42, 130.2, 120.58, 180.22, 122.6, 77.44, 100.72, 119.24], "persona": ["The Glow-Up", "Last in the power rankings after week 1. Third by the end. Also scored 180.22 one week and 77.44 two weeks later, so the glow comes and goes."], "playoff": "4 seed. Beat Drake Maye Sucks Ass 139.04 to 74.84 in round one. Semifinal next: Ben's Brilliant Team.", "color": "#f037a5"}, "6": {"id": 6, "name": "Bingo Night", "owner": "Thomas Fowler", "logo": "assets/logos/6-bingo-night-d7613d.svg", "wins": 8, "losses": 6, "pf": 1383.5, "pa": 1552.9, "ppg": 98.82, "pf_rank": 12, "pa_rank": 8, "allplay": [46, 108], "exp_wins": 4.18, "luck": 3.82, "best": {"week": 14, "score": 149.8, "against": 108.68, "opp": "Purdy Seconds to Mars", "result": "W", "margin": 41.12}, "worst": {"week": 10, "score": 63.98, "against": 153.26, "opp": "Team evil", "result": "L", "margin": -89.28}, "closest_loss": {"week": 4, "score": 91.72, "against": 112.26, "opp": "Drake Maye Sucks Ass", "result": "L", "margin": -20.54}, "closest_win": {"week": 11, "score": 122.9, "against": 122.6, "opp": "Cortisol Spyke Weeks", "result": "W", "margin": 0.3}, "biggest_win": {"week": 2, "score": 99.76, "against": 56.52, "opp": "Dake Bates", "result": "W", "margin": 43.24}, "biggest_loss": {"week": 10, "score": 63.98, "against": 153.26, "opp": "Team evil", "result": "L", "margin": -89.28}, "win_streak": 4, "loss_streak": 4, "bench": 611.68, "bench_rank": 8, "bench_best_week": 82.8, "players": [{"pts": 180.3, "starts": 13, "pid": 4569173, "name": "Rhamondre Stevenson", "position": "RB", "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4569173.png", "img": "assets/players/4569173.png"}, {"pts": 170.2, "starts": 13, "pid": 15847, "name": "Travis Kelce", "position": "TE", "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/15847.png", "img": "assets/players/15847.png"}, {"pts": 165.5, "starts": 11, "pid": 4426388, "name": "Jameson Williams", "position": "WR", "headshot": "assets/players/4426388.png", "img": "assets/players/4426388.png"}, {"pts": 104.1, "starts": 8, "pid": 4612826, "name": "Ladd McConkey", "position": "WR", "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4612826.png", "img": "https://a.espncdn.com/i/headshots/nfl/players/full/4612826.png"}, {"pts": 102.8, "starts": 11, "pid": 3929630, "name": "Saquon Barkley", "position": "RB", "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3929630.png", "img": "assets/players/3929630.png"}], "top_share": 13.0, "best_perf": {"name": "Rhamondre Stevenson", "pid": 4569173, "pts": 42.0, "week": 12, "headshot": "assets/players/4569173.png", "img": "assets/players/4569173.png"}, "qbs": ["Anthony Richardson Sr.", "Bo Nix", "Deshaun Watson", "J.J. McCarthy", "Jacoby Brissett", "Jalen Hurts", "Sam Darnold"], "zeros": [{"name": "Ladd McConkey", "pts": 0.0, "week": 9}, {"name": "Commanders D/ST", "pts": 0.0, "week": 13}], "top_weeks": 0, "low_weeks": 4, "ranks": [6, 4, 7, 12, 11, 12, 8, 7, 9, 11, 9, 6, 4, 4], "weeks_at_1": 0, "best_rank": 4, "worst_rank": 12, "posdiff": {"QB": -3.2, "RB": -9.0, "WR": -9.0, "TE": 1.3, "K": 1.4, "D/ST": 1.7}, "results": ["W", "W", "L", "L", "L", "L", "W", "W", "L", "L", "W", "W", "W", "W"], "scores": [111.32, 99.76, 65.92, 91.72, 87.8, 79.16, 119.42, 91.56, 83.48, 63.98, 122.9, 129.2, 87.48, 149.8], "persona": ["The Heist", "Fewest points in the league. Lowest score of the week four times. 8-6 and a playoff spot. Against the whole league this team would have gone 46-108."], "playoff": "6 seed. Lost to michael's Monstrous Team 158.04 to 106.20 in round one.", "color": "#ffc864"}, "11": {"id": 11, "name": "Drake Maye Sucks Ass", "owner": "Jackson Helling", "logo": "assets/logos/11-drake-maye-clown.png", "wins": 8, "losses": 6, "pf": 1490.3, "pa": 1495.9, "ppg": 106.45, "pf_rank": 10, "pa_rank": 10, "allplay": [64, 89], "exp_wins": 5.86, "luck": 2.14, "best": {"week": 14, "score": 142.18, "against": 87.78, "opp": "Team evil", "result": "W", "margin": 54.4}, "worst": {"week": 9, "score": 74.46, "against": 119.66, "opp": "michael's Monstrous Team", "result": "L", "margin": -45.2}, "closest_loss": {"week": 3, "score": 94.76, "against": 109.08, "opp": "Team evil", "result": "L", "margin": -14.32}, "closest_win": {"week": 6, "score": 105.1, "against": 100.44, "opp": "Dake Bates", "result": "W", "margin": 4.66}, "biggest_win": {"week": 14, "score": 142.18, "against": 87.78, "opp": "Team evil", "result": "W", "margin": 54.4}, "biggest_loss": {"week": 9, "score": 74.46, "against": 119.66, "opp": "michael's Monstrous Team", "result": "L", "margin": -45.2}, "win_streak": 4, "loss_streak": 3, "bench": 471.9, "bench_rank": 12, "bench_best_week": 64.8, "players": [{"pts": 257.0, "starts": 13, "pid": 4374302, "name": "Amon-Ra St. Brown", "position": "WR", "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4374302.png", "img": "assets/players/4374302.png"}, {"pts": 204.7, "starts": 13, "pid": 4426502, "name": "Drake London", "position": "WR", "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4426502.png", "img": "assets/players/4426502.png"}, {"pts": 182.2, "starts": 10, "pid": 4431452, "name": "Drake Maye", "position": "QB", "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4431452.png", "img": "assets/players/4431452.png"}, {"pts": 130.4, "starts": 13, "pid": 4430027, "name": "Sam LaPorta", "position": "TE", "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4430027.png", "img": "https://a.espncdn.com/i/headshots/nfl/players/full/4430027.png"}, {"pts": 98.9, "starts": 8, "pid": 4427366, "name": "Breece Hall", "position": "RB", "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4427366.png", "img": "https://a.espncdn.com/i/headshots/nfl/players/full/4427366.png"}], "top_share": 17.2, "best_perf": {"name": "Drake Maye", "pid": 4431452, "pts": 39.46, "week": 5, "headshot": "assets/players/4431452.png", "img": "assets/players/4431452.png"}, "qbs": ["Drake Maye", "Geno Smith", "Justin Herbert", "Shedeur Sanders"], "zeros": [{"name": "Eagles D/ST", "pts": -1.0, "week": 3}, {"name": "Roman Wilson", "pts": 0.0, "week": 5}, {"name": "Patriots D/ST", "pts": -1.0, "week": 7}, {"name": "Adonai Mitchell", "pts": 0.0, "week": 9}, {"name": "Patriots D/ST", "pts": -5.0, "week": 9}, {"name": "Rachaad White", "pts": 0.0, "week": 11}, {"name": "Buccaneers D/ST", "pts": -1.0, "week": 11}, {"name": "Buccaneers D/ST", "pts": -4.0, "week": 12}], "top_weeks": 1, "low_weeks": 1, "ranks": [5, 8, 10, 8, 6, 4, 3, 8, 10, 12, 8, 10, 7, 5], "weeks_at_1": 0, "best_rank": 3, "worst_rank": 12, "posdiff": {"QB": 1.9, "RB": -11.7, "WR": 5.3, "TE": -1.3, "K": 0.8, "D/ST": -4.2}, "results": ["W", "L", "L", "W", "W", "W", "W", "L", "L", "L", "W", "L", "W", "W"], "scores": [114.92, 110.92, 94.76, 112.26, 124.76, 105.1, 132.94, 101.96, 74.46, 93.02, 82.34, 90.12, 110.56, 142.18], "persona": ["No Backfield Required", "The running backs scored 11.7 a week below league average, the worst backfield in the league. Amon-Ra St. Brown and Drake London carried it to 8-6 and a playoff spot anyway."], "playoff": "5 seed. Lost to Cortisol Spyke Weeks 139.04 to 74.84 in round one.", "color": "#e8115b"}, "3": {"id": 3, "name": "CeeDeez Nutz", "owner": "skyler cortez", "logo": "assets/logos/3-ceedeez-nutz-2d8247.svg", "wins": 9, "losses": 5, "pf": 1685.58, "pa": 1494.66, "ppg": 120.4, "pf_rank": 4, "pa_rank": 11, "allplay": [87, 67], "exp_wins": 7.91, "luck": 1.09, "best": {"week": 12, "score": 147.52, "against": 77.44, "opp": "Cortisol Spyke Weeks", "result": "W", "margin": 70.08}, "worst": {"week": 8, "score": 75.0, "against": 131.22, "opp": "Dake Bates", "result": "L", "margin": -56.22}, "closest_loss": {"week": 4, "score": 133.18, "against": 133.38, "opp": "Ben's Brilliant Team", "result": "L", "margin": -0.2}, "closest_win": {"week": 13, "score": 112.3, "against": 102.66, "opp": "Team Galakrond", "result": "W", "margin": 9.64}, "biggest_win": {"week": 12, "score": 147.52, "against": 77.44, "opp": "Cortisol Spyke Weeks", "result": "W", "margin": 70.08}, "biggest_loss": {"week": 8, "score": 75.0, "against": 131.22, "opp": "Dake Bates", "result": "L", "margin": -56.22}, "win_streak": 3, "loss_streak": 2, "bench": 584.96, "bench_rank": 9, "bench_best_week": 88.7, "players": [{"pts": 293.5, "starts": 13, "pid": 4241389, "name": "CeeDee Lamb", "position": "WR", "headshot": "assets/players/4241389.png", "img": "assets/players/4241389.png"}, {"pts": 237.2, "starts": 13, "pid": 4248528, "name": "Christian Watson", "position": "WR", "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4248528.png", "img": "assets/players/4248528.png"}, {"pts": 173.6, "starts": 13, "pid": 4362238, "name": "Chase Brown", "position": "RB", "headshot": "assets/players/4362238.png", "img": "assets/players/4362238.png"}, {"pts": 137.1, "starts": 8, "pid": 4241478, "name": "DeVonta Smith", "position": "WR", "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4241478.png", "img": "assets/players/4241478.png"}, {"pts": 115.0, "starts": 10, "pid": -16016, "name": "Vikings D/ST", "position": "D/ST", "headshot": "", "img": ""}], "top_share": 17.4, "best_perf": {"name": "DeVonta Smith", "pid": 4241478, "pts": 43.0, "week": 12, "headshot": "assets/players/4241478.png", "img": "assets/players/4241478.png"}, "qbs": ["Aaron Rodgers", "J.J. McCarthy", "Jacoby Brissett", "Joe Milton III", "Lamar Jackson", "Malik Willis", "Tyler Huntley"], "zeros": [{"name": "Cairo Santos", "pts": 0.0, "week": 5}, {"name": "Lamar Jackson", "pts": 0.0, "week": 8}, {"name": "Jordan Addison", "pts": 0.0, "week": 10}, {"name": "Vikings D/ST", "pts": 0.0, "week": 11}, {"name": "DeVonta Smith", "pts": 0.0, "week": 14}], "top_weeks": 0, "low_weeks": 1, "ranks": [4, 2, 2, 3, 5, 5, 2, 6, 4, 3, 3, 3, 1, 6], "weeks_at_1": 1, "best_rank": 1, "worst_rank": 6, "posdiff": {"QB": -3.8, "RB": -9.6, "WR": 12.7, "TE": -0.9, "K": 1.5, "D/ST": 4.9}, "results": ["W", "W", "W", "L", "L", "W", "W", "L", "W", "W", "L", "W", "W", "L"], "scores": [138.66, 147.3, 133.64, 133.18, 117.68, 112.2, 118.82, 75.0, 130.02, 129.62, 90.58, 147.52, 112.3, 99.06], "persona": ["The QB Carousel", "Seven different starting quarterbacks: Aaron Rodgers, J.J. McCarthy, Jacoby Brissett, Joe Milton III, Lamar Jackson, Malik Willis and Tyler Huntley. Somehow 9-5 and a bye."], "playoff": "2 seed. First-round bye. Semifinal next: michael's Monstrous Team.", "color": "#509bf5"}, "9": {"id": 9, "name": "michael's Monstrous Team", "owner": "michael prince", "logo": "assets/logos/9-michael-s-monstrous-team-1ae92f.svg", "wins": 8, "losses": 6, "pf": 1829.52, "pa": 1755.84, "ppg": 130.68, "pf_rank": 2, "pa_rank": 2, "allplay": [107, 47], "exp_wins": 9.73, "luck": -1.73, "best": {"week": 8, "score": 165.46, "against": 115.9, "opp": "Purdy Seconds to Mars", "result": "W", "margin": 49.56}, "worst": {"week": 6, "score": 85.3, "against": 142.74, "opp": "roadrunners", "result": "L", "margin": -57.44}, "closest_loss": {"week": 3, "score": 146.96, "against": 150.84, "opp": "Ben's Brilliant Team", "result": "L", "margin": -3.88}, "closest_win": {"week": 4, "score": 125.92, "against": 123.42, "opp": "Team evil", "result": "W", "margin": 2.5}, "biggest_win": {"week": 12, "score": 155.44, "against": 103.34, "opp": "Team Galakrond", "result": "W", "margin": 52.1}, "biggest_loss": {"week": 6, "score": 85.3, "against": 142.74, "opp": "roadrunners", "result": "L", "margin": -57.44}, "win_streak": 2, "loss_streak": 2, "bench": 824.18, "bench_rank": 1, "bench_best_week": 107.54, "players": [{"pts": 352.9, "starts": 12, "pid": 4429795, "name": "Jahmyr Gibbs", "position": "RB", "headshot": "assets/players/4429795.png", "img": "assets/players/4429795.png"}, {"pts": 295.54, "starts": 13, "pid": 3918298, "name": "Josh Allen", "position": "QB", "headshot": "assets/players/3918298.png", "img": "assets/players/3918298.png"}, {"pts": 216.0, "starts": 13, "pid": 4361370, "name": "Chris Olave", "position": "WR", "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4361370.png", "img": "assets/players/4361370.png"}, {"pts": 206.9, "starts": 12, "pid": 4596448, "name": "Bucky Irving", "position": "RB", "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4596448.png", "img": "assets/players/4596448.png"}, {"pts": 119.7, "starts": 11, "pid": 5083076, "name": "Harold Fannin Jr.", "position": "TE", "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/5083076.png", "img": "https://a.espncdn.com/i/headshots/nfl/players/full/5083076.png"}], "top_share": 19.3, "best_perf": {"name": "Jahmyr Gibbs", "pid": 4429795, "pts": 48.2, "week": 12, "headshot": "assets/players/4429795.png", "img": "assets/players/4429795.png"}, "qbs": ["Josh Allen", "Patrick Mahomes"], "zeros": [{"name": "Juwan Johnson", "pts": 0.0, "week": 6}, {"name": "Chris Godwin Jr.", "pts": 0.0, "week": 8}, {"name": "Juwan Johnson", "pts": 0.0, "week": 11}, {"name": "Bears D/ST", "pts": -1.0, "week": 14}], "top_weeks": 3, "low_weeks": 1, "ranks": [2, 1, 3, 2, 2, 3, 6, 5, 3, 5, 2, 2, 5, 7], "weeks_at_1": 1, "best_rank": 1, "worst_rank": 7, "posdiff": {"QB": 4.0, "RB": 21.5, "WR": -8.4, "TE": -2.1, "K": 0.4, "D/ST": -0.4}, "results": ["W", "W", "L", "W", "W", "L", "L", "W", "W", "L", "W", "W", "L", "L"], "scores": [146.26, 155.42, 146.96, 125.92, 134.78, 85.3, 91.8, 165.46, 119.66, 145.84, 114.16, 155.44, 118.98, 123.54], "persona": ["The Bench Hoarder", "Second in points and first in points nobody saw: 824.2 on the bench, the most in the league. One week the bench alone scored 107.5."], "playoff": "3 seed. Beat Bingo Night 158.04 to 106.20 in round one. Semifinal next: CeeDeez Nutz.", "color": "#ff4632"}, "10": {"id": 10, "name": "roadrunners", "owner": "Ricky Verastegui", "logo": "assets/logos/10-roadrunners-913475.svg", "wins": 6, "losses": 8, "pf": 1563.32, "pa": 1514.44, "ppg": 111.67, "pf_rank": 8, "pa_rank": 9, "allplay": [66, 88], "exp_wins": 6.0, "luck": 0.0, "best": {"week": 6, "score": 142.74, "against": 85.3, "opp": "michael's Monstrous Team", "result": "W", "margin": 57.44}, "worst": {"week": 2, "score": 61.66, "against": 112.46, "opp": "Cortisol Spyke Weeks", "result": "L", "margin": -50.8}, "closest_loss": {"week": 1, "score": 110.4, "against": 111.32, "opp": "Bingo Night", "result": "L", "margin": -0.92}, "closest_win": {"week": 14, "score": 118.5, "against": 102.48, "opp": "Dake Bates", "result": "W", "margin": 16.02}, "biggest_win": {"week": 6, "score": 142.74, "against": 85.3, "opp": "michael's Monstrous Team", "result": "W", "margin": 57.44}, "biggest_loss": {"week": 2, "score": 61.66, "against": 112.46, "opp": "Cortisol Spyke Weeks", "result": "L", "margin": -50.8}, "win_streak": 2, "loss_streak": 3, "bench": 700.78, "bench_rank": 5, "bench_best_week": 75.7, "players": [{"pts": 247.8, "starts": 13, "pid": 4379399, "name": "James Cook III", "position": "RB", "headshot": "assets/players/4379399.png", "img": "assets/players/4379399.png"}, {"pts": 216.3, "starts": 12, "pid": 4701936, "name": "Matthew Golden", "position": "WR", "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4701936.png", "img": "assets/players/4701936.png"}, {"pts": 201.1, "starts": 12, "pid": 4360310, "name": "Trevor Lawrence", "position": "QB", "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4360310.png", "img": "https://a.espncdn.com/i/headshots/nfl/players/full/4360310.png"}, {"pts": 185.7, "starts": 13, "pid": 4595348, "name": "Malik Nabers", "position": "WR", "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4595348.png", "img": "assets/players/4595348.png"}, {"pts": 150.6, "starts": 10, "pid": 4258173, "name": "Nico Collins", "position": "WR", "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4258173.png", "img": "assets/players/4258173.png"}], "top_share": 15.9, "best_perf": {"name": "Emmett Johnson", "pid": 4832955, "pts": 35.1, "week": 10, "headshot": "assets/players/4832955.png", "img": "assets/players/4832955.png"}, "qbs": ["Aaron Rodgers", "Bryce Young", "Trevor Lawrence"], "zeros": [{"name": "Colston Loveland", "pts": 0.0, "week": 1}, {"name": "Oronde Gadsden", "pts": 0.0, "week": 3}, {"name": "Cowboys D/ST", "pts": -2.0, "week": 5}, {"name": "Jaguars D/ST", "pts": -2.0, "week": 6}, {"name": "Titans D/ST", "pts": 0.0, "week": 7}, {"name": "Colston Loveland", "pts": -0.5, "week": 12}, {"name": "Packers D/ST", "pts": 0.0, "week": 14}], "top_weeks": 1, "low_weeks": 0, "ranks": [9, 12, 12, 10, 10, 7, 10, 9, 5, 6, 4, 9, 10, 8], "weeks_at_1": 0, "best_rank": 4, "worst_rank": 12, "posdiff": {"QB": -1.3, "RB": 0.3, "WR": 4.6, "TE": -3.1, "K": -1.7, "D/ST": -2.7}, "results": ["L", "L", "L", "W", "L", "W", "L", "W", "W", "L", "W", "L", "L", "W"], "scores": [110.4, 61.66, 91.34, 118.08, 119.74, 142.74, 96.58, 116.5, 128.48, 139.78, 110.54, 114.12, 94.86, 118.5], "persona": ["Perfectly Average", "Scoring said 6.0 wins. Actual wins: 6. The universe owed this team nothing and paid exactly that."], "playoff": "Missed the playoffs at 6-8.", "color": "#ff9e4d"}, "12": {"id": 12, "name": "Team evil", "owner": "kelly brown", "logo": "assets/logos/12-team-evil-mourinho.png", "wins": 7, "losses": 7, "pf": 1589.68, "pa": 1655.82, "ppg": 113.55, "pf_rank": 7, "pa_rank": 6, "allplay": [74, 80], "exp_wins": 6.73, "luck": 0.27, "best": {"week": 10, "score": 153.26, "against": 63.98, "opp": "Bingo Night", "result": "W", "margin": 89.28}, "worst": {"week": 11, "score": 76.4, "against": 110.54, "opp": "roadrunners", "result": "L", "margin": -34.14}, "closest_loss": {"week": 2, "score": 112.18, "against": 112.58, "opp": "Purdy Seconds to Mars", "result": "L", "margin": -0.4}, "closest_win": {"week": 8, "score": 138.08, "against": 128.38, "opp": "Ben's Brilliant Team", "result": "W", "margin": 9.7}, "biggest_win": {"week": 10, "score": 153.26, "against": 63.98, "opp": "Bingo Night", "result": "W", "margin": 89.28}, "biggest_loss": {"week": 1, "score": 101.96, "against": 177.86, "opp": "Dake Bates", "result": "L", "margin": -75.9}, "win_streak": 4, "loss_streak": 2, "bench": 681.72, "bench_rank": 6, "bench_best_week": 95.08, "players": [{"pts": 296.26, "starts": 13, "pid": 3915511, "name": "Joe Burrow", "position": "QB", "headshot": "assets/players/3915511.png", "img": "assets/players/3915511.png"}, {"pts": 284.7, "starts": 13, "pid": 3117251, "name": "Christian McCaffrey", "position": "RB", "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3117251.png", "img": "assets/players/3117251.png"}, {"pts": 191.3, "starts": 11, "pid": 4239993, "name": "Tee Higgins", "position": "WR", "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4239993.png", "img": "assets/players/4239993.png"}, {"pts": 147.6, "starts": 11, "pid": 4569618, "name": "Garrett Wilson", "position": "WR", "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4569618.png", "img": "assets/players/4569618.png"}, {"pts": 102.3, "starts": 10, "pid": 4685382, "name": "Omarion Hampton", "position": "RB", "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4685382.png", "img": "assets/players/4685382.png"}], "top_share": 18.6, "best_perf": {"name": "Christian McCaffrey", "pid": 3117251, "pts": 46.3, "week": 10, "headshot": "assets/players/3117251.png", "img": "assets/players/3117251.png"}, "qbs": ["Jacoby Brissett", "Joe Burrow"], "zeros": [{"name": "Chargers D/ST", "pts": 0.0, "week": 1}, {"name": "49ers D/ST", "pts": 0.0, "week": 3}, {"name": "Jets D/ST", "pts": 0.0, "week": 4}, {"name": "Jaguars D/ST", "pts": 0.0, "week": 7}, {"name": "Omar Cooper Jr.", "pts": 0.0, "week": 8}], "top_weeks": 1, "low_weeks": 0, "ranks": [10, 11, 8, 9, 7, 9, 7, 4, 2, 2, 6, 8, 8, 9], "weeks_at_1": 0, "best_rank": 2, "worst_rank": 11, "posdiff": {"QB": 4.1, "RB": -1.1, "WR": -1.7, "TE": -2.8, "K": 0.0, "D/ST": -0.6}, "results": ["L", "L", "W", "L", "W", "L", "W", "W", "W", "W", "L", "L", "W", "L"], "scores": [101.96, 112.18, 109.08, 123.42, 128.2, 103.02, 109.88, 138.08, 142.24, 153.26, 76.4, 97.34, 106.84, 87.78], "persona": ["The Villain Arc", "The biggest blowout of the season, 89.28 over Bingo Night. A 0.40 loss to Purdy Seconds to Mars. Four starting defenses that scored exactly zero. 7-7."], "playoff": "Missed the playoffs at 7-7.", "color": "#ffffff"}, "8": {"id": 8, "name": "Dake Bates", "owner": "Jake Danielson", "logo": "assets/logos/8-dake-bates.png", "wins": 7, "losses": 7, "pf": 1595.08, "pa": 1415.54, "ppg": 113.93, "pf_rank": 6, "pa_rank": 12, "allplay": [79, 75], "exp_wins": 7.18, "luck": -0.18, "best": {"week": 1, "score": 177.86, "against": 101.96, "opp": "Team evil", "result": "W", "margin": 75.9}, "worst": {"week": 2, "score": 56.52, "against": 99.76, "opp": "Bingo Night", "result": "L", "margin": -43.24}, "closest_loss": {"week": 9, "score": 110.76, "against": 112.24, "opp": "Team Galakrond", "result": "L", "margin": -1.48}, "closest_win": {"week": 3, "score": 96.48, "against": 91.34, "opp": "roadrunners", "result": "W", "margin": 5.14}, "biggest_win": {"week": 1, "score": 177.86, "against": 101.96, "opp": "Team evil", "result": "W", "margin": 75.9}, "biggest_loss": {"week": 2, "score": 56.52, "against": 99.76, "opp": "Bingo Night", "result": "L", "margin": -43.24}, "win_streak": 3, "loss_streak": 3, "bench": 623.66, "bench_rank": 7, "bench_best_week": 76.92, "players": [{"pts": 232.3, "starts": 13, "pid": 4361579, "name": "Javonte Williams", "position": "RB", "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4361579.png", "img": "assets/players/4361579.png"}, {"pts": 203.9, "starts": 13, "pid": 4890973, "name": "Ashton Jeanty", "position": "RB", "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4890973.png", "img": "assets/players/4890973.png"}, {"pts": 173.6, "starts": 7, "pid": 4426515, "name": "Puka Nacua", "position": "WR", "headshot": "assets/players/4426515.png", "img": "assets/players/4426515.png"}, {"pts": 150.12, "starts": 8, "pid": 4036378, "name": "Jordan Love", "position": "QB", "headshot": "assets/players/4036378.png", "img": "assets/players/4036378.png"}, {"pts": 133.0, "starts": 11, "pid": 3915416, "name": "DJ Moore", "position": "WR", "headshot": "assets/players/3915416.png", "img": "assets/players/3915416.png"}], "top_share": 14.6, "best_perf": {"name": "Puka Nacua", "pid": 4426515, "pts": 37.7, "week": 5, "headshot": "assets/players/4426515.png", "img": "assets/players/4426515.png"}, "qbs": ["Caleb Williams", "Jordan Love"], "zeros": [{"name": "DJ Moore", "pts": -0.1, "week": 2}, {"name": "Steelers D/ST", "pts": -7.0, "week": 10}], "top_weeks": 1, "low_weeks": 1, "ranks": [1, 5, 6, 4, 3, 6, 4, 1, 6, 8, 10, 5, 9, 10], "weeks_at_1": 2, "best_rank": 1, "worst_rank": 10, "posdiff": {"QB": 1.3, "RB": 3.2, "WR": -3.9, "TE": -2.2, "K": -1.0, "D/ST": 0.9}, "results": ["W", "L", "W", "W", "W", "L", "W", "W", "L", "L", "L", "W", "L", "L"], "scores": [177.86, 56.52, 96.48, 131.38, 134.38, 100.44, 121.06, 131.22, 110.76, 77.9, 127.14, 147.2, 80.26, 102.48], "persona": ["The Fast Starter", "No. 1 after week 1 with 177.86. Fewest points against in the league. Finished 7-7, 10th in the rankings, out of the playoffs."], "playoff": "Missed the playoffs at 7-7.", "color": "#b49bc8"}, "7": {"id": 7, "name": "Purdy Seconds to Mars", "owner": "Ben T", "logo": "assets/logos/7-purdy-seconds-to-mars.png", "wins": 3, "losses": 11, "pf": 1525.88, "pa": 1754.04, "ppg": 108.99, "pf_rank": 9, "pa_rank": 3, "allplay": [60, 94], "exp_wins": 5.45, "luck": -2.45, "best": {"week": 3, "score": 149.08, "against": 65.92, "opp": "Bingo Night", "result": "W", "margin": 83.16}, "worst": {"week": 6, "score": 67.86, "against": 129.22, "opp": "Cortisol Spyke Weeks", "result": "L", "margin": -61.36}, "closest_loss": {"week": 11, "score": 113.4, "against": 117.06, "opp": "Adams and Jefferson", "result": "L", "margin": -3.66}, "closest_win": {"week": 2, "score": 112.58, "against": 112.18, "opp": "Team evil", "result": "W", "margin": 0.4}, "biggest_win": {"week": 3, "score": 149.08, "against": 65.92, "opp": "Bingo Night", "result": "W", "margin": 83.16}, "biggest_loss": {"week": 6, "score": 67.86, "against": 129.22, "opp": "Cortisol Spyke Weeks", "result": "L", "margin": -61.36}, "win_streak": 2, "loss_streak": 6, "bench": 570.5, "bench_rank": 10, "bench_best_week": 77.8, "players": [{"pts": 273.96, "starts": 12, "pid": 4361741, "name": "Brock Purdy", "position": "QB", "headshot": "assets/players/4361741.png", "img": "assets/players/4361741.png"}, {"pts": 253.6, "starts": 13, "pid": 4430807, "name": "Bijan Robinson", "position": "RB", "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4430807.png", "img": "assets/players/4430807.png"}, {"pts": 218.4, "starts": 13, "pid": 4361307, "name": "Trey McBride", "position": "TE", "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4361307.png", "img": "assets/players/4361307.png"}, {"pts": 110.7, "starts": 11, "pid": 4696981, "name": "Cam Skattebo", "position": "RB", "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4696981.png", "img": "https://a.espncdn.com/i/headshots/nfl/players/full/4696981.png"}, {"pts": 109.3, "starts": 11, "pid": 4428331, "name": "Rashee Rice", "position": "WR", "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4428331.png", "img": "https://a.espncdn.com/i/headshots/nfl/players/full/4428331.png"}], "top_share": 18.0, "best_perf": {"name": "Bijan Robinson", "pid": 4430807, "pts": 35.3, "week": 3, "headshot": "assets/players/4430807.png", "img": "assets/players/4430807.png"}, "qbs": ["Brock Purdy", "Geno Smith", "Tyler Shough"], "zeros": [{"name": "Texans D/ST", "pts": -4.0, "week": 1}, {"name": "Rashee Rice", "pts": 0.0, "week": 4}, {"name": "Jalen Coker", "pts": 0.0, "week": 4}, {"name": "Cam Skattebo", "pts": 0.0, "week": 6}, {"name": "Texans D/ST", "pts": -2.0, "week": 6}, {"name": "Romeo Doubs", "pts": 0.0, "week": 7}, {"name": "Cam Skattebo", "pts": 0.0, "week": 9}, {"name": "Deebo Samuel Sr.", "pts": 0.0, "week": 13}], "top_weeks": 0, "low_weeks": 1, "ranks": [8, 6, 4, 5, 9, 11, 12, 12, 12, 9, 11, 11, 11, 11], "weeks_at_1": 0, "best_rank": 4, "worst_rank": 12, "posdiff": {"QB": 4.3, "RB": -0.7, "WR": -13.3, "TE": 4.9, "K": -0.6, "D/ST": -1.1}, "results": ["L", "W", "W", "L", "L", "L", "L", "L", "L", "W", "L", "L", "L", "L"], "scores": [113.7, 112.58, 149.08, 96.02, 96.56, 67.86, 104.42, 115.9, 109.38, 116.96, 113.4, 127.52, 93.82, 108.68], "persona": ["The Namesake", "Brock Purdy was the team's top scorer, which is the one part of this season that went according to plan. 3-11, with a six-game losing streak in the middle."], "playoff": "Missed the playoffs at 3-11.", "color": "#9bf0e1"}, "1": {"id": 1, "name": "Team Galakrond", "owner": "Neil Gibeaut", "logo": "assets/logos/1-team-galakrond-v2.png", "wins": 2, "losses": 12, "pf": 1460.0, "pa": 1815.6, "ppg": 104.29, "pf_rank": 11, "pa_rank": 1, "allplay": [56, 98], "exp_wins": 5.09, "luck": -3.09, "best": {"week": 4, "score": 140.28, "against": 190.06, "opp": "Adams and Jefferson", "result": "L", "margin": -49.78}, "worst": {"week": 14, "score": 70.04, "against": 119.24, "opp": "Cortisol Spyke Weeks", "result": "L", "margin": -49.2}, "closest_loss": {"week": 13, "score": 102.66, "against": 112.3, "opp": "CeeDeez Nutz", "result": "L", "margin": -9.64}, "closest_win": {"week": 9, "score": 112.24, "against": 110.76, "opp": "Dake Bates", "result": "W", "margin": 1.48}, "biggest_win": {"week": 6, "score": 126.42, "against": 103.02, "opp": "Team evil", "result": "W", "margin": 23.4}, "biggest_loss": {"week": 12, "score": 103.34, "against": 155.44, "opp": "michael's Monstrous Team", "result": "L", "margin": -52.1}, "win_streak": 1, "loss_streak": 5, "bench": 493.06, "bench_rank": 11, "bench_best_week": 77.26, "players": [{"pts": 229.0, "starts": 13, "pid": 4242335, "name": "Jonathan Taylor", "position": "RB", "headshot": "assets/players/4242335.png", "img": "assets/players/4242335.png"}, {"pts": 225.9, "starts": 10, "pid": 4567048, "name": "Kenneth Walker III", "position": "RB", "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4567048.png", "img": "assets/players/4567048.png"}, {"pts": 130.0, "starts": 10, "pid": 16737, "name": "Mike Evans", "position": "WR", "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/16737.png", "img": "assets/players/16737.png"}, {"pts": 127.2, "starts": 12, "pid": 4685702, "name": "Quinshon Judkins", "position": "RB", "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4685702.png", "img": "assets/players/4685702.png"}, {"pts": 121.8, "starts": 11, "pid": 4567750, "name": "Emeka Egbuka", "position": "WR", "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4567750.png", "img": "https://a.espncdn.com/i/headshots/nfl/players/full/4567750.png"}], "top_share": 15.7, "best_perf": {"name": "Kenneth Walker III", "pid": 4567048, "pts": 36.3, "week": 9, "headshot": "assets/players/4567048.png", "img": "assets/players/4567048.png"}, "qbs": ["Baker Mayfield", "Justin Herbert", "Kirk Cousins", "Kyler Murray"], "zeros": [{"name": "Bengals D/ST", "pts": 0.0, "week": 3}, {"name": "Ted Hurst III", "pts": 0.0, "week": 7}, {"name": "Will Reichard", "pts": 0.0, "week": 8}, {"name": "Xavier Worthy", "pts": 0.0, "week": 10}, {"name": "J.K. Dobbins", "pts": 0.0, "week": 11}, {"name": "Lions D/ST", "pts": 0.0, "week": 12}, {"name": "Brian Thomas Jr.", "pts": 0.0, "week": 13}, {"name": "Quinshon Judkins", "pts": 0.0, "week": 14}], "top_weeks": 0, "low_weeks": 2, "ranks": [7, 9, 11, 11, 12, 8, 9, 10, 8, 10, 12, 12, 12, 12], "weeks_at_1": 0, "best_rank": 7, "worst_rank": 12, "posdiff": {"QB": -4.4, "RB": 7.6, "WR": -13.9, "TE": -0.2, "K": -0.6, "D/ST": 0.1}, "results": ["L", "L", "L", "L", "L", "W", "L", "L", "W", "L", "L", "L", "L", "L"], "scores": [129.56, 105.28, 91.14, 140.28, 123.46, 126.42, 96.6, 96.6, 112.24, 92.28, 70.1, 103.34, 102.66, 70.04], "persona": ["The Schedule Victim", "Most points against in the league, 1,815.6. Played michael, CeeDeez Nutz and Cortisol Spyke Weeks twice each and lost all six. 2-12."], "playoff": "Missed the playoffs at 2-12.", "color": "#8d67ab"}}, "order": ["2", "5", "4", "6", "11", "3", "9", "10", "12", "8", "7", "1"], "colors": {"2": "#1ed760", "9": "#ff4632", "3": "#509bf5", "4": "#f037a5", "5": "#cdf564", "6": "#ffc864", "7": "#9bf0e1", "8": "#b49bc8", "10": "#ff9e4d", "11": "#e8115b", "12": "#ffffff", "1": "#8d67ab"}, "max_bench": 824.18, "max_qbs": 7, "luck_max": 6, "luck_min": 1};</script>
+<script>(function(){
+  var D = window.WR, T = D.teams, REG = D.reg;
+  function esc(s){return String(s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
+  function f1(n){return Number(n).toLocaleString('en-US',{minimumFractionDigits:1,maximumFractionDigits:1})}
+  function f2(n){return Number(n).toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2})}
+  function ord(n){var s=['th','st','nd','rd'],v=n%100;return n+(s[(v-20)%10]||s[v]||s[0])}
+  function img(src,cls){return src?'<img class="'+cls+'" src="'+esc(src)+'" alt="" loading="lazy">':''}
+  function deco(c1,c2){return '<i class="deco" style="width:120vmax;height:120vmax;left:-30vmax;top:-80vmax;background:radial-gradient(circle at 30% 70%,'+c1+' 0 18%,transparent 18.2%),radial-gradient(circle at 75% 85%,'+c2+' 0 9%,transparent 9.2%)"></i>'}
+
+  // ---------- chart ----------
+  function chart(svg, opt){
+    var W=opt.w, H=opt.h, L=opt.l||28, R=opt.r||14, TOP=opt.t||16, B=opt.b||24, n=12;
+    var fx=function(w){return L+(w-1)/(REG-1)*(W-L-R)}, fy=function(r){return TOP+(r-1)/(n-1)*(H-TOP-B)};
+    var s='';
+    for(var w=1;w<=REG;w++){ s+='<line class="gl" x1="'+fx(w)+'" y1="'+TOP+'" x2="'+fx(w)+'" y2="'+(H-B)+'"/>';
+      if(opt.wk && (w===1||w%opt.wk===0||w===REG)) s+='<text x="'+fx(w)+'" y="'+(H-6)+'" text-anchor="middle">'+(opt.wkPrefix||'')+w+'</text>'; }
+    if(opt.axis){ s+='<text x="'+(L-10)+'" y="'+(fy(1)+4)+'" text-anchor="end">1</text><text x="'+(L-10)+'" y="'+(fy(12)+4)+'" text-anchor="end">12</text>'; }
+    var ids=D.order.slice().reverse();
+    if(opt.me){ ids=ids.filter(function(i){return i!==opt.me}); ids.push(opt.me); }
+    ids.forEach(function(id){
+      var t=T[id], d=t.ranks.map(function(r,i){return (i?'L':'M')+fx(i+1).toFixed(1)+','+fy(r).toFixed(1)}).join(' ');
+      if(opt.me){
+        if(id===opt.me){
+          s+='<path class="me" d="'+d+'" stroke="'+opt.meColor+'" pathLength="1" style="stroke-dasharray:1;stroke-dashoffset:1"/>';
+          var lr=t.ranks[REG-1]; s+='<circle class="dot" cx="'+fx(REG)+'" cy="'+fy(lr)+'" r="7" fill="'+opt.meColor+'" style="opacity:0"/>';
+        } else s+='<path class="o" d="'+d+'"/>';
+      } else {
+        var lab=t.name.length>20?({"michael's Monstrous Team":"michael's",'Purdy Seconds to Mars':'Purdy Seconds'}[t.name]||t.name.slice(0,18)):t.name;
+        s+='<g class="ln" data-id="'+id+'" tabindex="0"><path class="hit" d="'+d+'"/><path class="s" d="'+d+'" stroke="'+t.color+'"/>'+
+           '<text x="'+(fx(REG)+8)+'" y="'+(fy(t.ranks[REG-1])+4)+'" fill="'+t.color+'">'+t.ranks[REG-1]+'. '+esc(lab)+'</text></g>';
+      }
+    });
+    svg.innerHTML=s;
+  }
+  function animateMine(el){
+    var p=el.querySelector('.me'), dot=el.querySelector('.dot'); if(!p) return;
+    p.style.transition='none'; p.style.strokeDashoffset=1; if(dot){dot.style.transition='none';dot.style.opacity=0}
+    requestAnimationFrame(function(){requestAnimationFrame(function(){
+      p.style.transition='stroke-dashoffset 3.2s cubic-bezier(.4,0,.2,1) .4s'; p.style.strokeDashoffset=0;
+      if(dot){dot.style.transition='opacity .4s 3.5s';dot.style.opacity=1}
+    })});
+  }
+
+  // ---------- slides ----------
+  function slidesFor(id){
+    var t=T[id], P=t.players, top=P[0], sl=[];
+    var first=t.name;
+    // 1 intro
+    sl.push({bg:'#1ed760',fg:'#000',dur:6000,h:
+      deco('#cdf564','#169c46')+img(t.logo,'lg pop d1')+
+      '<p class="k rise d2">'+esc(t.owner)+', your</p><h2 class="big rise d3" style="font-size:clamp(54px,16vw,80px)">2026 season is wrapped.</h2>'+
+      '<p class="t rise d4">'+esc(first)+'</p>'});
+    // 2 points
+    var pq = t.pf_rank===1?'Most in the league.':t.pf_rank===12?'Fewest in the league. Hold that thought.':t.pf_rank<=3?'Top three in the league.':ord(t.pf_rank)+' in the league.';
+    sl.push({bg:'#2d46b9',fg:'#cdf564',dur:7000,h:
+      deco('#1e3264','#509bf5')+'<p class="k rise d1">This season you scored</p><p class="big rise d2"><span data-n="'+t.pf+'" data-d="1">0</span></p>'+
+      '<p class="mid rise d2" style="font-size:34px">points</p><p class="t rise d3" style="color:#fff">'+esc(pq)+' That is '+f2(t.ppg)+' a week.</p>'});
+    // 3 top player
+    sl.push({bg:'#f037a5',fg:'#000',dur:7500,h:
+      deco('#ff8ac8','#c41f7e')+'<p class="k rise d1">Your top player was</p>'+img(top.img,'face pop d2')+
+      '<p class="mid rise d3">'+esc(top.name)+'</p><p class="t rise d4">'+f1(top.pts)+' points in '+top.starts+' starts. That is '+t.top_share+'% of every point you scored.</p>'});
+    // 4 top 5
+    var li=P.map(function(p,i){return '<li class="rise d'+Math.min(i+2,6)+'"><span class="n">'+(i+1)+'</span>'+img(p.img,'')+'<span><b>'+esc(p.name)+'</b><small>'+esc(p.position)+' &middot; '+p.starts+' starts</small></span><em>'+f1(p.pts)+'</em></li>'}).join('');
+    sl.push({bg:'#121212',fg:'#fff',dur:8000,h:deco('#1ed760','#2d46b9').replace('120vmax;height:120vmax','90vmax;height:90vmax')+'<p class="k rise d1" style="color:#1ed760">Your top players</p><ol class="list">'+li+'</ol>'});
+    // 5 peak + low
+    var b=t.best,w=t.worst,bp=t.best_perf;
+    sl.push({bg:'#ffc864',fg:'#000',dur:9000,h:deco('#ff9e4d','#fff')+
+      '<p class="k rise d1">Your highs and lows</p><div class="split">'+
+      '<div class="box rise d2"><p class="lbl">Best week</p><p class="v">'+f2(b.score)+'</p><p class="s">Week '+b.week+' against '+esc(b.opp)+'. '+(b.result==='W'?'Won by '+f2(b.margin)+'.':'Lost anyway, by '+f2(-b.margin)+'.')+'</p></div>'+
+      '<div class="box rise d3"><p class="lbl">Worst week</p><p class="v">'+f2(w.score)+'</p><p class="s">Week '+w.week+' against '+esc(w.opp)+'. '+(w.result==='W'?'Somehow won.':'Lost by '+f2(-w.margin)+'.')+'</p></div>'+
+      '<div class="box rise d4"><p class="lbl">Best single game</p><p class="v" style="font-size:34px">'+esc(bp.name)+'</p><p class="s">'+f1(bp.pts)+' points in week '+bp.week+'.</p></div></div>'});
+    // 6 luck
+    var lk=t.luck, verdict;
+    if(String(id)===String(D.luck_max)) verdict='The luckiest team in the league. Nobody won more games their scoring did not earn.';
+    else if(String(id)===String(D.luck_min)) verdict='The unluckiest team in the league. The schedule had it out for you.';
+    else if(lk>=1) verdict='The schedule did you some favors.';
+    else if(lk<=-1) verdict='The schedule owes you a game or two.';
+    else verdict='Your record was about what your scoring earned.';
+    sl.push({bg:'#509bf5',fg:'#000',dur:9000,h:deco('#9bf0e1','#8fc1ff')+
+      '<p class="k rise d1">If you had played the whole league every week, you would have gone</p><p class="big rise d2">'+t.allplay[0]+'-'+t.allplay[1]+'</p>'+
+      '<p class="k rise d3" style="margin-top:22px">Your actual record</p><p class="big rise d3">'+t.wins+'-'+t.losses+'</p>'+
+      '<p class="q rise d4">'+esc(verdict)+' Expected wins: '+t.exp_wins.toFixed(1)+'.</p>'});
+    // 7 close calls
+    var cl=t.closest_loss, bw=t.biggest_win, boxes='';
+    if(cl) boxes+='<div class="box rise d2"><p class="lbl">Most painful loss</p><p class="v">'+f2(-cl.margin)+'</p><p class="s">Week '+cl.week+', '+f2(cl.score)+' to '+f2(cl.against)+' against '+esc(cl.opp)+'.</p></div>';
+    if(bw) boxes+='<div class="box rise d3"><p class="lbl">Biggest win</p><p class="v">'+f2(bw.margin)+'</p><p class="s">Week '+bw.week+', '+f2(bw.score)+' to '+f2(bw.against)+' over '+esc(bw.opp)+'.</p></div>';
+    boxes+='<div class="box rise d4"><p class="lbl">Longest streaks</p><p class="v" style="font-size:34px">W'+t.win_streak+' &middot; L'+t.loss_streak+'</p></div>';
+    sl.push({bg:'#ff4632',fg:'#000',dur:9000,h:deco('#ff8a73','#ffc864')+'<p class="k rise d1">The close ones and the blowouts</p><div class="split">'+boxes+'</div>'});
+    // 8 bench
+    var bq = t.bench_rank===1?'The most in the league.':t.bench_rank===12?'The fewest in the league. Either great lineup calls or no bench.':ord(t.bench_rank)+' most in the league.';
+    sl.push({bg:'#cdf564',fg:'#000',dur:7000,h:deco('#1ed760','#e9ff9a')+
+      '<p class="k rise d1">Points you left on your bench</p><p class="big rise d2"><span data-n="'+t.bench+'" data-d="1">0</span></p>'+
+      '<p class="t rise d3">'+esc(bq)+'</p><p class="t rise d4">Your worst week for it: '+f1(t.bench_best_week)+' points sitting there.</p>'});
+    // 9 quirks
+    var q=t.qbs, qtxt = q.length>3 ? q.length+' different starting quarterbacks' : (q.length===1?'one quarterback all season':q.length+' starting quarterbacks');
+    var zs=t.zeros, ztxt = zs.length? zs.length+' times you started someone who scored zero or less' : 'Not once did you start someone who scored zero';
+    var zsub = zs.length? 'Including '+esc(zs[zs.length-1].name)+' ('+f1(zs[zs.length-1].pts)+') in week '+zs[zs.length-1].week+'.' : 'The only team in the league.';
+    var qsub = q.length>3 ? esc(q.join(', ')) : esc(q.join(' and '));
+    var tw='Top score of the week: '+t.top_weeks+'. Lowest score of the week: '+t.low_weeks+'.';
+    sl.push({bg:'#8d67ab',fg:'#fff',dur:9500,h:deco('#f037a5','#6b4c8a')+'<p class="k rise d1">A few other things</p><div class="rows">'+
+      '<div class="row rise d2"><span class="v">'+q.length+'</span><p>'+esc(qtxt)+'<small>'+qsub+'</small></p></div>'+
+      '<div class="row rise d3"><span class="v">'+zs.length+'</span><p>'+esc(ztxt)+'<small>'+zsub+'</small></p></div>'+
+      '<div class="row rise d4"><span class="v">'+t.top_weeks+'</span><p>weeks with the league\'s top score<small>'+esc(tw)+'</small></p></div></div>'});
+    // 10 chart
+    sl.push({bg:'#121212',fg:'#fff',dur:11000,chart:true,h:
+      '<p class="k rise d1">Your season, week by week</p><p class="t rise d1" style="margin:0 0 4px;color:#b3b3b3;font-size:15px">Power ranking after every week. That is you in color.</p>'+
+      '<svg class="mini" viewBox="0 0 360 300" aria-label="Your power ranking by week"></svg>'+
+      '<div class="trio rise d5"><div><b>'+t.weeks_at_1+'</b><small>weeks at No. 1</small></div><div><b>'+t.best_rank+'</b><small>highest rank</small></div><div><b>'+t.ranks[REG-1]+'</b><small>final rank</small></div></div>'});
+    // 11 persona
+    sl.push({bg:t.color==='#ffffff'?'#e8115b':t.color,fg:'#000',dur:10000,h:deco('rgba(255,255,255,.35)','rgba(0,0,0,.12)')+
+      '<p class="k rise d1">Your fantasy personality</p><p class="big persona rise d2">'+esc(t.persona[0])+'</p><p class="q rise d3">'+esc(t.persona[1])+'</p>'});
+    // 12 playoffs
+    sl.push({bg:'#1e3264',fg:'#fff',dur:7000,h:deco('#2d46b9','#509bf5')+
+      '<p class="k rise d1" style="color:#9bf0e1">And now</p><p class="mid rise d2">'+esc(t.playoff)+'</p>'});
+    // 13 summary
+    var tops=P.slice(0,5).map(function(p){return '<li>'+esc(p.name)+'</li>'}).join('');
+    sl.push({bg:t.color==='#ffffff'?'#1ed760':t.color,fg:'#000',dur:0,summary:true,h:
+      '<div class="card rise d1" style="--c:'+t.color+'"><div class="top">'+img(t.logo,'')+'<span><b>'+esc(t.name)+'</b><small>'+esc(t.owner)+'</small></span></div>'+
+      '<div class="cols"><div><p class="lbl">Top players</p><ol>'+tops+'</ol></div><div><p class="lbl">Record</p><p class="v">'+t.wins+'-'+t.losses+'</p>'+
+      '<p class="lbl" style="margin-top:10px">Points</p><p class="v">'+f1(t.pf)+'</p><p class="lbl" style="margin-top:10px">Best week</p><p class="v">'+f2(t.best.score)+'</p></div></div>'+
+      '<p class="lbl" style="margin-top:12px">Personality</p><p class="v">'+esc(t.persona[0])+'</p><p class="brand">CCL Wrapped 2026</p></div>'+
+      '<div class="acts rise d2"><button type="button" data-act="again">Watch again</button><button type="button" class="alt" data-act="pick">Pick another team</button><button type="button" class="alt" data-act="league">League wrapped</button></div>'});
+    return sl;
+  }
+
+  // ---------- story engine ----------
+  var story=document.getElementById('story'), box=document.getElementById('slides'), bars=document.getElementById('bars');
+  var cur=null, idx=0, els=[], defs=[], elapsed=0, paused=false, last=0, raf=0;
+  function countUp(el){
+    el.querySelectorAll('[data-n]').forEach(function(n){
+      var to=+n.getAttribute('data-n'), dd=+n.getAttribute('data-d')||0, t0=null;
+      n.textContent='0';
+      function step(ts){ if(!t0)t0=ts+600; var p=Math.max(0,Math.min(1,(ts-t0)/1500)), v=to*(1-Math.pow(1-p,3));
+        n.textContent=v.toLocaleString('en-US',{minimumFractionDigits:dd,maximumFractionDigits:dd}); if(p<1)requestAnimationFrame(step) }
+      requestAnimationFrame(step);
+    });
+  }
+  function show(i){
+    idx=Math.max(0,Math.min(defs.length-1,i)); elapsed=0;
+    els.forEach(function(el,j){ el.classList.toggle('on',j===idx) });
+    var el=els[idx]; void el.offsetWidth;
+    bars.querySelectorAll('b').forEach(function(b,j){ b.style.width=j<idx?'100%':'0' });
+    countUp(el); if(defs[idx].chart) animateMine(el);
+    var dk=defs[idx].fg==='#000'||defs[idx].fg==='#cdf564';
+    story.querySelectorAll('.x,.snd').forEach(function(b){b.style.color=defs[idx].fg==='#000'?'#000':'#fff';b.style.background=defs[idx].fg==='#000'?'rgba(255,255,255,.3)':'rgba(0,0,0,.25)'});
+  }
+  function tick(ts){
+    var dt=last?ts-last:0; last=ts;
+    if(cur && !paused && defs[idx] && defs[idx].dur){
+      elapsed+=dt; var p=Math.min(1,elapsed/defs[idx].dur);
+      var b=bars.children[idx]; if(b) b.firstChild.style.width=(p*100)+'%';
+      if(p>=1){ if(idx<defs.length-1) show(idx+1) }
+    }
+    raf=requestAnimationFrame(tick);
+  }
+  function open(id, push){
+    if(!T[id]) return; cur=id; defs=slidesFor(id); box.innerHTML=''; bars.innerHTML='';
+    els=defs.map(function(d,j){
+      var s=document.createElement('div'); s.className='slide'; s.style.background=d.bg; s.style.color=d.fg; s.innerHTML=d.h;
+      if(d.chart){ chart(s.querySelector('svg'),{w:360,h:300,l:24,r:16,t:14,b:26,me:id,meColor:T[id].color==='#ffffff'?'#1ed760':T[id].color,wk:3,wkPrefix:'W',axis:true}) }
+      box.appendChild(s); var bi=document.createElement('i'); bi.appendChild(document.createElement('b')); bars.appendChild(bi); return s;
+    });
+    story.hidden=false; document.body.classList.add('lock'); paused=false; setPause();
+    if(push!==false) try{history.replaceState(null,'','#'+id)}catch(_){}
+    show(0); last=0; cancelAnimationFrame(raf); raf=requestAnimationFrame(tick);
+    try{document.getElementById('next').focus({preventScroll:true})}catch(_){}
+  }
+  function close(){ story.hidden=true; document.body.classList.remove('lock'); cur=null; cancelAnimationFrame(raf); try{history.replaceState(null,'',location.pathname)}catch(_){} }
+  function setPause(){ var b=document.getElementById('pause'); b.textContent=paused?'\u25B6':'II'; b.setAttribute('aria-label',paused?'Play':'Pause') }
+  document.querySelectorAll('.pk').forEach(function(b){ b.addEventListener('click',function(){ open(b.getAttribute('data-t')) }) });
+  document.getElementById('close').addEventListener('click',close);
+  document.getElementById('pause').addEventListener('click',function(){ paused=!paused; setPause() });
+  ['prev','next'].forEach(function(k){
+    var b=document.getElementById(k), held=false, tm=0;
+    b.addEventListener('pointerdown',function(){ held=false; tm=setTimeout(function(){held=true;paused=true;setPause()},220) });
+    b.addEventListener('pointerup',function(){ clearTimeout(tm); if(held){ paused=false; setPause(); return } show(idx+(k==='next'?1:-1)) });
+    b.addEventListener('pointerleave',function(){ clearTimeout(tm); if(held){paused=false;setPause();held=false} });
+    b.addEventListener('contextmenu',function(e){e.preventDefault()});
+    b.addEventListener('keydown',function(e){ if(e.key==='Enter'||e.key===' '){e.preventDefault(); show(idx+(k==='next'?1:-1))} });
+  });
+  box.addEventListener('click',function(e){
+    var a=e.target.closest('[data-act]'); if(!a) return;
+    var act=a.getAttribute('data-act');
+    if(act==='again') show(0);
+    else if(act==='pick'){ close(); document.querySelector('.picker').scrollIntoView({behavior:'smooth',block:'center'}) }
+    else { close(); document.querySelector('.league').scrollIntoView({behavior:'smooth'}) }
+  });
+  document.addEventListener('keydown',function(e){
+    if(!cur) return;
+    if(e.key==='ArrowRight'){show(idx+1)} else if(e.key==='ArrowLeft'){show(idx-1)} else if(e.key==='Escape'){close()}
+  });
+  // summary slide buttons must sit above the tap zones
+  var st=document.createElement('style'); st.textContent='.slide.on .acts{pointer-events:auto}'; document.head.appendChild(st);
+
+  // ---------- big chart ----------
+  var big=document.getElementById('bigchart');
+  chart(big,{w:780,h:460,l:34,r:176,t:16,b:30,wk:1,wkPrefix:'',axis:true});
+  var chips=document.getElementById('chips'), focus=null;
+  D.order.forEach(function(id){ var t=T[id], b=document.createElement('button'); b.type='button'; b.style.setProperty('--c',t.color); b.setAttribute('data-id',id);
+    b.innerHTML='<i></i>'+esc(t.name); chips.appendChild(b); b.addEventListener('click',function(){ setFocus(focus===id?null:id) }) });
+  function setFocus(id){ focus=id; big.classList.toggle('focus',!!id);
+    big.querySelectorAll('.ln').forEach(function(g){ g.classList.toggle('on',g.getAttribute('data-id')===id) });
+    chips.querySelectorAll('button').forEach(function(b){ b.classList.toggle('on',b.getAttribute('data-id')===id) }) }
+  big.querySelectorAll('.ln').forEach(function(g){ g.addEventListener('click',function(){ var id=g.getAttribute('data-id'); setFocus(focus===id?null:id) });
+    g.addEventListener('keydown',function(e){ if(e.key==='Enter'){ var id=g.getAttribute('data-id'); setFocus(focus===id?null:id) } }) });
+
+  // draw the season in when the chart scrolls into view
+  big.classList.add('pre');
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){ if(es[0].isIntersecting){ big.classList.remove('pre'); big.classList.add('draw'); io.disconnect() } },{threshold:.3});
+    io.observe(big);
+  } else big.classList.remove('pre');
+
+  var h=(location.hash||'').replace('#','');
+  if(T[h]) open(h,false);
+})();
+</script>
+</body>
+</html>
